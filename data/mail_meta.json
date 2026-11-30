@@ -1,18 +1,49 @@
 {
- "mail_date": "2026-11-27",
- "send": false,
- "subject": "Stonks 27/11 – 0 oportunidades",
- "n_opportunities": 0,
- "n_cards": 0,
+ "mail_date": "2026-11-30",
+ "send": true,
+ "subject": "Stonks 30/11 – 4 oportunidades",
+ "n_opportunities": 4,
+ "n_cards": 4,
  "discarded_floor": 50000,
- "news_for": [],
- "default_resumen": "Hoy ninguna compra pasa los filtros.",
+ "news_for": [
+  {
+   "ticker": "QTRX",
+   "marker": "QTRX",
+   "company": "Quanterix Corp",
+   "country": "EE. UU.",
+   "currency": "USD",
+   "currency_symbol": "$",
+   "amounts_currency": "USD"
+  },
+  {
+   "ticker": "IESC",
+   "marker": "IESC",
+   "company": "Ies Holdings, Inc.",
+   "country": "EE. UU.",
+   "currency": "USD",
+   "currency_symbol": "$",
+   "amounts_currency": "USD"
+  },
+  {
+   "ticker": "BETA",
+   "marker": "BETA",
+   "company": "Beta Technologies, Inc.",
+   "country": "EE. UU.",
+   "currency": "USD",
+   "currency_symbol": "$",
+   "amounts_currency": "USD"
+  }
+ ],
+ "default_resumen": "4 compras pasan los filtros, 1 con tres estrellas. Destacan QTRX, IESC, BETA.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 27/11: 0 oportunidades.\n",
- "html_bytes": 4781,
+ "plain_text": "Stonks 30/11: 4 oportunidades.\nQTRX ★★★ · 542.500 $ · William P Donnelly (consejero)\nIESC ★★ · 694.150 $ · Matthew J Simmes (presidente y CEO, y 1 más)\nBETA ★★ · 1,60 M$ · Michael Robert Stone (consejero)\nLAB ★★ · 2,10 M$ · Casdin Partners Master Fund, L.P. (consejero y accionista del 10%)",
+ "html_bytes": 46295,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-11-27/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-11-27/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-11-30/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-11-30/mail.html",
+ "infografia": "data/infografia.html",
+ "infografia_bytes": 71362,
+ "infografia_nombre": "stonks_infografia_30-11.html"
 }

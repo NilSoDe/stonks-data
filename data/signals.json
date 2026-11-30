@@ -1,39 +1,29 @@
 {
- "mail_date": "2026-11-27",
+ "mail_date": "2026-11-30",
  "window": {
-  "from": "2026-11-26",
-  "to": "2026-11-26",
+  "from": "2026-11-27",
+  "to": "2026-11-29",
   "note": "Fechas de publicación del Form 4 en hora de Nueva York, ambos días incluidos"
  },
- "generated_utc": "2026-11-27T04:29:49+00:00",
- "source": "sec_edgar",
- "holiday": true,
+ "generated_utc": "2026-11-30T04:42:26+00:00",
+ "source": "openinsider",
+ "holiday": false,
  "alerts": [],
- "notes": [
-  "Festivo en EE. UU.: la SEC (EDGAR) no ha publicado ningún Form 4 en el periodo, así que no hay compras nuevas."
- ],
+ "notes": [],
  "status": {
   "openinsider": {
-   "ok": false,
-   "error": "ValueError: no se encontró la tabla 'tinytable'"
-  },
-  "sec_edgar": {
    "ok": true,
-   "filings": 0,
-   "errors": 0,
-   "form4_in_window": 0,
-   "rows": 0,
-   "latest_feed": true
+   "rows": 38
   },
   "duplicadas": 0,
   "sec_form4": {
    "ok": true,
-   "rows": 0,
+   "rows": 26,
    "errors": 0
   },
   "finviz_tradingview": {
    "ok": true,
-   "rows": 0,
+   "rows": 8,
    "missing": []
   },
   "ficha_tradingview": {
@@ -41,24 +31,641 @@
    "error": ""
   },
   "http": {
-   "openinsider.com": {
-    "n": 1,
+   "finviz.com": {
+    "n": 8,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 194,
-    "ms_max": 194
+    "ms_avg": 85,
+    "ms_max": 96
+   },
+   "openinsider.com": {
+    "n": 5,
+    "cache": 0,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 50,
+    "ms_max": 121
+   },
+   "scanner.tradingview.com": {
+    "n": 2,
+    "cache": 0,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 51,
+    "ms_max": 52
    },
    "www.sec.gov": {
-    "n": 3,
+    "n": 26,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 597,
-    "ms_max": 989
+    "ms_avg": 53,
+    "ms_max": 108
    }
   }
  },
- "opportunities": [],
- "discarded": []
+ "opportunities": [
+  {
+   "ticker": "IESC",
+   "company": "Ies Holdings, Inc.",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Simmes Matthew J",
+     "title": "Pres, CEO",
+     "value": 41150,
+     "price": 166.6,
+     "trade_date": "2026-11-24",
+     "filing_date": "2026-11-27 16:58:21",
+     "delta_own": "0%",
+     "sec_link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000200/xslF345X03/wk-form4_1795816697.xml",
+     "tipo": "Persona",
+     "ceo_cfo": true,
+     "form4": "revisado",
+     "pattern": "Primera compra en 3 años"
+    },
+    {
+     "name": "Gendell David B.",
+     "title": "Dir",
+     "value": 653000,
+     "price": 163.25,
+     "trade_date": "2026-11-24",
+     "filing_date": "2026-11-27 16:53:29",
+     "delta_own": "+2%",
+     "sec_link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000191/xslF345X03/wk-form4_1795816406.xml",
+     "tipo": "Persona",
+     "ceo_cfo": false,
+     "form4": "revisado",
+     "pattern": "Primera compra en 3 años"
+    }
+   ],
+   "n_insiders": 2,
+   "total_value": 694150,
+   "avg_buy_price": 163.45,
+   "has_ceo_cfo": true,
+   "float_finviz": 98.0,
+   "float_tradingview": 97.8,
+   "float_text": "98.0% / 97.8%",
+   "shs_float": "39.02M",
+   "shs_outstand": "39.83M",
+   "market_cap": "7.13B",
+   "price": 178.64,
+   "avg_volume": "410.34K",
+   "earnings": "Nov 20 BMO",
+   "perf_week": "7.03%",
+   "perf_month": "-20.79%",
+   "short_float": "3.97%",
+   "insider_own": "2.22%",
+   "inst_own": "100.42%",
+   "penny": false,
+   "flags": [
+    "Aumento de posición simbólico (+2%)"
+   ],
+   "positives": [
+    "Primera compra en mercado abierto en 3 años (oportunista)"
+   ],
+   "ya_salio": "",
+   "max_delta_own": 2.0,
+   "dollar_volume": 73303138,
+   "short_float_pct": 3.97,
+   "chase_pct": 9.3,
+   "cluster_30d": 2,
+   "pattern": "Primera compra en 3 años",
+   "extra": {
+    "sector": "Industrial Services",
+    "industry": "Engineering & Construction",
+    "pe": 13.48,
+    "pb": 5.05,
+    "ev_ebitda": 10.19,
+    "div_yield": 0,
+    "net_margin": 11.96,
+    "roe": 46.7,
+    "debt_eq": 0.08,
+    "rev_growth": 32.82,
+    "eps_growth": 76.45,
+    "perf_w": 4.53,
+    "perf_1m": -25.0,
+    "perf_3m": -46.1,
+    "perf_ytd": -10.13,
+    "perf_y": -13.29,
+    "from_high": -56.24,
+    "from_low": 25.22,
+    "rsi": 42.98,
+    "beta": 1.28,
+    "target_upside": 123.91,
+    "target_price": 400,
+    "rec_mark": 1,
+    "rec_total": 1,
+    "employees": 12661,
+    "tv_symbol": "NASDAQ:IESC",
+    "tv_currency": "USD"
+   }
+  },
+  {
+   "ticker": "BETA",
+   "company": "Beta Technologies, Inc.",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Stone Michael Robert",
+     "title": "Dir",
+     "value": 1601932,
+     "price": 16.02,
+     "trade_date": "2026-11-24",
+     "filing_date": "2026-11-27 17:36:04",
+     "delta_own": "+5%",
+     "sec_link": "https://www.sec.gov/Archives/edgar/data/1784570/000119312526480448/xslF345X03/ownership.xml",
+     "tipo": "Persona",
+     "ceo_cfo": false,
+     "form4": "revisado",
+     "pattern": "Oportunista"
+    }
+   ],
+   "n_insiders": 1,
+   "total_value": 1601932,
+   "avg_buy_price": 16.02,
+   "has_ceo_cfo": false,
+   "float_finviz": 52.8,
+   "float_tradingview": 52.8,
+   "float_text": "52.8% / 52.8%",
+   "shs_float": "119.53M",
+   "shs_outstand": "226.32M",
+   "market_cap": "4.03B",
+   "price": 17.16,
+   "avg_volume": "2.71M",
+   "earnings": "Nov 03 BMO",
+   "perf_week": "-8.87%",
+   "perf_month": "-14.11%",
+   "short_float": "10.17%",
+   "insider_own": "49.13%",
+   "inst_own": "41.46%",
+   "penny": false,
+   "flags": [],
+   "positives": [
+    "Short interest alto (10.2% del float): posible subida brusca si los bajistas cierran",
+    "Compra oportunista, fuera de su patrón habitual"
+   ],
+   "ya_salio": "",
+   "max_delta_own": 5.0,
+   "dollar_volume": 46503600,
+   "short_float_pct": 10.17,
+   "chase_pct": 7.1,
+   "cluster_30d": 1,
+   "pattern": "Oportunista",
+   "extra": {
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "pe": null,
+    "pb": 2.65,
+    "ev_ebitda": null,
+    "div_yield": 0,
+    "net_margin": -1007.8,
+    "roe": -46.81,
+    "debt_eq": 0.14,
+    "rev_growth": null,
+    "eps_growth": null,
+    "perf_w": -6.99,
+    "perf_1m": -17.82,
+    "perf_3m": -22,
+    "perf_ytd": -41.19,
+    "perf_y": -33.77,
+    "from_high": -47.52,
+    "from_low": 27.77,
+    "rsi": 38.07,
+    "beta": 1.92,
+    "target_upside": 82.6,
+    "target_price": 31.33,
+    "rec_mark": 1.15,
+    "rec_total": 10,
+    "employees": 1008,
+    "tv_symbol": "NYSE:BETA",
+    "tv_currency": "USD"
+   }
+  },
+  {
+   "ticker": "QTRX",
+   "company": "Quanterix Corp",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Donnelly William P",
+     "title": "Dir",
+     "value": 542500,
+     "price": 2.17,
+     "trade_date": "2026-11-24",
+     "filing_date": "2026-11-27 15:00:06",
+     "delta_own": "+252%",
+     "sec_link": "https://www.sec.gov/Archives/edgar/data/1503274/000120792826000012/xslF345X03/primarydocument.xml",
+     "tipo": "Persona",
+     "ceo_cfo": false,
+     "form4": "revisado",
+     "pattern": "Oportunista"
+    }
+   ],
+   "n_insiders": 1,
+   "total_value": 542500,
+   "avg_buy_price": 2.17,
+   "has_ceo_cfo": false,
+   "float_finviz": 88.3,
+   "float_tradingview": 88.3,
+   "float_text": "88.3% / 88.3%",
+   "shs_float": "41.91M",
+   "shs_outstand": "47.45M",
+   "market_cap": "89.02M",
+   "price": 1.88,
+   "avg_volume": "742.86K",
+   "earnings": "Nov 09 BMO",
+   "perf_week": "-7.64%",
+   "perf_month": "-39.90%",
+   "short_float": "9.82%",
+   "insider_own": "11.73%",
+   "inst_own": "63.03%",
+   "penny": true,
+   "flags": [
+    "Penny stock: alta volatilidad y diferencial amplio"
+   ],
+   "positives": [
+    "Aumenta su posición un 252%",
+    "Cotiza un 13% por debajo del precio del insider",
+    "Compra oportunista, fuera de su patrón habitual"
+   ],
+   "ya_salio": "",
+   "max_delta_own": 252.0,
+   "dollar_volume": 1396577,
+   "short_float_pct": 9.82,
+   "chase_pct": -13.4,
+   "cluster_30d": 1,
+   "pattern": "Oportunista",
+   "extra": {
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "pe": null,
+    "pb": 0.41,
+    "ev_ebitda": null,
+    "div_yield": 0,
+    "net_margin": -75.05,
+    "roe": -41.65,
+    "debt_eq": 0.14,
+    "rev_growth": 13.78,
+    "eps_growth": -1.29,
+    "perf_w": -5.3,
+    "perf_1m": -34.67,
+    "perf_3m": -28.98,
+    "perf_ytd": -70.47,
+    "perf_y": -74.14,
+    "from_high": -78.62,
+    "from_low": 6.23,
+    "rsi": 32.34,
+    "beta": 1.59,
+    "target_upside": 77.78,
+    "target_price": 3.33,
+    "rec_mark": 2,
+    "rec_total": 3,
+    "employees": 450,
+    "tv_symbol": "NASDAQ:QTRX",
+    "tv_currency": "USD"
+   }
+  },
+  {
+   "ticker": "LAB",
+   "company": "Standard Biotools Inc.",
+   "tipo": "Fondo (consejo)",
+   "insiders": [
+    {
+     "name": "Casdin Partners Master Fund, L.P.",
+     "title": "Dir, 10%",
+     "value": 2102438,
+     "price": 0.59,
+     "trade_date": "2026-11-24",
+     "filing_date": "2026-11-27 17:40:03",
+     "delta_own": "+4%",
+     "sec_link": "https://www.sec.gov/Archives/edgar/data/1162194/000091957426008286/xslF345X03/ownership.xml",
+     "tipo": "Fondo (consejo)",
+     "ceo_cfo": false,
+     "form4": "revisado",
+     "pattern": "Oportunista"
+    }
+   ],
+   "n_insiders": 1,
+   "total_value": 2102438,
+   "avg_buy_price": 0.59,
+   "has_ceo_cfo": false,
+   "float_finviz": 95.9,
+   "float_tradingview": 95.9,
+   "float_text": "95.9% / 95.9%",
+   "shs_float": "378.68M",
+   "shs_outstand": "394.67M",
+   "market_cap": "255.39M",
+   "price": 0.65,
+   "avg_volume": "1.21M",
+   "earnings": "Aug 05 AMC",
+   "perf_week": "5.41%",
+   "perf_month": "4.85%",
+   "short_float": "0.54%",
+   "insider_own": "4.08%",
+   "inst_own": "73.74%",
+   "penny": true,
+   "flags": [
+    "Penny stock: alta volatilidad y diferencial amplio"
+   ],
+   "positives": [
+    "Compra oportunista, fuera de su patrón habitual"
+   ],
+   "ya_salio": "2026-11-24",
+   "max_delta_own": 4.0,
+   "dollar_volume": 786500,
+   "short_float_pct": 0.54,
+   "chase_pct": 10.2,
+   "cluster_30d": 2,
+   "pattern": "Oportunista",
+   "extra": {
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "pe": null,
+    "pb": 0.46,
+    "ev_ebitda": null,
+    "div_yield": 0,
+    "net_margin": -44.09,
+    "roe": -7.79,
+    "debt_eq": 0.05,
+    "rev_growth": -34.46,
+    "eps_growth": 47.75,
+    "perf_w": 2.85,
+    "perf_1m": 4.34,
+    "perf_3m": -1.24,
+    "perf_ytd": -49.06,
+    "perf_y": -53.79,
+    "from_high": -62.39,
+    "from_low": 65.87,
+    "rsi": 51.7,
+    "beta": 1.35,
+    "target_upside": 108.69,
+    "target_price": 1.35,
+    "rec_mark": 2,
+    "rec_total": 1,
+    "employees": 389,
+    "tv_symbol": "NASDAQ:LAB",
+    "tv_currency": "USD"
+   }
+  }
+ ],
+ "discarded": [
+  {
+   "ticker": "CCG",
+   "company": "Cheche Group Inc.",
+   "value": 1243200,
+   "insider": "Zhang Lei",
+   "float": "53.4% / 47.7%",
+   "reason": "Float bajo el 50%"
+  },
+  {
+   "ticker": "WRD",
+   "company": "Weride Inc.",
+   "value": 593912,
+   "insider": "Han Tony Xu",
+   "float": "89.0% / 92.7%",
+   "reason": "Ya cotiza un 219% por encima del precio del insider"
+  },
+  {
+   "ticker": "LENZ",
+   "company": "Lenz Therapeutics, Inc.",
+   "value": 395577,
+   "insider": "Leonard Braden Michael",
+   "float": "",
+   "reason": "No es directivo ni consejero (10%)"
+  },
+  {
+   "ticker": "DGICA",
+   "company": "Donegal Group Inc",
+   "value": 380819,
+   "insider": "Donegal Mutual Insurance Co",
+   "float": "",
+   "reason": "No es directivo ni consejero (10%)"
+  },
+  {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "value": 231673,
+   "insider": "Zhao Bin",
+   "float": "",
+   "reason": "Plan 10b5-1 (Form 4)"
+  },
+  {
+   "ticker": "GLBS",
+   "company": "Globus Maritime Ltd",
+   "value": 220500,
+   "insider": "Feidakis Georgios",
+   "float": "63.3% / 63.3%",
+   "reason": "Liquidez baja: 394 mil $ negociados al día (mínimo 500.000 $)"
+  },
+  {
+   "ticker": "SKYD",
+   "company": "Skydance Corp",
+   "value": 149883,
+   "insider": "Cardinale Gerald J.",
+   "float": "48.8% / 49.1%",
+   "reason": "Float bajo el 50%"
+  },
+  {
+   "ticker": "CMCL",
+   "company": "Caledonia Mining Corp Plc",
+   "value": 88238,
+   "insider": "Wildeschutt Geralda",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "THFF",
+   "company": "First Financial Corp /In/",
+   "value": 73239,
+   "insider": "Brighton William Curtis",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "SPCB",
+   "company": "Supercom Ltd",
+   "value": 69843,
+   "insider": "Trabelsi Arie",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "PRFX",
+   "company": "Prf Technologies Ltd.",
+   "value": 64289,
+   "insider": "Shavit Asaf, Cohen-Arazi Efraim",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "OM",
+   "company": "Outset Medical, Inc.",
+   "value": 53998,
+   "insider": "Leonard Braden Michael",
+   "float": "",
+   "reason": "No es directivo ni consejero (10%)"
+  },
+  {
+   "ticker": "AMCI",
+   "company": "Amc Robotics Corp",
+   "value": 49199,
+   "insider": "Da Shengwei (Sean)",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "AARD",
+   "company": "Aardvark Therapeutics, Inc.",
+   "value": 48300,
+   "insider": "Lee Tien-Li",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "TMC",
+   "company": "Tmc the Metals Co Inc.",
+   "value": 33400,
+   "insider": "Barron Gerard",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "SEI",
+   "company": "Solaris Energy Infrastructure, Inc.",
+   "value": 32351,
+   "insider": "Teague Aj",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "LND",
+   "company": "Brasilagro - Brazilian Agricultural Real Estate Co",
+   "value": 30396,
+   "insider": "Elsztain Alejandro Gustavo",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "PCYO",
+   "company": "Pure Cycle Corp",
+   "value": 25025,
+   "insider": "Fink Christopher",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "GRNT",
+   "company": "Granite Ridge Resources, Inc.",
+   "value": 11140,
+   "insider": "McCartney John",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "GEOS",
+   "company": "Geospace Technologies Corp",
+   "value": 10844,
+   "insider": "Bushey Ronald Todd",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "NGS",
+   "company": "Natural Gas Services Group Inc",
+   "value": 8250,
+   "insider": "Jacobs Justin",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "OWLS",
+   "company": "Obook Holdings Inc.",
+   "value": 8227,
+   "insider": "Wang Chun Kai",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "KLNG",
+   "company": "Koil Energy Solutions, Inc.",
+   "value": 8170,
+   "insider": "Intelligent Fanatics Capital Management LLC",
+   "float": "",
+   "reason": "No es directivo ni consejero (10%)"
+  },
+  {
+   "ticker": "VENU",
+   "company": "Venu Holding Corp",
+   "value": 7817,
+   "insider": "Roth Jay W",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "CRESY",
+   "company": "Cresud Inc",
+   "value": 5653,
+   "insider": "Elsztain Alejandro Gustavo",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "UXIN",
+   "company": "Uxin Ltd",
+   "value": 5593,
+   "insider": "Dai Kun",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "ELTK",
+   "company": "Eltek Ltd",
+   "value": 5194,
+   "insider": "Nissan Yitzhak",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "TRBG",
+   "company": "Turbogen Ltd.",
+   "value": 5000,
+   "insider": "Katz Alex",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "TRMD",
+   "company": "Torm Plc",
+   "value": 2769,
+   "insider": "Balle Kim",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "PESI",
+   "company": "Perma Fix Environmental Services Inc",
+   "value": 1277,
+   "insider": "Eshleman Troy",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "FRAF",
+   "company": "Franklin Financial Services Corp /Pa/",
+   "value": 1009,
+   "insider": "Duffey Gregory A",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "SYRA",
+   "company": "Syra Health Corp",
+   "value": 720,
+   "insider": "Mereddy Radhika",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  }
+ ]
 }
