@@ -1,52 +1,43 @@
 {
- "mail_date": "2026-11-27",
+ "mail_date": "2026-11-30",
  "send": true,
- "subject": "Stonks Europa 27/11 – 4 oportunidades",
- "n_opportunities": 4,
- "n_cards": 4,
+ "subject": "Stonks Europa 30/11 – 2 oportunidades",
+ "n_opportunities": 2,
+ "n_cards": 2,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "MTLN",
-   "marker": "MTLN",
-   "company": "Metlen Energy & Metals PLC",
-   "country": "Reino Unido",
+   "ticker": "WLN",
+   "marker": "WLN",
+   "company": "WORLDLINE",
+   "country": "Francia",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "SRAIL",
-   "marker": "SRAIL",
-   "company": "Stadler Rail AG",
-   "country": "Suiza",
-   "currency": "CHF",
-   "currency_symbol": "CHF",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "EBRO",
-   "marker": "EBRO",
-   "company": "EBRO FOODS, S.A.",
-   "country": "España",
+   "ticker": "ALHG",
+   "marker": "ALHG",
+   "company": "LOUIS HACHETTE GROUP S.A.",
+   "country": "Francia",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "4 compras pasan los filtros. Destacan MTLN, SRAIL, EBRO.",
+ "default_resumen": "2 compras pasan los filtros. Destacan WLN, ALHG.",
  "alerts": [
   "Alemania: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9153,
-  "GBP": 0.83755,
-  "USD": 1.0975
+  "CHF": 0.9157,
+  "GBP": 0.83504,
+  "USD": 1.0957
  },
- "plain_text": "Stonks Europa 27/11: 4 oportunidades.\nMTLN ★ · 101.500 € · Fotini Ioannou (directivo (Group CFO, Executive Director of the Board of Directors))\nSRAIL ★ · 12,14 M€ · Directivo (nombre no publicado) (consejero (consejo de administración))\nEBRO ★ · 268.057 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nALHG ★ · 882.708 € · HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré (consejero (Administrateur de Louis Hachette Group))\nAvisos: Alemania: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
- "html_bytes": 46768,
+ "plain_text": "Stonks Europa 30/11: 2 oportunidades.\nWLN ★ · 50.720 € · Pierre-Antoine VACHERON (directivo (DIRECTEUR GENERAL))\nALHG ★ · 2,08 M€ · HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré (consejero (Administrateur de Louis Hachette Group))\nAvisos: Alemania: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
+ "html_bytes": 29458,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-11-27/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-11-27/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-11-30/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-11-30/mail.html"
 }
