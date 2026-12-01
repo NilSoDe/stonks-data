@@ -114,11 +114,37 @@
    "value_eur": 496110
   }
  ],
+ "DE0006452907": [
+  {
+   "date": "2026-12-01",
+   "name": "Dobitsch, Kurt",
+   "value_eur": 101200
+  }
+ ],
+ "DE0007314007": [
+  {
+   "date": "2026-12-01",
+   "name": "Otto, Jürgen",
+   "value_eur": 79144
+  }
+ ],
  "DE0008430026": [
   {
    "date": "2026-11-18",
    "name": "Buchanan, Andrew",
    "value_eur": 124364
+  }
+ ],
+ "DE000A0HL8N9": [
+  {
+   "date": "2026-12-01",
+   "name": "Hofelich, Pablo",
+   "value_eur": 20750
+  },
+  {
+   "date": "2026-12-01",
+   "name": "SHH Spring Hunter Holdings GmbH",
+   "value_eur": 63399
   }
  ],
  "DE000AUM0V10": [
@@ -148,6 +174,26 @@
    "date": "2026-11-17",
    "name": "Keuthen, Dr. Jens Christian",
    "value_eur": 102080
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Keuthen, Dr. Jens Christian",
+   "value_eur": 22610
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Meyer, Dr. Christian H.",
+   "value_eur": 48400
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Daske, Christina",
+   "value_eur": 24600
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Tröltzsch, Dr. Carin-Martina",
+   "value_eur": 19040
   }
  ],
  "DE000RENK730": [
@@ -167,6 +213,11 @@
    "date": "2026-11-19",
    "name": "Aktieselskabet af 1.2.2017",
    "value_eur": 5144771
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Aktieselskabet af 1.2.2017",
+   "value_eur": 15716249
   }
  ],
  "ES0105025003": [
@@ -244,6 +295,13 @@
    "value_eur": 180094
   }
  ],
+ "FR0013227113": [
+  {
+   "date": "2026-12-01",
+   "name": "Fonds Stratégique de Participations SAS",
+   "value_eur": 27016247
+  }
+ ],
  "FR0014003TT8": [
   {
    "date": "2026-11-20",
@@ -266,6 +324,11 @@
    "date": "2026-11-30",
    "name": "HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré",
    "value_eur": 2081844
+  },
+  {
+   "date": "2026-12-01",
+   "name": "HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré",
+   "value_eur": 2212501
   }
  ],
  "FR00140182K6": [
@@ -330,6 +393,21 @@
    "date": "2026-11-13",
    "name": "John Natalizia",
    "value_eur": 71411
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Dave Watts",
+   "value_eur": 14300
+  },
+  {
+   "date": "2026-12-01",
+   "name": "Sir Peter Estlin",
+   "value_eur": 118006
+  },
+  {
+   "date": "2026-12-01",
+   "name": "John Natalizia",
+   "value_eur": 23829
   }
  ],
  "GB00B2PDGW16": [

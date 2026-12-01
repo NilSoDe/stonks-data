@@ -1,43 +1,50 @@
 {
- "mail_date": "2026-11-30",
+ "mail_date": "2026-12-01",
  "send": true,
- "subject": "Stonks Europa 30/11 – 2 oportunidades",
- "n_opportunities": 2,
- "n_cards": 2,
+ "subject": "Stonks Europa 01/12 – 8 oportunidades",
+ "n_opportunities": 8,
+ "n_cards": 8,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "WLN",
-   "marker": "WLN",
-   "company": "WORLDLINE",
-   "country": "Francia",
+   "ticker": "VANQ",
+   "marker": "VANQ",
+   "company": "Vanquis Banking Group plc",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "SDF",
+   "marker": "SDF",
+   "company": "K+S Aktiengesellschaft",
+   "country": "Alemania",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "ALHG",
-   "marker": "ALHG",
-   "company": "LOUIS HACHETTE GROUP S.A.",
-   "country": "Francia",
+   "ticker": "NEM",
+   "marker": "NEM",
+   "company": "Nemetschek SE",
+   "country": "Alemania",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "2 compras pasan los filtros. Destacan WLN, ALHG.",
- "alerts": [
-  "Alemania: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
- ],
+ "default_resumen": "8 compras pasan los filtros, 1 con tres estrellas. Destacan VANQ, SDF, NEM.",
+ "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9157,
-  "GBP": 0.83504,
-  "USD": 1.0957
+  "CHF": 0.9153,
+  "GBP": 0.8349,
+  "USD": 1.0894
  },
- "plain_text": "Stonks Europa 30/11: 2 oportunidades.\nWLN ★ · 50.720 € · Pierre-Antoine VACHERON (directivo (DIRECTEUR GENERAL))\nALHG ★ · 2,08 M€ · HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré (consejero (Administrateur de Louis Hachette Group))\nAvisos: Alemania: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
- "html_bytes": 29458,
+ "plain_text": "Stonks Europa 01/12: 8 oportunidades.\nVANQ ★★★ · 156.136 € · Dave Watts (directivo (Chief Financial Officer), y 2 más)\nSDF ★★ · 114.650 € · Dr. Jens Christian Keuthen (miembro del consejo ejecutivo (Vorstand), y 3 más)\nNEM ★★ · 101.200 € · Kurt Dobitsch (miembro del consejo de supervisión (Aufsichtsrat))\nHDD ★★ · 79.144 € · Jürgen Otto (miembro del consejo ejecutivo (Vorstand))\nZAL ★★ · 15,72 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\n2GB ★ · 84.149 € · Pablo Hofelich (miembro del consejo ejecutivo (Vorstand), y 1 más)\nSOI ★ · 27,02 M€ · Fonds Stratégique de Participations SAS (consejero (ADMINISTRATEUR))\nALHG ★ · 2,21 M€ · HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré (consejero (Administrateur de Louis Hachette Group))",
+ "html_bytes": 73881,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-11-30/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-11-30/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-01/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-01/mail.html"
 }
