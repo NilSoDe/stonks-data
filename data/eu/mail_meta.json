@@ -1,50 +1,50 @@
 {
- "mail_date": "2026-12-01",
+ "mail_date": "2026-12-02",
  "send": true,
- "subject": "Stonks Europa 01/12 – 8 oportunidades",
- "n_opportunities": 8,
- "n_cards": 8,
+ "subject": "Stonks Europa 02/12 – 3 oportunidades",
+ "n_opportunities": 3,
+ "n_cards": 3,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "VANQ",
-   "marker": "VANQ",
-   "company": "Vanquis Banking Group plc",
+   "ticker": "REP",
+   "marker": "REP",
+   "company": "REPSOL, S.A.",
+   "country": "España",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "HTG",
+   "marker": "HTG",
+   "company": "Hunting PLC",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "SDF",
-   "marker": "SDF",
-   "company": "K+S Aktiengesellschaft",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "NEM",
-   "marker": "NEM",
-   "company": "Nemetschek SE",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
+   "ticker": "DLN",
+   "marker": "DLN",
+   "company": "Derwent London plc",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "8 compras pasan los filtros, 1 con tres estrellas. Destacan VANQ, SDF, NEM.",
+ "default_resumen": "3 compras pasan los filtros. Destacan REP, HTG, DLN.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9153,
-  "GBP": 0.8349,
-  "USD": 1.0894
+  "CHF": 0.9193,
+  "GBP": 0.83543,
+  "USD": 1.0907
  },
- "plain_text": "Stonks Europa 01/12: 8 oportunidades.\nVANQ ★★★ · 156.136 € · Dave Watts (directivo (Chief Financial Officer), y 2 más)\nSDF ★★ · 114.650 € · Dr. Jens Christian Keuthen (miembro del consejo ejecutivo (Vorstand), y 3 más)\nNEM ★★ · 101.200 € · Kurt Dobitsch (miembro del consejo de supervisión (Aufsichtsrat))\nHDD ★★ · 79.144 € · Jürgen Otto (miembro del consejo ejecutivo (Vorstand))\nZAL ★★ · 15,72 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\n2GB ★ · 84.149 € · Pablo Hofelich (miembro del consejo ejecutivo (Vorstand), y 1 más)\nSOI ★ · 27,02 M€ · Fonds Stratégique de Participations SAS (consejero (ADMINISTRATEUR))\nALHG ★ · 2,21 M€ · HAVAS SAS Société par actions simplifiée personne morale liée à Yannick Bolloré (consejero (Administrateur de Louis Hachette Group))",
- "html_bytes": 73881,
+ "plain_text": "Stonks Europa 02/12: 3 oportunidades.\nREP ★ · 426.150 € · Josu Jon Imaz San Miguel (directivo (CONSEJERO DELEGADO))\nHTG ★ · 63.201 € · Paula Harris (consejero no ejecutivo (Non-executive Director))\nDLN ★ · 600.697 € · Genee Murphy (directivo (Person closely associated with Jonathan Murphy, Chief Executive (a PDMR)))",
+ "html_bytes": 39048,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-01/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-01/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-02/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-02/mail.html"
 }

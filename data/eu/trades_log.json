@@ -288,6 +288,13 @@
    "value_eur": 84500
   }
  ],
+ "ES0173516115": [
+  {
+   "date": "2026-12-02",
+   "name": "JOSU JON IMAZ SAN MIGUEL",
+   "value_eur": 426150
+  }
+ ],
  "FR0000121972": [
   {
    "date": "2026-11-24",
@@ -336,6 +343,20 @@
    "date": "2026-11-30",
    "name": "Pierre-Antoine VACHERON",
    "value_eur": 50720
+  }
+ ],
+ "GB0002652740": [
+  {
+   "date": "2026-12-02",
+   "name": "Genee Murphy",
+   "value_eur": 600697
+  }
+ ],
+ "GB0004478896": [
+  {
+   "date": "2026-12-02",
+   "name": "Paula Harris",
+   "value_eur": 63201
   }
  ],
  "GB0004915632": [
