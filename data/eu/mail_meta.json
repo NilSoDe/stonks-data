@@ -1,50 +1,32 @@
 {
- "mail_date": "2026-12-02",
+ "mail_date": "2026-12-03",
  "send": true,
- "subject": "Stonks Europa 02/12 – 3 oportunidades",
- "n_opportunities": 3,
- "n_cards": 3,
+ "subject": "Stonks Europa 03/12 – 1 oportunidad",
+ "n_opportunities": 1,
+ "n_cards": 1,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "REP",
-   "marker": "REP",
-   "company": "REPSOL, S.A.",
-   "country": "España",
+   "ticker": "MTX",
+   "marker": "MTX",
+   "company": "MTU Aero Engines AG",
+   "country": "Alemania",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "HTG",
-   "marker": "HTG",
-   "company": "Hunting PLC",
-   "country": "Reino Unido",
-   "currency": "GBP",
-   "currency_symbol": "£",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "DLN",
-   "marker": "DLN",
-   "company": "Derwent London plc",
-   "country": "Reino Unido",
-   "currency": "GBP",
-   "currency_symbol": "£",
-   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "3 compras pasan los filtros. Destacan REP, HTG, DLN.",
+ "default_resumen": "1 compra pasa los filtros. Destacan MTX.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9193,
-  "GBP": 0.83543,
-  "USD": 1.0907
+  "CHF": 0.9223,
+  "GBP": 0.83385,
+  "USD": 1.0856
  },
- "plain_text": "Stonks Europa 02/12: 3 oportunidades.\nREP ★ · 426.150 € · Josu Jon Imaz San Miguel (directivo (CONSEJERO DELEGADO))\nHTG ★ · 63.201 € · Paula Harris (consejero no ejecutivo (Non-executive Director))\nDLN ★ · 600.697 € · Genee Murphy (directivo (Person closely associated with Jonathan Murphy, Chief Executive (a PDMR)))",
- "html_bytes": 39048,
+ "plain_text": "Stonks Europa 03/12: 1 oportunidad.\nMTX ★ · 99.782 € · Katja Garcia Vila (miembro del consejo ejecutivo (Vorstand))",
+ "html_bytes": 18619,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-02/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-02/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-03/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-03/mail.html"
 }
