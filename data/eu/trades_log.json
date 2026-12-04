@@ -121,6 +121,13 @@
    "value_eur": 101200
   }
  ],
+ "DE0007010803": [
+  {
+   "date": "2026-12-04",
+   "name": "Graser, Nikolas",
+   "value_eur": 4776901
+  }
+ ],
  "DE0007314007": [
   {
    "date": "2026-12-01",
@@ -225,6 +232,11 @@
    "date": "2026-12-01",
    "name": "Aktieselskabet af 1.2.2017",
    "value_eur": 15716249
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Aktieselskabet af 1.2.2017",
+   "value_eur": 881377
   }
  ],
  "ES0105025003": [
@@ -286,6 +298,11 @@
    "date": "2026-11-24",
    "name": "ABRAHAM FRANKLIN SILVERSTEIN",
    "value_eur": 124088
+  },
+  {
+   "date": "2026-12-04",
+   "name": "GERMAN DE LA FUENTE ESCAMILLA",
+   "value_eur": 108900
   }
  ],
  "ES0167050915": [
@@ -466,6 +483,13 @@
    "value_eur": 61516
   }
  ],
+ "GB00BPVDXX64": [
+  {
+   "date": "2026-12-04",
+   "name": "Baby Blythe Investments",
+   "value_eur": 2386117
+  }
+ ],
  "GB00BTQGS779": [
   {
    "date": "2026-11-27",
@@ -478,6 +502,13 @@
    "date": "2026-11-16",
    "name": "Mark Allan",
    "value_eur": 141543
+  }
+ ],
+ "IE00B010DT83": [
+  {
+   "date": "2026-12-04",
+   "name": "Paul Graham",
+   "value_eur": 77480
   }
  ],
  "IE00BWY4ZF18": [
@@ -495,6 +526,30 @@
    "date": "2026-11-19",
    "name": "Orla O’Gorman",
    "value_eur": 69450
+  }
+ ],
+ "IT0004195308": [
+  {
+   "date": "2026-12-04",
+   "name": "GUDERIAN SPA",
+   "value_eur": 244453
+  }
+ ],
+ "JE00BJ1DLW90": [
+  {
+   "date": "2026-12-04",
+   "name": "Paco Ybarra",
+   "value_eur": 346763
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Laurie Fitch",
+   "value_eur": 11985
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Lucinda Bell",
+   "value_eur": 17419
   }
  ],
  "NGSEPLAT0008": [

@@ -1,32 +1,50 @@
 {
- "mail_date": "2026-12-03",
+ "mail_date": "2026-12-04",
  "send": true,
- "subject": "Stonks Europa 03/12 – 1 oportunidad",
- "n_opportunities": 1,
- "n_cards": 1,
+ "subject": "Stonks Europa 04/12 – 7 oportunidades",
+ "n_opportunities": 7,
+ "n_cards": 7,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "MTX",
-   "marker": "MTX",
-   "company": "MTU Aero Engines AG",
+   "ticker": "EMG",
+   "marker": "EMG",
+   "company": "Man Group plc",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "RAA",
+   "marker": "RAA",
+   "company": "RATIONAL Aktiengesellschaft",
    "country": "Alemania",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "SAN",
+   "marker": "SAN",
+   "company": "BANCO SANTANDER, S.A.",
+   "country": "España",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "1 compra pasa los filtros. Destacan MTX.",
+ "default_resumen": "7 compras pasan los filtros. Destacan EMG, RAA, SAN.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9223,
-  "GBP": 0.83385,
-  "USD": 1.0856
+  "CHF": 0.9187,
+  "GBP": 0.834,
+  "USD": 1.0827
  },
- "plain_text": "Stonks Europa 03/12: 1 oportunidad.\nMTX ★ · 99.782 € · Katja Garcia Vila (miembro del consejo ejecutivo (Vorstand))",
- "html_bytes": 18619,
+ "plain_text": "Stonks Europa 04/12: 7 oportunidades.\nEMG ★★ · 376.167 € · Paco Ybarra (consejero no ejecutivo (Non-Executive Director, Man Group plc), y 2 más)\nRAA ★★ · 4,78 M€ · Nikolas Graser (otro directivo)\nSAN ★ · 108.900 € · German De La Fuente Escamilla (consejero (CONSEJERO))\nCCR ★ · 77.480 € · Paul Graham (directivo (Person discharging managerial responsibilities (Chief Commercial Officer)))\nAPN ★ · 2,39 M€ · Baby Blythe Investments (consejero no ejecutivo (Person Closely Associated with Andy Bell, PDMR / Non-Executive Chairman))\nZAL ★ · 881.377 € · Aktieselskabet af 1.2.2017 (otro directivo)\nMOL ★ · 244.453 € · Guderian Spa (consejero (Amministratore (vinculada a Marco Pescarmona)))",
+ "html_bytes": 64335,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-03/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-03/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-04/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-04/mail.html"
 }
