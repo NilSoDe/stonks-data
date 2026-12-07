@@ -1,49 +1,49 @@
 {
- "mail_date": "2026-12-04",
+ "mail_date": "2026-12-07",
  "send": true,
- "subject": "Stonks 04/12 – 7 oportunidades",
+ "subject": "Stonks 07/12 – 7 oportunidades",
  "n_opportunities": 7,
  "n_cards": 7,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "GPRE",
-   "marker": "GPRE",
-   "company": "Green Plains Inc.",
+   "ticker": "XRN",
+   "marker": "XRN",
+   "company": "Chiron Real Estate Inc.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "ABTC",
-   "marker": "ABTC",
-   "company": "American Bitcoin Corp.",
+   "ticker": "ECVT",
+   "marker": "ECVT",
+   "company": "Ecovyst Inc.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "FIVN",
-   "marker": "FIVN",
-   "company": "Five9, Inc.",
+   "ticker": "FUN",
+   "marker": "FUN",
+   "company": "Six Flags Entertainment Corporation/New",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   }
  ],
- "default_resumen": "7 compras pasan los filtros, 3 con tres estrellas. Destacan GPRE, ABTC, FIVN.",
+ "default_resumen": "7 compras pasan los filtros, 1 con tres estrellas. Destacan XRN, ECVT, FUN.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 04/12: 7 oportunidades.\nGPRE ★★★ · 346.772 $ · Carl J. Grassi (consejero, y 4 más)\nABTC ★★★ · 4,31 M$ · Richard Busch (consejero, y 1 más)\nFIVN ★★★ · 288.750 $ · Sudhakar Ramakrishna (consejero)\nFUN ★★ · 4,08 M$ · Rehan Jaffer (consejero)\nCGON ★★ · 1,71 M$ · Arthur Kuan (CEO)\nADEA ★★ · 260.971 $ · Daniel M Moloney (consejero, y 1 más)\nNTB ★ · 268.500 $ · Mark T Lynch (consejero)",
- "html_bytes": 69604,
+ "plain_text": "Stonks 07/12: 7 oportunidades.\nXRN ★★★ · 1,43 M$ · Matthew Fitzsimmons Whitlock (Chief Investment Officer, y 2 más)\nECVT ★★ · 110.089 $ · Donald L. Althoff (consejero, y 1 más)\nFUN ★★ · 1,84 M$ · Rehan Jaffer (consejero)\nLOMA ★★ · 31,44 M$ · Marcos Marcelo Mindlin (consejero)\nPLBY ★★ · 1,60 M$ · Holding S.A R.L. Docler (consejero y accionista del 10%)\nHSIC ★★ · 833.130 $ · William K Daniel (consejero)\nNBBK ★ · 103.600 $ · Joseph P Campanelli (presidente y CEO)",
+ "html_bytes": 66484,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-04/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-04/mail.html",
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-07/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-07/mail.html",
  "infografia": "data/infografia.html",
- "infografia_bytes": 93567,
- "infografia_nombre": "stonks_infografia_04-12.html"
+ "infografia_bytes": 90296,
+ "infografia_nombre": "stonks_infografia_07-12.html"
 }
