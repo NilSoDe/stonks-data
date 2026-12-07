@@ -1,36 +1,34 @@
-# Señales Stonks Europa – mail del 04/12/2026
+# Señales Stonks Europa – mail del 07/12/2026
 
-Periodo: registros publicados del 03/12 al 03/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
+Periodo: registros publicados del 04/12 al 06/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
 
 ## AVISOS
 
-- Reino Unido: 4 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/touchstar--tst/director-pdmr-shareholding/9908317, https://www.investegate.co.uk/announcement/gnw/sydbank-a-s-sydbank-ord-shs--0mge/transactions-with-shares-in-al-sydbank-by-man-/9907983, https://www.investegate.co.uk/announcement/rns/chapel-down-group--cdgp/director-dealing-late-notification/9906191, https://www.investegate.co.uk/announcement/rns/nanoco-group--nano/director-pdmr-shareholding-/9906208
+- Reino Unido: 7 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/hays--has/director-pdmr-shareholding/9910695, https://www.investegate.co.uk/announcement/rns/power-probe-plc--pwr/director-pdmr-shareholding/9910615, https://www.investegate.co.uk/announcement/rns/franchise-brands--fran/director-s-dealing-/9910361, https://www.investegate.co.uk/announcement/rns/china-pacific-insurance-group-co-ltd--cpic/pdmr-shareholding/9909520, https://www.investegate.co.uk/announcement/rns/china-pacific-insurance-group-co-ltd--cpic/director-pdmr-shareholding/9909509, https://www.investegate.co.uk/announcement/rns/rentguarantor-holdings-plc--rgg/directors-dealings/9908539
 
 ## Oportunidades
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | EMG | Man Group plc | Paco Ybarra (Consejero no ejecutivo (Non-Executive Director, Man Group plc)), Laurie Fitch (Consejero no ejecutivo (Senior Independent Director, Man Group plc)), Lucinda Bell (Consejero no ejecutivo (Non-Executive Director, Man Group plc)) | 376,167 € | 98.1% | 2.966 GBP | 3 | Sin historial | Compra grande: 376.167 €; Cluster: 3 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| ES | SAN | BANCO SANTANDER, S.A. | GERMAN DE LA FUENTE ESCAMILLA (Consejero (CONSEJERO)) | 108,900 € | 98.8% | 10.846 EUR | 3 | Sin historial | Cluster: 3 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| DE | RAA | RATIONAL Aktiengesellschaft | Graser, Nikolas (Otro directivo) | 4,776,901 € | 44.8% | 642.0 EUR | 1 | Primera compra en 3 años | Compra grande: 4.776.901 €; Primera compra en mercado en 3 años (oportunista) |  |
-| GB | CCR | C&C Group plc | Paul Graham (Directivo (Person discharging managerial responsibilities (Chief Commercial Officer))) | 77,480 € | 96.9% | 1.1159999999999999 GBP | 1 | Sin historial |  | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| GB | APN | Applied Nutrition plc | Baby Blythe Investments (Consejero no ejecutivo (Person Closely Associated with Andy Bell, PDMR / Non-Executive Chairman)) | 2,386,117 € | 54.5% | 2.895 GBP | 1 | Sin historial | Compra grande: 2.386.117 € | Penny stock: alta volatilidad y diferencial amplio; Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| DE | ZAL | Zalando SE | Aktieselskabet af 1.2.2017 (Otro directivo) | 881,377 € | 86.9% | 28.82 EUR | 1 | Primera compra en 3 años | Compra grande: 881.377 €; Primera compra en mercado en 3 años (oportunista) | Compra a través de una entidad o persona vinculada, no del directivo directamente |
-| IT | MOL | MOLTIPLY GROUP | GUDERIAN SPA (Consejero (Amministratore (vinculada a Marco Pescarmona))) | 244,453 € | 35.3% | 35.15 EUR | 1 | Sin historial |  | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | APN | Applied Nutrition plc | Tony Buffin (Consejero no ejecutivo (PDMR / Non-Executive Director)) | 176,202 € | 54.5% | 3.025 GBP | 2 | Sin historial | Cluster: 2 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| DE | KGX | KION GROUP AG | Larsson, Hans Michael (Directivo (consejo ejecutivo)) | 183,502 € | 53.4% | 31.84 EUR | 1 | Primera compra en 3 años | Primera compra en mercado en 3 años (oportunista) |  |
+| GB | FUTR | Future plc | Mark Brooker (Consejero no ejecutivo (Chairman (PDMR))) | 61,661 € | 90.7% | 2.468 GBP | 1 | Sin historial |  | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| DE | ZAL | Zalando SE | Aktieselskabet af 1.2.2017 (Otro directivo) | 7,262,029 € | 86.9% | 28.33 EUR | 1 | Primera compra en 3 años | Compra grande: 7.262.029 €; Primera compra en mercado en 3 años (oportunista) | Compra a través de una entidad o persona vinculada, no del directivo directamente |
+| GB | GLB | Glanbia plc | Paul Duffy and ( Christina McCann (Consejero no ejecutivo (Group Chairman, Non-Executive Director and Person Discharging Managerial Responsibility and Person Closely Associated to (1))) | 90,050 € | 86.5% | 18.6 EUR | 1 | Sin historial |  | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
 | País | Valor | Importe | Float | Motivo |
 |---|---|---|---|---|
-| GB | Neo Energy Metals plc | 96,883 € | 97.3% | Capitalización de 19 M€ (mínimo 45 M€) |
-| GB | Cirata plc | 53,797 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| CH | Arbonia AG | 52,248 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Severfield plc | 35,971 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Quantum Helium Limited | 35,839 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | EJF Investments Ltd | 23,767 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| CH | Emmi AG | 22,201 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Metlen Energy & Metals PLC | 12,870 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| ES | GESTAMP AUTOMOCION, S.A. | 9,135 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| CH | Alpine Select AG | 1,905 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Palace Capital PLC | 1,253,546 € | 90.0% | Capitalización de 31 M€ (mínimo 45 M€) |
+| IT | BANCA POPOLARE ALTO ADIGE | 171,056 € | Sin dato | Sin datos de mercado en TradingView (float sin verificar) |
+| GB | Staffline Group plc | 100,674 € | 39.4% | Liquidez baja: 52 mil € negociados al día (mínimo 400.000 €) |
+| GB | RentGuarantor Holdings Plc | 51,543 € | 76.5% | Liquidez baja: 279 mil € negociados al día (mínimo 400.000 €) |
+| GB | Dunelm Group plc | 21,152 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| IT | CONFINVEST F.L. | 14,657 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| DE | FORTEC Elektronik Aktiengesellschaft | 6,052 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Neo Energy Metals plc | 5,960 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| DE | Nexum Group AG | 3,200 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| IT | MONDO TV | 2,634 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| ES | MIQUEL Y COSTAS & MIQUEL, S.A. | 267 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | FR | PATRIMOINE ET COMMERCE | 45 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | The European Smaller Companies Trust PLC | 15 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |

@@ -183,6 +183,13 @@
    "value_eur": 99398
   }
  ],
+ "DE000KGX8881": [
+  {
+   "date": "2026-12-07",
+   "name": "Larsson, Hans Michael",
+   "value_eur": 183502
+  }
+ ],
  "DE000KSAG888": [
   {
    "date": "2026-11-17",
@@ -237,6 +244,11 @@
    "date": "2026-12-04",
    "name": "Aktieselskabet af 1.2.2017",
    "value_eur": 881377
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Aktieselskabet af 1.2.2017",
+   "value_eur": 7262029
   }
  ],
  "ES0105025003": [
@@ -488,6 +500,11 @@
    "date": "2026-12-04",
    "name": "Baby Blythe Investments",
    "value_eur": 2386117
+  },
+  {
+   "date": "2026-12-07",
+   "name": "Tony Buffin",
+   "value_eur": 176202
   }
  ],
  "GB00BTQGS779": [
@@ -502,6 +519,20 @@
    "date": "2026-11-16",
    "name": "Mark Allan",
    "value_eur": 141543
+  }
+ ],
+ "GB00BYZN9041": [
+  {
+   "date": "2026-12-07",
+   "name": "Mark Brooker",
+   "value_eur": 61661
+  }
+ ],
+ "IE0000669501": [
+  {
+   "date": "2026-12-07",
+   "name": "Paul Duffy and ( Christina McCann",
+   "value_eur": 90050
   }
  ],
  "IE00B010DT83": [

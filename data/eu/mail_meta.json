@@ -1,50 +1,50 @@
 {
- "mail_date": "2026-12-04",
+ "mail_date": "2026-12-07",
  "send": true,
- "subject": "Stonks Europa 04/12 – 7 oportunidades",
- "n_opportunities": 7,
- "n_cards": 7,
+ "subject": "Stonks Europa 07/12 – 5 oportunidades",
+ "n_opportunities": 5,
+ "n_cards": 5,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "EMG",
-   "marker": "EMG",
-   "company": "Man Group plc",
-   "country": "Reino Unido",
-   "currency": "GBP",
-   "currency_symbol": "£",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "RAA",
-   "marker": "RAA",
-   "company": "RATIONAL Aktiengesellschaft",
+   "ticker": "ZAL",
+   "marker": "ZAL",
+   "company": "Zalando SE",
    "country": "Alemania",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "SAN",
-   "marker": "SAN",
-   "company": "BANCO SANTANDER, S.A.",
-   "country": "España",
+   "ticker": "APN",
+   "marker": "APN",
+   "company": "Applied Nutrition plc",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "KGX",
+   "marker": "KGX",
+   "company": "KION GROUP AG",
+   "country": "Alemania",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "7 compras pasan los filtros. Destacan EMG, RAA, SAN.",
+ "default_resumen": "5 compras pasan los filtros. Destacan ZAL, APN, KGX.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9187,
-  "GBP": 0.834,
-  "USD": 1.0827
+  "CHF": 0.9223,
+  "GBP": 0.83413,
+  "USD": 1.0801
  },
- "plain_text": "Stonks Europa 04/12: 7 oportunidades.\nEMG ★★ · 376.167 € · Paco Ybarra (consejero no ejecutivo (Non-Executive Director, Man Group plc), y 2 más)\nRAA ★★ · 4,78 M€ · Nikolas Graser (otro directivo)\nSAN ★ · 108.900 € · German De La Fuente Escamilla (consejero (CONSEJERO))\nCCR ★ · 77.480 € · Paul Graham (directivo (Person discharging managerial responsibilities (Chief Commercial Officer)))\nAPN ★ · 2,39 M€ · Baby Blythe Investments (consejero no ejecutivo (Person Closely Associated with Andy Bell, PDMR / Non-Executive Chairman))\nZAL ★ · 881.377 € · Aktieselskabet af 1.2.2017 (otro directivo)\nMOL ★ · 244.453 € · Guderian Spa (consejero (Amministratore (vinculada a Marco Pescarmona)))",
- "html_bytes": 64335,
+ "plain_text": "Stonks Europa 07/12: 5 oportunidades.\nZAL ★★ · 7,26 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nAPN ★ · 176.202 € · Tony Buffin (consejero no ejecutivo (PDMR / Non-Executive Director))\nKGX ★ · 183.502 € · Hans Michael Larsson (miembro del consejo ejecutivo (Vorstand))\nFUTR ★ · 61.661 € · Mark Brooker (consejero no ejecutivo (Chairman (PDMR)))\nGLB ★ · 90.050 € · Paul Duffy and ( Christina McCann (consejero no ejecutivo (Group Chairman, Non-Executive Director and Person Discharging Managerial Responsibility and Person Closely Associated to (1)))",
+ "html_bytes": 51845,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-04/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-04/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-07/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-07/mail.html"
 }
