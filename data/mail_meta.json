@@ -4,7 +4,7 @@
  "subject": "Stonks 08/12 – 15 oportunidades",
  "n_opportunities": 15,
  "n_cards": 11,
- "discarded_floor": 50000,
+ "discarded_floor": 100000,
  "news_for": [
   {
    "ticker": "GLXY",
@@ -39,10 +39,10 @@
  "amounts_currency": "USD",
  "fx_eur": {},
  "plain_text": "Stonks 08/12: 15 oportunidades.\nGLXY ★★★ · 2,00 M$ · Michael Novogratz (CEO y accionista del 10%)\nTISI ★★★ · 840.697 $ · Clinton William Roeder (CFO)\nTMC ★★ · 115.475 $ · Liam M Mallon (consejero)\nABTC ★★ · 2,12 M$ · Justin Mateen (consejero)\nCUBI ★★ · 359.845 $ · Samvir S. Sidhu (CEO)\nBHVN ★★ · 2,84 M$ · John Yetimoglu (consejero)\nASND ★★ · 477.424 $ · Jean Jacques Bienaime (consejero)\nFRME ★★ · 400.550 $ · Michael J Stewart (presidente)\nAMPX ★★ · 373.995 $ · Donald R Dixon (consejero)\nGRAB ★★ · 100.260 $ · Steven Tishman (consejero)\nBBCI ★ · 246.839 $ · See Yuen Loo (CEO y accionista del 10%)\nTXO ★ · 1,74 M$ · Bob R Simpson (consejero y accionista del 10%)\nFSBC ★ · 198.450 $ · Robert Truxtun Perry-Smith (consejero)\nBH ★ · 682.669 $ · Sardar Biglari, (presidente del consejo, CEO y accionista del 10%)\nLAB ★ · 1,60 M$ · Casdin Partners Master Fund, L.P. (consejero y accionista del 10%)",
- "html_bytes": 93517,
+ "html_bytes": 93670,
  "max_bytes": 101000,
- "report_url": "",
- "web_url": "",
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-08/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-08/mail.html",
  "infografia": "data/infografia.html",
  "infografia_bytes": 146295,
  "infografia_nombre": "stonks_infografia_08-12.html"
