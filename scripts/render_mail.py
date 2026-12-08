@@ -559,7 +559,7 @@ def render(kind: str, src: Path, web: bool = False, report_url: str | None = Non
                  estrellas=stars(n, acc), insignias="&nbsp; ".join(b for b in badges if b),
                  insider=f"<b>{ins}</b>" + (f'&nbsp; <a href="{link}" style="color:{INK3};font-size:11px;">Form 4</a>' if link else ""),
                  cargo=role if others else cargo, otros_insiders=others,
-                 importe=money(o["total_value"], sym), precio=precio,
+                 importe=money(o["total_value"], sym), precio=precio, etiqueta_precio="PRECIO",
                  **ficha_rows(o, eu, res, i, web or k <= N_FULL, cluster),
                  por_que=lines(phrases(o["positives"]) or ["Compra en mercado abierto."], T3,
                                f"{{{{noticia_favor_{tk}}}}}" if news else ""),
