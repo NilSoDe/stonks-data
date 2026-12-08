@@ -13,6 +13,7 @@ PLANTILLA DEL MAIL STONKS (diseño pastel, el mismo de la infografía: turquesa,
     fondo (consejo):        igual con background:#5B7FB8 y el texto FONDO (CONSEJO)
     ya salió:               <span style="border:1px dashed #6F8284;color:#6F8284;font-size:9px;letter-spacing:1px;font-weight:bold;padding:2px 7px;border-radius:9px;white-space:nowrap;">YA SALI&#211; EL DD/MM</span>
 - {{tercera}}: la tercera cifra de la tarjeta. A mano: <td width="33%" style="background:#FFFFFF;border:1px solid #DCE8E5;border-radius:12px;padding:6px 7px;"><div style="font-size:8px;letter-spacing:1px;color:#6F8284;font-weight:bold;">CLUSTER 30D</div><div style="font-size:15px;font-weight:bold;white-space:nowrap;">N insiders</div></td>
+- {{etiqueta_precio}} y {{precio}}: render_mail.py pone "PRECIO" y la cotización actual. A mano (respaldo): si tienes la cotización actual comprobada, "PRECIO" y esa cifra; si solo tienes el precio del Form 4, "PRECIO INSIDER" y el precio medio que pagó el insider. Nunca pongas el precio del insider con la etiqueta "PRECIO".
 - {{ficha}}: barras, rendimiento, ratios, float y pie de la tarjeta (los genera render_mail.py; a mano, vacío).
 - {{por_que}} y {{riesgo}}: una línea por motivo con un punto de color delante:
     <div style="font-size:12px;line-height:18px;color:#4B6264;"><span style="color:#59B8A6;">&#9679;</span>&nbsp; Texto.</div>   (a favor: #59B8A6; riesgo: #E5735E)
@@ -58,7 +59,7 @@ PLANTILLA DEL MAIL STONKS (diseño pastel, el mismo de la infografía: turquesa,
       <div style="font-size:13px;margin-top:6px;">{{insider}}, {{cargo}}</div>{{otros_insiders}}
       <table width="100%" cellpadding="0" cellspacing="0" style="margin-top:10px;border-collapse:separate;border-spacing:4px 0;"><tr>
         <td width="33%" style="background:#D3EBE6;border:1px solid #9AD6CC;border-radius:12px;padding:6px 7px;"><div style="font-size:8px;letter-spacing:1px;color:#6F8284;font-weight:bold;">IMPORTE</div><div style="font-size:15px;font-weight:bold;color:#1D6A5F;white-space:nowrap;">{{importe}}</div></td>
-        <td width="33%" style="background:#FFFFFF;border:1px solid #DCE8E5;border-radius:12px;padding:6px 7px;"><div style="font-size:8px;letter-spacing:1px;color:#6F8284;font-weight:bold;">PRECIO</div><div style="font-size:15px;font-weight:bold;white-space:nowrap;">{{precio}}</div></td>
+        <td width="33%" style="background:#FFFFFF;border:1px solid #DCE8E5;border-radius:12px;padding:6px 7px;"><div style="font-size:8px;letter-spacing:1px;color:#6F8284;font-weight:bold;">{{etiqueta_precio}}</div><div style="font-size:15px;font-weight:bold;white-space:nowrap;">{{precio}}</div></td>
         {{tercera}}
       </tr></table>{{ficha}}
       <div style="margin-top:8px;">{{por_que}}{{riesgo}}</div>{{pie}}
