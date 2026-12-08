@@ -249,6 +249,11 @@
    "date": "2026-12-07",
    "name": "Aktieselskabet af 1.2.2017",
    "value_eur": 7262029
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Aktieselskabet af 1.2.2017",
+   "value_eur": 5148165
   }
  ],
  "ES0105025003": [
@@ -336,6 +341,23 @@
    "date": "2026-11-24",
    "name": "François JACKOW",
    "value_eur": 180094
+  }
+ ],
+ "FR0000131757": [
+  {
+   "date": "2026-12-08",
+   "name": "Christel Bories",
+   "value_eur": 1177863
+  },
+  {
+   "date": "2026-12-08",
+   "name": "VIRGINIE DE CHASSEY DUBAN",
+   "value_eur": 100590
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Charles Nouel",
+   "value_eur": 101372
   }
  ],
  "FR0013227113": [
@@ -445,6 +467,13 @@
    "value_eur": 23596
   }
  ],
+ "GB00B1VNSX38": [
+  {
+   "date": "2026-12-08",
+   "name": "Mark Clare",
+   "value_eur": 59735
+  }
+ ],
  "GB00B1Z4ST84": [
   {
    "date": "2026-11-13",
@@ -479,6 +508,13 @@
    "date": "2026-11-24",
    "name": "Charlie Green",
    "value_eur": 297286
+  }
+ ],
+ "GB00B6TKHP66": [
+  {
+   "date": "2026-12-08",
+   "name": "Ian Corfield",
+   "value_eur": 297182
   }
  ],
  "GB00BMWC6P49": [

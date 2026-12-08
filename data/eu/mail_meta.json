@@ -1,11 +1,20 @@
 {
- "mail_date": "2026-12-07",
+ "mail_date": "2026-12-08",
  "send": true,
- "subject": "Stonks Europa 07/12 – 5 oportunidades",
- "n_opportunities": 5,
- "n_cards": 5,
+ "subject": "Stonks Europa 08/12 – 4 oportunidades",
+ "n_opportunities": 4,
+ "n_cards": 4,
  "discarded_floor": 50000,
  "news_for": [
+  {
+   "ticker": "ERA",
+   "marker": "ERA",
+   "company": "ERAMET",
+   "country": "Francia",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
   {
    "ticker": "ZAL",
    "marker": "ZAL",
@@ -16,35 +25,26 @@
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "APN",
-   "marker": "APN",
-   "company": "Applied Nutrition plc",
+   "ticker": "STB",
+   "marker": "STB",
+   "company": "Secure Trust Bank PLC",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "KGX",
-   "marker": "KGX",
-   "company": "KION GROUP AG",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "5 compras pasan los filtros. Destacan ZAL, APN, KGX.",
+ "default_resumen": "4 compras pasan los filtros. Destacan ERA, ZAL, STB.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9223,
-  "GBP": 0.83413,
-  "USD": 1.0801
+  "CHF": 0.9259,
+  "GBP": 0.8367,
+  "USD": 1.0865
  },
- "plain_text": "Stonks Europa 07/12: 5 oportunidades.\nZAL ★★ · 7,26 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nAPN ★ · 176.202 € · Tony Buffin (consejero no ejecutivo (PDMR / Non-Executive Director))\nKGX ★ · 183.502 € · Hans Michael Larsson (miembro del consejo ejecutivo (Vorstand))\nFUTR ★ · 61.661 € · Mark Brooker (consejero no ejecutivo (Chairman (PDMR)))\nGLB ★ · 90.050 € · Paul Duffy and ( Christina McCann (consejero no ejecutivo (Group Chairman, Non-Executive Director and Person Discharging Managerial Responsibility and Person Closely Associated to (1)))",
- "html_bytes": 51845,
+ "plain_text": "Stonks Europa 08/12: 4 oportunidades.\nERA ★★ · 1,38 M€ · Christel Bories (directivo (Présidente Directrice Générale), y 2 más)\nZAL ★★ · 5,15 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nSTB ★ · 297.182 € · Ian Corfield (cargo no indicado)\nDRX ★ · 59.735 € · Mark Clare (consejero no ejecutivo (Senior Independent Director))",
+ "html_bytes": 42742,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-07/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-07/mail.html"
+ "report_url": "",
+ "web_url": ""
 }
