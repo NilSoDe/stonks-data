@@ -1,10 +1,10 @@
 {
- "mail_date": "2026-12-08",
+ "mail_date": "2026-12-09",
  "send": true,
- "subject": "Stonks 08/12 – 15 oportunidades",
- "n_opportunities": 15,
- "n_cards": 11,
- "discarded_floor": 100000,
+ "subject": "Stonks 09/12 – 10 oportunidades",
+ "n_opportunities": 10,
+ "n_cards": 10,
+ "discarded_floor": 50000,
  "news_for": [
   {
    "ticker": "GLXY",
@@ -16,34 +16,34 @@
    "amounts_currency": "USD"
   },
   {
-   "ticker": "TISI",
-   "marker": "TISI",
-   "company": "Team Inc",
+   "ticker": "RIG",
+   "marker": "RIG",
+   "company": "Transocean Ltd.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "TMC",
-   "marker": "TMC",
-   "company": "Tmc the Metals Co Inc.",
+   "ticker": "BHVN",
+   "marker": "BHVN",
+   "company": "Biohaven Ltd.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   }
  ],
- "default_resumen": "15 compras pasan los filtros, 2 con tres estrellas. Destacan GLXY, TISI, TMC.",
+ "default_resumen": "10 compras pasan los filtros, 1 con tres estrellas. Destacan GLXY, RIG, BHVN.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 08/12: 15 oportunidades.\nGLXY ★★★ · 2,00 M$ · Michael Novogratz (CEO y accionista del 10%)\nTISI ★★★ · 840.697 $ · Clinton William Roeder (CFO)\nTMC ★★ · 115.475 $ · Liam M Mallon (consejero)\nABTC ★★ · 2,12 M$ · Justin Mateen (consejero)\nCUBI ★★ · 359.845 $ · Samvir S. Sidhu (CEO)\nBHVN ★★ · 2,84 M$ · John Yetimoglu (consejero)\nASND ★★ · 477.424 $ · Jean Jacques Bienaime (consejero)\nFRME ★★ · 400.550 $ · Michael J Stewart (presidente)\nAMPX ★★ · 373.995 $ · Donald R Dixon (consejero)\nGRAB ★★ · 100.260 $ · Steven Tishman (consejero)\nBBCI ★ · 246.839 $ · See Yuen Loo (CEO y accionista del 10%)\nTXO ★ · 1,74 M$ · Bob R Simpson (consejero y accionista del 10%)\nFSBC ★ · 198.450 $ · Robert Truxtun Perry-Smith (consejero)\nBH ★ · 682.669 $ · Sardar Biglari, (presidente del consejo, CEO y accionista del 10%)\nLAB ★ · 1,60 M$ · Casdin Partners Master Fund, L.P. (consejero y accionista del 10%)",
- "html_bytes": 93670,
+ "plain_text": "Stonks 09/12: 10 oportunidades.\nGLXY ★★★ · 4,02 M$ · Michael Novogratz (CEO y accionista del 10%)\nRIG ★★ · 4,89 M$ · Frederik Wilhelm Mohn (consejero)\nBHVN ★★ · 4,48 M$ · John Yetimoglu (consejero)\nWHD ★★ · 821.612 $ · Gary L Rosenthal (consejero)\nESE ★★ · 394.276 $ · Jeremy Abson (consejero)\nCBIO ★★ · 10,00 M$ · Fairmount Funds Management LLC (consejero y accionista del 10%)\nCVBF ★ · 499.804 $ · George A Borba Jr (consejero)\nFSBC ★ · 197.450 $ · Robert Truxtun Perry-Smith (consejero)\nCCB ★ · 119.268 $ · Steven D Hovde (consejero y accionista del 10%)\nNTB ★ · 105.000 $ · Mark T Lynch (consejero)",
+ "html_bytes": 86754,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-08/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-08/mail.html",
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-09/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-09/mail.html",
  "infografia": "data/infografia.html",
- "infografia_bytes": 146295,
- "infografia_nombre": "stonks_infografia_08-12.html"
+ "infografia_bytes": 111630,
+ "infografia_nombre": "stonks_infografia_09-12.html"
 }
