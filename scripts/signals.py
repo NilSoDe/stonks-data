@@ -47,6 +47,7 @@ MAX_TRADE_AGE_DAYS = 30
 REPEAT_DAYS = 30
 CHASE_FLAG_PCT = 15      # aviso si cotiza un 15% por encima del precio del insider
 MAX_CHASE_PCT = 30       # descarte si ya cotiza más de un 30% por encima
+LOCAL_CCY_RATIO = 5      # precio del Form 4 a más de 5 veces la cotización: divisa local (ADR extranjero)
 SQUEEZE_SHORT = 10.0     # short interest (% del float) que se destaca
 SMALL_DELTA = 5.0        # aumento de posición simbólico
 BIG_DELTA = 50.0         # aumento de posición fuerte
@@ -348,11 +349,16 @@ def build(mail_date: date, historical: bool) -> int:
         elif cap is not None and cap < MIN_MARKET_CAP:
             reason = f"Capitalización de {cap / 1e6:.0f} M$ (mínimo 50 M$)"
 
-        price = money_float(f.get("Price")) or g["insiders"][0]["price"]
+        market_price = money_float(f.get("Price"))
+        price = market_price or g["insiders"][0]["price"]
         avg_vol = human_number(f.get("Avg Volume"))
         dollar_vol = avg_vol * price if avg_vol and price else None
         buy_price = sum(i["price"] * i["value"] for i in g["insiders"]) / max(g["total_value"], 1)
-        chase = 100 * (price / buy_price - 1) if price and buy_price else None
+        # ADR extranjeros (p. ej. LOMA, 07/12): el Form 4 puede dar precio e importe en la divisa local de la acción
+        # ordinaria. No se puede saber cuál ni convertirlo con seguridad: importe y comparación quedan "n/d".
+        local_ccy = bool(market_price and buy_price) and not (
+            1 / LOCAL_CCY_RATIO <= buy_price / market_price <= LOCAL_CCY_RATIO)
+        chase = 100 * (price / buy_price - 1) if price and buy_price and not local_ccy else None
         # 2.8 Liquidez real en dólares, además del float.
         if not reason and dollar_vol is not None and dollar_vol < LOW_DOLLAR_VOLUME:
             reason = f"Liquidez baja: {dollar_vol / 1e3:.0f} mil $ negociados al día (mínimo 500.000 $)"
@@ -387,6 +393,9 @@ def build(mail_date: date, historical: bool) -> int:
             flags.append("Form 4 no revisado")
         if not f:
             flags.append("Sin datos de mercado (Finviz/TradingView)")
+        if local_ccy:
+            flags.append(f"Form 4 en otra divisa (precio del insider {buy_price:,.2f} frente a {market_price:,.2f} $ en bolsa): "
+                         "importe y precio de compra sin verificar")
         # 2.7 Aumento de posición.
         if max_delta is not None:
             if max_delta >= BIG_DELTA:
@@ -407,7 +416,8 @@ def build(mail_date: date, historical: bool) -> int:
             "ticker": t, "company": g["company"],
             "tipo": "Persona" if any(i["tipo"] == "Persona" for i in g["insiders"]) else "Fondo (consejo)",
             "insiders": g["insiders"], "n_insiders": len({i["name"] for i in g["insiders"]}),
-            "total_value": g["total_value"], "avg_buy_price": round(buy_price, 2),
+            "total_value": g["total_value"], "avg_buy_price": None if local_ccy else round(buy_price, 2),
+            "importe_nd": local_ccy,
             "has_ceo_cfo": any(i["ceo_cfo"] for i in g["insiders"]),
             "float_finviz": fv, "float_tradingview": tv, "float_text": float_txt,
             "shs_float": f.get("Shs Float") or f.get("TV Shs Float", ""),

@@ -59,6 +59,14 @@ jobs:
           FORCE_SEC: ${{ github.event.inputs.force_sec }}
           FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python scripts/signals.py
+      - name: Salud de las fuentes (aviso si una falla 3 días seguidos)
+        if: github.event.inputs.fecha == ''
+        continue-on-error: true
+        run: python scripts/salud_fuentes.py us
+      - name: Registro de resultados de las señales (track record)
+        if: github.event.inputs.fecha == ''
+        continue-on-error: true
+        run: python scripts/track_record.py us
       - name: Generar la infografía
         continue-on-error: true
         run: |
@@ -86,6 +94,18 @@ jobs:
           else
             python scripts/render_mail.py us
           fi
+      - name: Guardar datos en bruto e infografía (artifact, 3 días)
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: datos-${{ github.run_id }}
+          path: |
+            data/latest.json
+            data/infografia.html
+            data/historico/infografia-*.html
+          if-no-files-found: ignore
+          retention-days: 3
       - name: Guardar cambios
         if: always()
         run: |

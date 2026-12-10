@@ -10,12 +10,11 @@ Periodo: registros publicados del 09/12 al 09/12. Alemania (BaFin), Suiza (SIX),
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | APN | Applied Nutrition plc | Peter Cowgill (Consejero no ejecutivo (PDMR / Non-Executive Director)), Deepti Velury (Consejero no ejecutivo (PDMR / Non-Executive Director)) | 197,192 € | 54.5% | 3.28 GBP | 4 | Sin historial | Cluster: 4 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| CH | PSPN | PSP Swiss Property AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 280,474 € | 99.4% | 148.1 CHF | 1 | Sin historial | Compra grande: 280.474 € | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| CH | AUTN | Autoneum Holding AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 63,147 € | 38.2% | 115.4 CHF | 1 | Sin historial |  | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| GB | CHG | Chemring Group PLC | Tony Wood (Directivo (Director/PDMR)) | 58,252 € | 94.9% | 5.95 GBP | 1 | Sin historial |  | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| DE | ZAL | Zalando SE | Aktieselskabet af 1.2.2017 (Otro directivo) | 5,012,539 € | 86.9% | 28.65 EUR | 1 | Primera compra en 3 años | Compra grande: 5.012.539 €; Primera compra en mercado en 3 años (oportunista) | Compra a través de una entidad o persona vinculada, no del directivo directamente |
-| FR | NEX | NEXANS | Antonio Cammisecra (Consejero (Administrateur)) | 58,165 € | 94.5% | 98.6 EUR | 1 | Sin historial |  | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | APN | Applied Nutrition plc | Peter Cowgill (Consejero no ejecutivo (PDMR / Non-Executive Director)), Deepti Velury (Consejero no ejecutivo (PDMR / Non-Executive Director)) | 197,192 € | 54.5% | 3.27 GBP | 4 | Sin historial | Cluster: 4 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| CH | PSPN | PSP Swiss Property AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 280,474 € | 99.4% | 148.8 CHF | 1 | Sin historial | Compra grande: 280.474 € | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| CH | AUTN | Autoneum Holding AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 63,147 € | 38.2% | 115.0 CHF | 1 | Sin historial |  | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | CHG | Chemring Group PLC | Tony Wood (Directivo (Director/PDMR)) | 58,252 € | 94.9% | 6.005 GBP | 1 | Sin historial |  | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| DE | ZAL | Zalando SE | Aktieselskabet af 1.2.2017 (Otro directivo) | 5,012,539 € | 86.9% | 29.01 EUR | 1 | Primera compra en 3 años | Compra grande: 5.012.539 €; Primera compra en mercado en 3 años (oportunista) | Compra a través de una entidad o persona vinculada, no del directivo directamente |
 
 ## Descartadas
 
@@ -24,9 +23,9 @@ Periodo: registros publicados del 09/12 al 09/12. Alemania (BaFin), Suiza (SIX),
 | ES | CIRSA ENTERPRISES, S.A. | 202,860 € | 23.8% | Float bajo el 30% |
 | CH | VZ Holding AG | 184,296 € | - | Plan de empleados, opciones u oferta pública (no es una compra de mercado) |
 | FR | ROCHE BOBOIS SA | 94,848 € | - | Operación fuera de mercado |
-| GB | ACG Metals Limited | 91,912 € | 63.6% | Liquidez baja: 166 mil € negociados al día (mínimo 400.000 €) |
+| GB | ACG Metals Limited | 91,912 € | 63.6% | Liquidez baja: 155 mil € negociados al día (mínimo 400.000 €) |
 | GB | The Lindsell Train Investment Trust plc | 80,945 € | Sin dato | Sin datos de mercado en TradingView (float sin verificar) |
-| CH | Bellevue Group AG | 67,741 € | 52.6% | Liquidez baja: 90 mil € negociados al día (mínimo 400.000 €) |
+| CH | Bellevue Group AG | 67,741 € | 52.6% | Liquidez baja: 89 mil € negociados al día (mínimo 400.000 €) |
 | GB | Real Estate Investors Plc | 36,395 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | ES | UNICAJA BANCO, S.A. | 32,300 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | DE | Nexum Group AG | 28,850 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |

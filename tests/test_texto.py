@@ -6,7 +6,7 @@ import html
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -436,3 +436,70 @@ def test_avisos_largos_recortados_en_mail_web_e_infografia(tmp_path):
         assert not re.search(r"(?<!\S)(?!https?://)[^\s<>\"]{41,}", visible.replace("\\", " "))
     assert "investegate.co.uk/announcement" in texts[0]  # el enlace del anuncio se mantiene
     assert signals_eu.net.breve("ConnectionError: " + "x" * 90) == "ConnectionError"
+
+
+def test_form4_en_divisa_local_sale_nd(tmp_path):
+    """ADR extranjero con el Form 4 en pesos (LOMA, 07/12): ni importe en $ ni comparación con el precio del insider."""
+    d = json.loads((FIX / "signals_us.json").read_text(encoding="utf-8"))
+    o = d["opportunities"][0]
+    o.update(importe_nd=True, total_value=31_440_000, chase_pct=None, avg_buy_price=None)
+    src = tmp_path / "signals.json"
+    src.write_text(json.dumps(d), encoding="utf-8")
+    out = render_mail.render("us", src)
+    assert "31,44 M$" not in out["html"] + out["meta"]["plain_text"]
+    assert "n/d" in out["html"]
+    info = render_infografia.build(d)
+    if info:
+        cards = info["cards"] + info.get("others", [])
+        assert all(c["amount_label"] == "n/d" for c in cards if c["ticker"] == o["ticker"])
+
+
+@pytest.mark.parametrize("eu,gen,ok", [
+    (False, "2026-12-10T02:59:00+00:00", False),   # antes de las 22:00 de Nueva York del día 9
+    (False, "2026-12-10T03:01:00+00:00", True),
+    (True, "2026-12-09T22:30:00+00:00", False),    # antes de la medianoche de Madrid
+    (True, "2026-12-09T23:05:00+00:00", True),
+])
+def test_datos_completos(eu, gen, ok):
+    d = {"generated_utc": gen, "window": {"from": "2026-12-09", "to": "2026-12-09"}}
+    assert render_mail.datos_completos(d, eu) is ok
+    assert render_mail.datos_completos({}, eu) is True
+
+
+def test_salud_fuentes_avisa_tras_3_dias(tmp_path):
+    import salud_fuentes
+    sig, salud = tmp_path / "signals.json", tmp_path / "salud.json"
+    for n, dia in enumerate(("2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10")):
+        st = {"DE": {"ok": True, "persons": 10}, "GB": {"ok": n == 0, "announcements": 5},
+              "IT": {"ok": True, "documents": 0}, "duplicadas": 0}
+        sig.write_text(json.dumps({"mail_date": dia, "status": st, "notes": []}), encoding="utf-8")
+        avisos = salud_fuentes.actualizar("eu", sig, salud)
+        assert len(avisos) == (1 if n == 3 else 0)
+    assert "Investegate" in avisos[0] and "3 días" in avisos[0]
+    assert json.loads(sig.read_text(encoding="utf-8"))["notes"] == avisos
+    assert set(json.loads(salud.read_text(encoding="utf-8"))["eu"]) == {"DE", "GB", "IT"}
+
+
+def test_track_record(tmp_path, monkeypatch):
+    import track_record
+    monkeypatch.setattr(track_record, "MIN_NOTA", 3)
+    d = json.loads((FIX / "signals_us.json").read_text(encoding="utf-8"))
+    syms = [o["extra"]["tv_symbol"] for o in d["opportunities"] if (o.get("extra") or {}).get("tv_symbol")]
+    assert syms
+    sig, csv_path = tmp_path / "signals.json", tmp_path / "track.csv"
+    sig.write_text(json.dumps(d), encoding="utf-8")
+    mail = date.fromisoformat(d["mail_date"])
+    precio = {"v": 10.0}
+    fake = lambda simbolos: {s: precio["v"] for s in simbolos}  # noqa: E731
+    assert track_record.actualizar("us", sig, csv_path, mail, fake) is None
+    assert len(track_record.leer(csv_path)) == len(syms)
+    track_record.actualizar("us", sig, csv_path, mail, fake)          # otra ejecución del mismo día: no duplica
+    assert len(track_record.leer(csv_path)) == len(syms)
+    precio["v"] = 11.0
+    d["mail_date"] = (mail + timedelta(days=28)).isoformat()
+    d["opportunities"] = []
+    sig.write_text(json.dumps(d), encoding="utf-8")
+    nota = track_record.actualizar("us", sig, csv_path, mail + timedelta(days=28), fake)
+    filas = track_record.leer(csv_path)
+    assert all(f["r_1s"] == "10.0" and f["r_4s"] == "10.0" and f["r_12s"] == "" for f in filas)
+    assert "+10,0 %" in nota and json.loads(sig.read_text(encoding="utf-8"))["notes"][-1] == nota

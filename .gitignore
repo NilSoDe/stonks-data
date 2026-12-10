@@ -5,3 +5,8 @@ __pycache__/
 
 # Foto del mapa de la infografía: se publica en GitHub Pages, no hace falta en el repositorio
 data/**/infografia*.jpg
+
+# Datos en bruto e infografía del día: no se guardan en git (el historial crecía ~150 KB al día).
+# La infografía ya se publica en GitHub Pages; los dos quedan 3 días como artifact de la ejecución en Actions.
+data/latest.json
+data/**/infografia*.html

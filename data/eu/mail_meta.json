@@ -1,9 +1,9 @@
 {
  "mail_date": "2026-12-10",
  "send": true,
- "subject": "Stonks Europa 10/12 – 6 oportunidades",
- "n_opportunities": 6,
- "n_cards": 6,
+ "subject": "Stonks Europa 10/12 – 5 oportunidades",
+ "n_opportunities": 5,
+ "n_cards": 5,
  "discarded_floor": 50000,
  "news_for": [
   {
@@ -34,7 +34,7 @@
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "6 compras pasan los filtros. Destacan ZAL, APN, PSPN.",
+ "default_resumen": "5 compras pasan los filtros. Destacan ZAL, APN, PSPN.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
@@ -42,9 +42,11 @@
   "GBP": 0.8339,
   "USD": 1.088
  },
- "plain_text": "Stonks Europa 10/12: 6 oportunidades.\nZAL ★★ · 5,01 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nAPN ★ · 197.192 € · Peter Cowgill (consejero no ejecutivo (PDMR / Non-Executive Director), y 1 más)\nPSPN ★ · 280.474 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nAUTN ★ · 63.147 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nCHG ★ · 58.252 € · Tony Wood (directivo (Director/PDMR))\nNEX ★ · 58.165 € · Antonio Cammisecra (consejero (Administrateur))",
- "html_bytes": 58366,
+ "plain_text": "Stonks Europa 10/12: 5 oportunidades.\nZAL ★★ · 5,01 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nAPN ★ · 197.192 € · Peter Cowgill (consejero no ejecutivo (PDMR / Non-Executive Director), y 1 más)\nPSPN ★ · 280.474 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nAUTN ★ · 63.147 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nCHG ★ · 58.252 € · Tony Wood (directivo (Director/PDMR))",
+ "html_bytes": 51955,
  "max_bytes": 101000,
  "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/mail.html"
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/mail.html",
+ "generated_utc": "2026-12-10T09:10:16+00:00",
+ "datos_completos": true
 }

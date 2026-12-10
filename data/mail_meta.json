@@ -1,8 +1,8 @@
 {
  "mail_date": "2026-12-10",
  "send": true,
- "subject": "Stonks 10/12 – 16 oportunidades",
- "n_opportunities": 16,
+ "subject": "Stonks 10/12 – 17 oportunidades",
+ "n_opportunities": 17,
  "n_cards": 10,
  "discarded_floor": 100000,
  "news_for": [
@@ -34,16 +34,18 @@
    "amounts_currency": "USD"
   }
  ],
- "default_resumen": "16 compras pasan los filtros, 6 con tres estrellas. Destacan REI, CTRN, BULL.",
+ "default_resumen": "17 compras pasan los filtros, 6 con tres estrellas. Destacan REI, CTRN, BULL.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 10/12: 16 oportunidades.\nREI ★★★ · 252.483 $ · Sundip Singh Johl (EVP y CFO, y 1 más)\nCTRN ★★★ · 259.139 $ · David A Heath (consejero, y 2 más)\nBULL ★★★ · 777.500 $ · Anquan Wang (CEO y accionista del 10%)\nDEI ★★★ · 2,00 M$ · Kenneth M Panzer (presidente y COO, y 1 más)\nQTRX ★★★ · 272.899 $ · Karen Flynn (consejero)\nBBW ★★★ · 243.368 $ · J. Christopher Hurt (CEO)\nIESC ★★ · 468.475 $ · John Louis Fouts (consejero)\nAVTR ★★ · 2,96 M$ · Sanjeev K Mehra (consejero, y 1 más)\nBHVN ★★ · 10,97 M$ · John Yetimoglu (consejero)\nLKFN ★★ · 278.000 $ · M Scott Welch (consejero)\nVRTS ★★ · 226.000 $ · W Howard Morris (consejero)\nLUMN ★ · 201.210 $ · Kathleen E Johnson (CEO)\nPAM ★ · 552.061 $ · Marcos Marcelo Mindlin (consejero y accionista del 10%)\nBBCI ★ · 149.733 $ · See Yuen Loo (CEO y accionista del 10%)\nPLBY ★ · 1,71 M$ · Holding S.A R.L. Docler (consejero y accionista del 10%)\nTEX ★ · 135.852 $ · Maureen Oconnell (consejero)",
- "html_bytes": 92705,
+ "plain_text": "Stonks 10/12: 17 oportunidades.\nREI ★★★ · 252.483 $ · Sundip Singh Johl (EVP y CFO, y 1 más)\nCTRN ★★★ · 259.139 $ · David A Heath (consejero, y 2 más)\nBULL ★★★ · 777.500 $ · Anquan Wang (CEO y accionista del 10%)\nDEI ★★★ · 2,00 M$ · Kenneth M Panzer (presidente y COO, y 1 más)\nQTRX ★★★ · 272.899 $ · Karen Flynn (consejero)\nBBW ★★★ · 243.368 $ · J. Christopher Hurt (CEO)\nIESC ★★ · 468.475 $ · John Louis Fouts (consejero)\nAVTR ★★ · 2,96 M$ · Sanjeev K Mehra (consejero, y 1 más)\nBHVN ★★ · 10,97 M$ · John Yetimoglu (consejero)\nLKFN ★★ · 278.000 $ · M Scott Welch (consejero)\nVRTS ★★ · 226.000 $ · W Howard Morris (consejero)\nLIF ★★ · n/d · Chris Hulls (consejero)\nLUMN ★ · 201.210 $ · Kathleen E Johnson (CEO)\nPAM ★ · 552.061 $ · Marcos Marcelo Mindlin (consejero y accionista del 10%)\nBBCI ★ · 149.733 $ · See Yuen Loo (CEO y accionista del 10%)\nPLBY ★ · 1,71 M$ · Holding S.A R.L. Docler (consejero y accionista del 10%)\nTEX ★ · 135.852 $ · Maureen Oconnell (consejero)",
+ "html_bytes": 92981,
  "max_bytes": 101000,
  "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-10/",
  "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-10/mail.html",
+ "generated_utc": "2026-12-10T09:09:05+00:00",
+ "datos_completos": true,
  "infografia": "data/infografia.html",
- "infografia_bytes": 154182,
+ "infografia_bytes": 160327,
  "infografia_nombre": "stonks_infografia_10-12.html"
 }

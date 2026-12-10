@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from render_mail import (DIAS, MESES, ROOT, company, corta, dm, es, level, millions, money, pct_num, price_txt,  # noqa: E402
+from render_mail import (DIAS, MESES, ROOT, company, corta, dm, es, level, millions, money, pct_num, price_txt, value,  # noqa: E402
                          rec_label, score_us, us_earnings, us_name, us_role)
 
 FLOOR = 100_000  # la plantilla rotula "compras de menos de 100.000 $ que no se muestran"
@@ -63,8 +63,10 @@ def card(rank: int, n: int, o: dict, mail: date) -> dict:
         # Sin enlaces a sec.gov: la infografía va adjunta al correo y Gmail rechaza el envío si los lleva.
         # "Form 4" abre la tarjeta de la versión web, que sí enlaza el documento original de la SEC.
         "insider": {"name": people[0][0], "role": people[0][1][0], "form4": f"{WEB_BASE}/us/{mail.isoformat()}/mail.html#c-{o['ticker']}"},
-        "also": [{"name": nm, "role": role, "amount": money(v, "$")} for nm, (role, v) in people[1:6]],
-        "amount_label": money(o["total_value"], "$"), "amount_usd": o["total_value"],
+        "also": [{"name": nm, "role": role, "amount": money(None if o.get("importe_nd") else v, "$")}
+                 for nm, (role, v) in people[1:6]],
+        # Importe "n/d" (Form 4 en otra divisa): burbuja del tamaño mínimo.
+        "amount_label": money(value(o), "$"), "amount_usd": value(o) or 1e5,
         "price_label": price_txt(o["price"], "$"), "cluster": int(o.get("cluster_30d") or o["n_insiders"]),
         "trade_date": dm(i["trade_date"]), "earnings": None if earn == "Sin fecha" else earn,
         "mcap_label": f"{millions(o['market_cap'])} $" if o.get("market_cap") else None,
@@ -105,7 +107,7 @@ def build(d: dict) -> dict | None:
         else:
             i = o["insiders"][0]
             fv = o.get("float_finviz") or o.get("float_tradingview")
-            others.append({"ticker": o["ticker"], "stars": n, "amount_label": money(o["total_value"], "$"),
+            others.append({"ticker": o["ticker"], "stars": n, "amount_label": money(value(o), "$"),
                            "float_pct": round(fv) if fv is not None else None,
                            "insider": us_name(i["name"], i.get("tipo", "Persona") == "Persona"),
                            "role": us_role(i["title"])})

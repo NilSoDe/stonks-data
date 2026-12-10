@@ -7,7 +7,7 @@ Descarga automática de las compras de insiders publicadas en [OpenInsider](http
 | Archivo | Contenido |
 |---|---|
 | `data/signals.json` / `data/signals.md` | Oportunidades, descartadas, avisos y estado de las fuentes |
-| `data/latest.json` | Datos en bruto del día (compras, Finviz/TradingView, Form 4) |
+| `data/latest.json` | Datos en bruto del día (compras, Finviz/TradingView, Form 4). No va al repositorio: queda 3 días como artifact de la ejecución en Actions, junto a `infografia.html` |
 | `data/signals_log.json` | Historial de oportunidades (para marcar las que ya salieron) |
 | `data/mail.html` / `data/mail_meta.json` | Mail ya montado y sus datos (asunto, envío, noticias) |
 | `data/historico/` | Señales y mails de fechas concretas (modo histórico) |
@@ -61,6 +61,15 @@ Float, capitalización y liquidez salen de TradingView por ISIN. Mínimos: 50.00
 Solo se guardan los informes de los últimos 3 días, hoy incluido (si hoy es 10/12: 10, 9 y 8). `scripts/retencion.py` (constante `DIAS`) lo aplica en dos sitios:
 - Al empezar cada workflow, borra de `data/historico/` y `data/eu/historico/` los archivos con fecha anterior.
 - Al publicar el informe web, `publish_site.py` borra de `gh-pages` las carpetas `us/<fecha>/` y `eu/<fecha>/` anteriores.
+- `gh-pages` se publica siempre como un único commit sin historial (`publish_site.sh`, con `--force-with-lease` para no pisar una publicación simultánea): los informes borrados no se quedan en el historial.
+- No entran en la retención los registros que necesitan más días y ocupan poco: `signals_log.json` (30 días, "ya salió"), `eu/trades_log.json` (120 días, clusters), `eu/seen_ch.json` (30 días), `salud_fuentes.json` (14 días) y `track_record.csv` (resultados de las señales).
+
+## Calidad de los datos
+
+- `scripts/salud_fuentes.py`: apunta cada día si cada fuente fue bien (`data/salud_fuentes.json`, `data/eu/salud_fuentes.json`). Si una lleva 3 días seguidos fallando o con 0 registros, sale una nota en el mail.
+- `scripts/track_record.py`: guarda cada oportunidad con su cierre del día (`track_record.csv`) y rellena la rentabilidad a 1, 4 y 12 semanas. Con 5 o más resultados a 4 semanas de los últimos 4 meses, el mail lleva la media por estrellas.
+- `mail_meta.json` lleva `generated_utc` y `datos_completos`: false si los datos se generaron antes de que cerrara la ventana (22:00 de Nueva York; medianoche de Madrid en Europa), con un aviso.
+- ADR extranjeros: si el precio del Form 4 está a más de 5 veces la cotización, viene en la divisa local. El importe sale "n/d", sin comparar con el precio del insider y sin contar para las estrellas.
 
 ## Informe web (GitHub Pages)
 
