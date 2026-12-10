@@ -20,10 +20,10 @@ for i in 1 2 3 4 5; do
   git worktree remove --force "$site" 2>/dev/null || true
   rm -rf "$site"
   git worktree prune
-  base=""
+  lease=""
   if git fetch -q --depth=1 origin gh-pages 2>/dev/null; then
     git worktree add -q --detach "$site" FETCH_HEAD
-    base="$(git -C "$site" rev-parse HEAD)"
+    lease="$(git -C "$site" rev-parse HEAD)"
   else  # primera vez: rama vacía
     git worktree add -q --detach "$site" HEAD
     git -C "$site" checkout -q --orphan gh-pages
@@ -40,7 +40,7 @@ for i in 1 2 3 4 5; do
   # --force-with-lease solo sobrescribe si nadie ha publicado entre medias (EE. UU. y Europa pueden coincidir);
   # si alguien lo ha hecho, el push falla y el bucle vuelve a empezar desde su versión.
   commit="$(git -C "$site" commit-tree "$(git -C "$site" write-tree)" -m "Informe $path")"
-  if git -C "$site" push -q --force-with-lease="refs/heads/gh-pages:$base" origin "$commit:refs/heads/gh-pages"; then
+  if git -C "$site" push -q --force-with-lease="refs/heads/gh-pages:$lease" origin "$commit:refs/heads/gh-pages"; then
     break
   fi
   [ "$i" = 5 ] && { echo "AVISO: no se ha podido publicar en gh-pages"; exit 1; }
