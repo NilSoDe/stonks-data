@@ -253,15 +253,31 @@ def test_rns_con_apartados_numerados_y_sin_isin():
     assert signals_eu.parse_uk_value(b["pv"], b["agg"]) == (17615.0, 13.55, "GBP")
 
 
-def test_informe_antiguo_no_se_borra_al_publicarlo(tmp_path, monkeypatch):
+def test_informe_web_solo_guarda_3_dias(tmp_path):
     import publish_site
     site = tmp_path / "site"
-    (site / "us" / "2020-01-02").mkdir(parents=True)             # caducado: se borra
-    (site / "us" / "2026-09-15").mkdir(parents=True)             # fecha antigua publicada hoy: se conserva
-    publish_site.prune(site, date(2026, 11, 15), "us/2026-09-15")
-    assert not (site / "us" / "2020-01-02").exists() and (site / "us" / "2026-09-15").exists()
-    publish_site.prune(site, date(2027, 1, 15), "eu/2027-01-15")  # 61 días después de publicarse: fuera
-    assert not (site / "us" / "2026-09-15").exists()
+    for d in ("2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"):
+        (site / "us" / d).mkdir(parents=True)
+    (site / "eu" / "2026-11-24").mkdir(parents=True)
+    (site / "eu" / "2026-09-15").mkdir(parents=True)              # fecha antigua publicada hoy (prueba): se conserva
+    (site / "publicados.json").write_text("{}")
+    publish_site.prune(site, date(2026, 12, 10), "eu/2026-09-15")
+    assert sorted(p.name for p in (site / "us").iterdir()) == ["2026-12-08", "2026-12-09", "2026-12-10"]
+    assert [p.name for p in (site / "eu").iterdir()] == ["2026-09-15"]
+    assert not (site / "publicados.json").exists()
+
+
+def test_retencion_historico_3_dias(tmp_path):
+    import retencion
+    h = tmp_path / "historico"
+    h.mkdir()
+    for n in ("signals-2026-12-07.json", "mail-2026-12-07_meta.json", "infografia-2026-11-13.html",
+              "signals-2026-12-08.md", "mail-2026-12-09.html", "signals-2026-12-10.json", "notas.txt"):
+        (h / n).write_text("x")
+    borrados = retencion.limpiar([h, tmp_path / "no-existe"], date(2026, 12, 10))
+    assert len(borrados) == 3
+    assert sorted(p.name for p in h.iterdir()) == [
+        "mail-2026-12-09.html", "notas.txt", "signals-2026-12-08.md", "signals-2026-12-10.json"]
 
 
 @pytest.mark.parametrize("pv,agg,expected", [
