@@ -21,6 +21,7 @@ Periodo: Form 4 publicados del 09/12 al 09/12 (hora de Nueva York).
 | PLBY | Persona | Docler Holding S.A R.L. (Dir, 10%) | 1,705,929 $ | 52.0% / 52.0% | 1.36 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) | Penny stock: alta volatilidad y diferencial amplio · Ya salió el 2026-12-07 |
 | LKFN | Persona | Welch M Scott (Dir) | 278,000 $ | 96.1% / 96.5% | 55.78 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  |
 | VRTS | Persona | Morris W Howard (Dir) | 226,000 $ | 93.6% / 93.6% | 112.41 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  |
+| LIF | Persona | Hulls Chris (Dir) | 167,058 $ | 96.7% / 96.5% | 39.48 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) | Form 4 en otra divisa (precio del insider 2.53 frente a 39.48 $ en bolsa): importe y precio de compra sin verificar |
 | TEX | Persona | Oconnell Maureen (Dir) | 135,852 $ | 98.2% / 98.2% | 60.96 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) |  |
 
 ## Descartadas
@@ -37,8 +38,7 @@ Periodo: Form 4 publicados del 09/12 al 09/12 (hora de Nueva York).
 | CVV | 404,035 $ | 78.4% / 78.4% | Capitalización de 30 M$ (mínimo 50 M$) |
 | DGICA | 355,817 $ | - | No es directivo ni consejero (10%) |
 | GLP | 201,900 $ | - | No es directivo ni consejero (General Partner) |
-| LIF | 167,058 $ | 96.7% / 96.5% | Ya cotiza un 1460% por encima del precio del insider |
-| YSG | 150,098 $ | 95.7% / 95.7% | Liquidez baja: 219 mil $ negociados al día (mínimo 500.000 $) |
+| YSG | 150,098 $ | 95.7% / 95.7% | Liquidez baja: 220 mil $ negociados al día (mínimo 500.000 $) |
 | COSM | 124,001 $ | Sin dato | Float sin verificar (ni Finviz ni TradingView) |
 | TSM | 117,204 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
 | SRTS | 105,146 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
