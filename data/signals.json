@@ -5,7 +5,7 @@
   "to": "2026-12-09",
   "note": "Fechas de publicación del Form 4 en hora de Nueva York, ambos días incluidos"
  },
- "generated_utc": "2026-12-10T09:01:51+00:00",
+ "generated_utc": "2026-12-10T09:09:05+00:00",
  "source": "openinsider",
  "holiday": false,
  "alerts": [],
@@ -36,24 +36,24 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 169,
-    "ms_max": 589
+    "ms_avg": 220,
+    "ms_max": 236
    },
    "openinsider.com": {
     "n": 18,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 86,
-    "ms_max": 561
+    "ms_avg": 116,
+    "ms_max": 267
    },
    "scanner.tradingview.com": {
     "n": 2,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 55,
-    "ms_max": 75
+    "ms_avg": 112,
+    "ms_max": 119
    },
    "www.sec.gov": {
     "n": 0,
@@ -914,12 +914,12 @@
    "float_text": "94.6% / 94.6%",
    "shs_float": "11.66M",
    "shs_outstand": "12.32M",
-   "market_cap": "253.29M",
-   "price": 20.56,
+   "market_cap": "248.98M",
+   "price": 20.21,
    "avg_volume": "539.68K",
    "earnings": "Dec 03 BMO",
-   "perf_week": "-23.51%",
-   "perf_month": "-34.96%",
+   "perf_week": "13.48%",
+   "perf_month": "-32.83%",
    "short_float": "25.76%",
    "insider_own": "5.38%",
    "inst_own": "102.58%",
@@ -931,9 +931,9 @@
    ],
    "ya_salio": "",
    "max_delta_own": 20.0,
-   "dollar_volume": 11095821,
+   "dollar_volume": 10906933,
    "short_float_pct": 25.76,
-   "chase_pct": 1.4,
+   "chase_pct": -0.3,
    "cluster_30d": 1,
    "pattern": "Primera compra en 3 años",
    "extra": {
