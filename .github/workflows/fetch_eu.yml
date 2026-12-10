@@ -57,6 +57,14 @@ jobs:
           FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
           EU_DEBUG: ${{ github.event.inputs.debug }}
         run: python scripts/signals_eu.py
+      - name: Salud de las fuentes (aviso si una falla 3 días seguidos)
+        if: github.event.inputs.fecha == ''
+        continue-on-error: true
+        run: python scripts/salud_fuentes.py eu
+      - name: Registro de resultados de las señales (track record)
+        if: github.event.inputs.fecha == ''
+        continue-on-error: true
+        run: python scripts/track_record.py eu
       - name: Publicar el informe web (GitHub Pages)
         id: web
         continue-on-error: true

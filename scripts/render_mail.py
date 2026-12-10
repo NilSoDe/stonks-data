@@ -19,7 +19,8 @@ import json
 import os
 import re
 import sys
-from datetime import date
+from datetime import date, datetime, time, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,8 +54,15 @@ def es(n: float, dec: int = 2) -> str:
 
 
 def money(v: float, sym: str) -> str:
+    if v is None:
+        return "n/d"
     v = v or 0
     return f"{es(v / 1e6, 2)} M{sym}" if v >= 1e6 else f"{es(v, 0)} {sym}"
+
+
+def value(o: dict) -> float | None:
+    """Importe de la oportunidad, o None si el Form 4 venía en otra divisa (ADR extranjero): sale "n/d"."""
+    return None if o.get("importe_nd") else o["total_value"]
 
 
 # Símbolo de cada divisa en el mail. El franco suizo va siempre como "CHF" (nunca "$" ni "Fr."), y una divisa sin
@@ -147,7 +155,7 @@ def score_us(o: dict) -> int:
     md = o.get("max_delta_own")
     s += 1 if md == "New" or (isinstance(md, (int, float)) and md >= 50) else 0
     cap = human(o.get("market_cap"))
-    s += 1 if cap and o["total_value"] / cap >= 0.0005 else 0
+    s += 1 if cap and not o.get("importe_nd") and o["total_value"] / cap >= 0.0005 else 0
     pm = pct_num(o.get("perf_month"))
     s += 1 if pm is not None and pm <= -10 else 0
     s += 1 if (o.get("short_float_pct") or 0) >= 10 else 0
@@ -428,7 +436,7 @@ def ficha_rows(o: dict, eu: bool, res: str, i: dict, full: bool, cluster: str) -
 
 def mapa(ops: list, sym: str, img: str, eu: bool) -> str:
     """Bloque "Top importe" (las 5 mayores compras) y, si hay infografía, la imagen de su mapa."""
-    top = sorted((o for *_, o in ops), key=lambda o: -o["total_value"])[:5]
+    top = sorted((o for *_, o in ops if not o.get("importe_nd")), key=lambda o: -o["total_value"])[:5]
     if not top:
         return ""
     mx = top[0]["total_value"] or 1
@@ -467,7 +475,7 @@ def otros(o: dict, eu: bool, sym: str) -> str:
     names = list(seen.items())[1:]
     if not names:
         return ""
-    txt = "; ".join(f"{n} ({r}, {money(v, sym)})" for n, (r, v) in names[:5])
+    txt = "; ".join(f"{n} ({r}, {money(None if o.get('importe_nd') else v, sym)})" for n, (r, v) in names[:5])
     if len(names) > 5:
         txt += f"; y {len(names) - 5} más"
     return f'<div style="font-size:11px;line-height:16px;color:{INK2};margin-top:3px;">También: {txt}</div>'
@@ -559,7 +567,7 @@ def render(kind: str, src: Path, web: bool = False, report_url: str | None = Non
                  estrellas=stars(n, acc), insignias="&nbsp; ".join(b for b in badges if b),
                  insider=f"<b>{ins}</b>" + (f'&nbsp; <a href="{link}" style="color:{INK3};font-size:11px;">Form 4</a>' if link else ""),
                  cargo=role if others else cargo, otros_insiders=others,
-                 importe=money(o["total_value"], sym), precio=precio, etiqueta_precio="PRECIO",
+                 importe=money(value(o), sym), precio=precio, etiqueta_precio="PRECIO",
                  **ficha_rows(o, eu, res, i, web or k <= N_FULL, cluster),
                  por_que=lines(phrases(o["positives"]) or ["Compra en mercado abierto."], T3,
                                f"{{{{noticia_favor_{tk}}}}}" if news else ""),
@@ -571,7 +579,7 @@ def render(kind: str, src: Path, web: bool = False, report_url: str | None = Non
                         # Para la tarea: divisa de cotización (precio, capitalización, objetivo) y de los importes.
                         "currency": o.get("currency") or "USD", "currency_symbol": cur_sym(o.get("currency") or "USD"),
                         "amounts_currency": "EUR" if eu else "USD"})
-        plain.append(f"{o['ticker']} {'★' * n} · {money(o['total_value'], sym)} · {ins} ({cargo})")
+        plain.append(f"{o['ticker']} {'★' * n} · {money(value(o), sym)} · {ins} ({cargo})")
         cards.append(fill(card, m))
         o_tk = f'<a href="{full_url}#c-{tk}" style="color:{INK};">{o["ticker"]}</a>' if full_url else o["ticker"]
         rows_otra.append(fill(otra, dict(o_ticker=o_tk, o_estrellas=stars(n, acc), o_importe=m["importe"].replace(" ", "&nbsp;"),
@@ -714,7 +722,13 @@ def render(kind: str, src: Path, web: bool = False, report_url: str | None = Non
         "max_bytes": 101_000,
         "report_url": url,
         "web_url": full_url,
+        # Frescura: cuándo se generaron los datos y si la ventana de publicación ya estaba cerrada.
+        "generated_utc": d.get("generated_utc", ""),
+        "datos_completos": datos_completos(d, eu),
     }
+    if not meta["datos_completos"]:
+        meta["alerts"] = alerts = alerts + [
+            "Datos generados antes de que cerrara la ventana de publicación: pueden faltar compras de última hora."]
     # Infografía para adjuntar (solo EE. UU.): la del mismo día, junto al signals.json. La tarea programada la adjunta.
     if info:
         ih = info.read_text(encoding="utf-8")
@@ -722,6 +736,19 @@ def render(kind: str, src: Path, web: bool = False, report_url: str | None = Non
             meta.update(infografia=str(info.relative_to(ROOT)) if info.is_relative_to(ROOT) else str(info),
                         infografia_bytes=len(ih.encode()), infografia_nombre=f"stonks_infografia_{mail:%d-%m}.html")
     return {"html": t, "meta": meta}
+
+
+def datos_completos(d: dict, eu: bool) -> bool:
+    """True si los datos se generaron después del cierre de la ventana: las 22:00 de Nueva York (la SEC deja de
+    aceptar Form 4) o la medianoche de Madrid (Europa) del último día de la ventana. Sin fecha de generación: True."""
+    try:
+        gen = datetime.fromisoformat(d["generated_utc"])
+        end = date.fromisoformat(d["window"]["to"])
+    except (KeyError, TypeError, ValueError):
+        return True
+    close = (datetime.combine(end + timedelta(days=1), time(0), ZoneInfo("Europe/Madrid")) if eu
+             else datetime.combine(end, time(22), ZoneInfo("America/New_York")))
+    return gen >= close
 
 
 def infografia_del_dia(src: Path, mail: date) -> Path | None:
