@@ -69,11 +69,25 @@
    "value_eur": 20901
   }
  ],
+ "CH0018294154": [
+  {
+   "date": "2026-12-10",
+   "name": "ch-2026-12-07-280474",
+   "value_eur": 280474
+  }
+ ],
  "CH0024608827": [
   {
    "date": "2026-11-20",
    "name": "ch-2026-11-17-533092",
    "value_eur": 533092
+  }
+ ],
+ "CH0127480363": [
+  {
+   "date": "2026-12-10",
+   "name": "ch-2026-12-09-63147",
+   "value_eur": 63147
   }
  ],
  "CH0210483332": [
@@ -254,6 +268,11 @@
    "date": "2026-12-08",
    "name": "Aktieselskabet af 1.2.2017",
    "value_eur": 5148165
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Aktieselskabet af 1.2.2017",
+   "value_eur": 5012539
   }
  ],
  "ES0105025003": [
@@ -334,6 +353,13 @@
    "date": "2026-12-02",
    "name": "JOSU JON IMAZ SAN MIGUEL",
    "value_eur": 426150
+  }
+ ],
+ "FR0000044448": [
+  {
+   "date": "2026-12-10",
+   "name": "Antonio Cammisecra",
+   "value_eur": 58165
   }
  ],
  "FR0000121972": [
@@ -503,6 +529,13 @@
    "value_eur": 79941
   }
  ],
+ "GB00B45C9X44": [
+  {
+   "date": "2026-12-10",
+   "name": "Tony Wood",
+   "value_eur": 58252
+  }
+ ],
  "GB00B67G5X01": [
   {
    "date": "2026-11-24",
@@ -548,6 +581,16 @@
    "date": "2026-12-07",
    "name": "Tony Buffin",
    "value_eur": 176202
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Peter Cowgill",
+   "value_eur": 137544
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Deepti Velury",
+   "value_eur": 59648
   }
  ],
  "GB00BTQGS779": [

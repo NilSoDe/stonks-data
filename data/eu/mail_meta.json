@@ -1,32 +1,50 @@
 {
- "mail_date": "2026-12-09",
+ "mail_date": "2026-12-10",
  "send": true,
- "subject": "Stonks Europa 09/12 – 1 oportunidad",
- "n_opportunities": 1,
- "n_cards": 1,
+ "subject": "Stonks Europa 10/12 – 6 oportunidades",
+ "n_opportunities": 6,
+ "n_cards": 6,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "PFD",
-   "marker": "PFD",
-   "company": "Premier Foods plc",
+   "ticker": "ZAL",
+   "marker": "ZAL",
+   "company": "Zalando SE",
+   "country": "Alemania",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "APN",
+   "marker": "APN",
+   "company": "Applied Nutrition plc",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "PSPN",
+   "marker": "PSPN",
+   "company": "PSP Swiss Property AG",
+   "country": "Suiza",
+   "currency": "CHF",
+   "currency_symbol": "CHF",
+   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "1 compra pasa los filtros. Destacan PFD.",
+ "default_resumen": "6 compras pasan los filtros. Destacan ZAL, APN, PSPN.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9278,
-  "GBP": 0.8349,
-  "USD": 1.0846
+  "CHF": 0.9303,
+  "GBP": 0.8339,
+  "USD": 1.088
  },
- "plain_text": "Stonks Europa 09/12: 1 oportunidad.\nPFD ★ · 118.817 € · Lorna Tilbian (consejero no ejecutivo (Non-executive Director))",
- "html_bytes": 18130,
+ "plain_text": "Stonks Europa 10/12: 6 oportunidades.\nZAL ★★ · 5,01 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nAPN ★ · 197.192 € · Peter Cowgill (consejero no ejecutivo (PDMR / Non-Executive Director), y 1 más)\nPSPN ★ · 280.474 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nAUTN ★ · 63.147 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nCHG ★ · 58.252 € · Tony Wood (directivo (Director/PDMR))\nNEX ★ · 58.165 € · Antonio Cammisecra (consejero (Administrateur))",
+ "html_bytes": 58366,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-09/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-09/mail.html"
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/mail.html"
 }
