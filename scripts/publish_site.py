@@ -7,9 +7,9 @@ Deja en DIR_SITIO/<us|eu>/<AAAA-MM-DD>/:
               y es del mismo día) o, si no la hay, la versión web completa del mail.
   mail.html   versión web completa del mail: todas las tarjetas y todas las descartadas, sin el límite de Gmail.
   mapa.jpg    foto del mapa de burbujas de la infografía (EE. UU.), que el correo muestra como imagen.
-Todas las páginas llevan <meta name="robots" content="noindex,nofollow,noarchive"> y cada informe se borra a los
-KEEP_DAYS días de publicarse (la fecha de publicación se apunta en publicados.json, para que un informe de una
-fecha antigua generado hoy no se borre nada más salir). Imprime dos líneas: la ruta publicada (p. ej. "us/2026-11-16/") y la huella de
+Todas las páginas llevan <meta name="robots" content="noindex,nofollow,noarchive"> y solo se guardan los informes
+de los últimos 3 días (hoy incluido, ver retencion.py): los de fechas anteriores se borran al publicar. El informe
+recién publicado nunca se borra, aunque sea de una fecha antigua (prueba con "fecha"). Imprime dos líneas: la ruta publicada (p. ej. "us/2026-11-16/") y la huella de
 index.html, que publish_site.sh usa para comprobar que GitHub Pages ya sirve justo esta versión.
 """
 from __future__ import annotations
@@ -24,8 +24,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from render_mail import DIAS, MESES, ROOT, render  # noqa: E402
+from retencion import caducada, hoy  # noqa: E402
 
-KEEP_DAYS = 45
 NOINDEX = '<meta name="robots" content="noindex,nofollow,noarchive">'
 HOME = ('<!doctype html><html lang="es"><head><meta charset="utf-8">' + NOINDEX + "<title>Stonks</title></head>"
         '<body style="font-family:Helvetica,Arial,sans-serif;padding:40px;color:#55524B;">'
@@ -48,24 +48,16 @@ def infografia(src: Path, mail: date) -> str | None:
 
 
 def prune(site: Path, today: date, just_published: str) -> None:
-    man_path = site / "publicados.json"
-    try:
-        man = json.loads(man_path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        man = {}
-    man[just_published] = today.isoformat()
+    """Borra las carpetas us/<fecha>/ y eu/<fecha>/ de más de 3 días, salvo la que se acaba de publicar."""
     for kind in ("us", "eu"):
         for d in (site / kind).iterdir() if (site / kind).is_dir() else ():
-            key = f"{kind}/{d.name}"
             try:
-                published = date.fromisoformat(man.get(key) or d.name)
+                fecha = date.fromisoformat(d.name)
             except ValueError:
                 continue
-            if (today - published).days > KEEP_DAYS:
+            if f"{kind}/{d.name}" != just_published and caducada(fecha, today):
                 shutil.rmtree(d)
-                man.pop(key, None)
-    man = {k: v for k, v in man.items() if (site / k).is_dir()}
-    man_path.write_text(json.dumps(man, indent=1, sort_keys=True), encoding="utf-8")
+    (site / "publicados.json").unlink(missing_ok=True)  # ya no se usa (antes: fecha de publicación de cada informe)
 
 
 def main() -> int:
@@ -88,7 +80,7 @@ def main() -> int:
         (out / "mapa.jpg").unlink(missing_ok=True)
     (site / ".nojekyll").write_text("")
     (site / "index.html").write_text(HOME, encoding="utf-8")
-    prune(site, date.today(), f"{kind}/{mail.isoformat()}")
+    prune(site, hoy(), f"{kind}/{mail.isoformat()}")
     print(f"{kind}/{mail.isoformat()}/")
     print(build)
     return 0

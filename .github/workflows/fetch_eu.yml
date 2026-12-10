@@ -43,6 +43,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Retención (solo los últimos 3 días en data/historico)
+        run: python scripts/retencion.py
       - name: Caché de documentos que no cambian (Form 4, PDF, anuncios)
         uses: actions/cache@v4
         with:

@@ -56,6 +56,12 @@ Float, capitalización y liquidez salen de TradingView por ISIN. Mínimos: 50.00
 - El archivo sale en ASCII puro (entidades HTML y escapes \uXXXX): Gmail guarda los adjuntos .html en Latin-1 y convertía −, ★, ≥ o → en "?".
 - Diseño actual: página con scroll vertical, tipografía Helvetica y paleta pastel monocromática en dos tonos opuestos (turquesa = señales buenas, coral = riesgo). La versión anterior, horizontal y oscura, se conserva en `templates/stonks_infografia_oscura.html` (no la usa el script).
 
+## Retención de datos
+
+Solo se guardan los informes de los últimos 3 días, hoy incluido (si hoy es 10/12: 10, 9 y 8). `scripts/retencion.py` (constante `DIAS`) lo aplica en dos sitios:
+- Al empezar cada workflow, borra de `data/historico/` y `data/eu/historico/` los archivos con fecha anterior.
+- Al publicar el informe web, `publish_site.py` borra de `gh-pages` las carpetas `us/<fecha>/` y `eu/<fecha>/` anteriores.
+
 ## Informe web (GitHub Pages)
 
 Gmail recorta los mails de más de ~102 KB y no previsualiza bien los adjuntos `.html`, así que el informe completo se publica como página web y el mail lleva un botón **Ver informe completo**.
@@ -65,7 +71,7 @@ Gmail recorta los mails de más de ~102 KB y no previsualiza bien los adjuntos `
   - `mail.html`: versión web completa del mail, con **todas** las tarjetas y **todas** las descartadas, sin el presupuesto de bytes. Cada tarjeta tiene el ancla `#c-TICKER`.
 - El paso comprueba que la página ya responde con la versión recién publicada y solo entonces pasa `REPORT_URL` a `render_mail.py`. Si Pages falla o está desactivado, el mail sale como antes, sin botón: nunca se manda un enlace roto. `mail_meta.json` indica `report_url` y `web_url`.
 - En el mail: botón bajo el resumen, cada fila de "Otras oportunidades" enlaza a su tarjeta completa, "Ver todas" en la nota de descartadas y "Versión web completa" en el pie. Presupuesto del cuerpo: `BUDGET` 94 KB, tope 101 KB tras añadir resumen y noticias.
-- Privacidad: todas las páginas llevan `noindex,nofollow,noarchive`, no hay índice de informes y cada uno se borra a los 45 días de publicarse (`KEEP_DAYS` en `publish_site.py`). El repositorio es público, así que la dirección no es secreta: solo se evita que salga en buscadores.
+- Privacidad: todas las páginas llevan `noindex,nofollow,noarchive`, no hay índice de informes y solo se guardan los de los últimos 3 días (hoy incluido): al publicar se borran las carpetas de fechas anteriores (`scripts/retencion.py`). Los botones de mails más antiguos dejan de abrir. El repositorio es público, así que la dirección no es secreta: solo se evita que salga en buscadores.
 - Las tareas programadas que envían el mail no cambian: el botón ya viene dentro de `data/mail.html`.
 - `mapa.jpg`: foto del mapa de burbujas de la infografía (EE. UU.). La saca `render_infografia.py` al pre-dibujar (`data/infografia.jpg`, fuera del repositorio) y `publish_site.py` la sube junto al informe; el mail la muestra con el "Top importe" solo si el informe web responde.
 
