@@ -1,0 +1,35 @@
+name: Backtest tres estrellas (señales históricas)
+
+# Solo en la rama del backtest: reconstruye las señales de jul 2025 - jun 2026 con los Form 4 de la SEC.
+on:
+  push:
+    branches: [backtest-3estrellas]
+    paths: ["backtest/*.py", "backtest/*.sh", ".github/workflows/backtest.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  senales:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Descargar Form 4 trimestrales de la SEC
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: bash backtest/download_sec.sh
+      - name: Reconstruir candidatas
+        run: python backtest/build_signals.py
+      - name: Guardar candidatas
+        run: |
+          git config user.name "stonks-bot"
+          git config user.email "stonks-bot@users.noreply.github.com"
+          git add backtest/out/candidatas.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Backtest: candidatas reconstruidas"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
