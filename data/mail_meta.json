@@ -1,51 +1,53 @@
 {
- "mail_date": "2026-12-11",
+ "mail_date": "2026-12-12",
  "send": true,
- "subject": "Stonks 11/12 – 14 oportunidades",
- "n_opportunities": 14,
- "n_cards": 10,
- "discarded_floor": 50000,
+ "subject": "Stonks 12/12 – 11 oportunidades",
+ "n_opportunities": 11,
+ "n_cards": 11,
+ "discarded_floor": 100000,
  "news_for": [
   {
-   "ticker": "CLF",
-   "marker": "CLF",
-   "company": "Cleveland-Cliffs Inc.",
+   "ticker": "UEC",
+   "marker": "UEC",
+   "company": "Uranium Energy Corp",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "MTDR",
-   "marker": "MTDR",
-   "company": "Matador Resources Co",
+   "ticker": "BG",
+   "marker": "BG",
+   "company": "Bunge Global Sa",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "CAL",
-   "marker": "CAL",
-   "company": "Caleres Inc",
+   "ticker": "TISI",
+   "marker": "TISI",
+   "company": "Team Inc",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   }
  ],
- "default_resumen": "14 compras pasan los filtros, 3 con tres estrellas. Destacan CLF, MTDR, CAL.",
- "alerts": [],
+ "default_resumen": "11 compras pasan los filtros, 2 con tres estrellas. Destacan UEC, BG, TISI.",
+ "alerts": [
+  "Datos generados antes de que cerrara la ventana de publicación: pueden faltar compras de última hora."
+ ],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 11/12: 14 oportunidades.\nCLF ★★★ · 2,32 M$ · Keith Koci (EVP, presidente y CC Services, y 2 más)\nMTDR ★★★ · 334.980 $ · Susan M Ward (consejero, y 1 más)\nCAL ★★★ · 175.764 $ · John W Schmidt (presidente, CEO y Caleres)\nOIG ★★ · 285.852 $ · Robert V Deutsch (consejero)\nLX ★★ · 108.214 $ · Wenjie Xiao (CEO)\nDLX ★★ · 100.009 $ · Barry C McCarthy (presidente y CEO)\nMELI ★★ · 5,03 M$ · Richard A Sanders (consejero)\nUTI ★★ · 32,52 M$ · Coliseum Capital Management, LLC (consejero)\nWY ★ · 202.145 $ · Sara Grootwassink Lewis (consejero)\nTEN ★ · 403.892 $ · Nikolaos Tsakos (CEO)\nTXO ★ · 774.751 $ · Bob R Simpson (consejero y accionista del 10%)\nGLPI ★ · 257.110 $ · Earl C Shanks (consejero)\nMGY ★ · 205.380 $ · James R Larson (consejero)\nLAB ★ · 829.753 $ · Casdin Partners Master Fund, L.P. (consejero y accionista del 10%)",
- "html_bytes": 91535,
+ "plain_text": "Stonks 12/12: 11 oportunidades.\nUEC ★★★ · 252.255 $ · Scott Melbye (EVP, y 2 más)\nBG ★★★ · 149.617 $ · Adrian Isman (consejero)\nTISI ★★ · 275.312 $ · Clinton William Roeder (CFO)\nCMCL ★★ · 104.005 $ · July Ndlovu (consejero)\nSF ★★ · 1,00 M$ · Ronald J Kruszewski (CEO)\nAMPX ★★ · 373.995 $ · Donald R Dixon (consejero)\nTG ★★ · 108.800 $ · Gregory A Pratt (consejero)\nCWGL ★ · 395.662 $ · John D. Cumming (consejero y accionista del 10%, y 1 más)\nOIG ★ · 100.500 $ · Robert V Deutsch (consejero)\nQCRH ★ · 181.019 $ · John F Griesemer (consejero)\nNTB ★ · 156.300 $ · Mark T Lynch (consejero)",
+ "html_bytes": 91801,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-11/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html",
- "generated_utc": "2026-12-11T07:19:19+00:00",
- "datos_completos": true,
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-12/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-12/mail.html",
+ "generated_utc": "2026-12-11T23:37:58+00:00",
+ "datos_completos": false,
  "infografia": "data/infografia.html",
- "infografia_bytes": 130947,
- "infografia_nombre": "stonks_infografia_11-12.html"
+ "infografia_bytes": 119249,
+ "infografia_nombre": "stonks_infografia_12-12.html"
 }

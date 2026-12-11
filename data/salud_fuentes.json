@@ -2,19 +2,23 @@
  "us": {
   "ficha_tradingview": {
    "2026-12-10": true,
-   "2026-12-11": false
+   "2026-12-11": false,
+   "2026-12-12": true
   },
   "finviz_tradingview": {
    "2026-12-10": true,
-   "2026-12-11": true
+   "2026-12-11": true,
+   "2026-12-12": true
   },
   "openinsider": {
    "2026-12-10": true,
-   "2026-12-11": true
+   "2026-12-11": true,
+   "2026-12-12": true
   },
   "sec_form4": {
    "2026-12-10": true,
-   "2026-12-11": true
+   "2026-12-11": true,
+   "2026-12-12": true
   }
  }
 }
