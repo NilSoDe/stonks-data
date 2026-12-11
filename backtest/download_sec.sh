@@ -7,7 +7,9 @@ for q in 2022q1 2022q2 2022q3 2022q4 2023q1 2023q2 2023q3 2023q4 2024q1 2024q2 2
   [ -s $q.zip ] && unzip -tq $q.zip >/dev/null 2>&1 && continue
   curl -s -A "Stonks backtest $SEC_CONTACT" -H "Accept-Encoding: gzip, deflate" -o $q.zip -w "$q %{http_code} %{size_download}\n" \
     "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/${q}_form345.zip"
+  if ! unzip -tq $q.zip >/dev/null 2>&1; then
+    curl -s -A "Stonks backtest $SEC_CONTACT" -H "Accept-Encoding: gzip, deflate" -o $q.zip -w "$q (ruta nueva) %{http_code} %{size_download}\n" \
+      "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/${q}_form345.zip"
+  fi
   sleep 1
 done
-# Enlaces publicados (por si los trimestres recientes tienen otro nombre)
-curl -s -A "Stonks backtest $SEC_CONTACT" "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets" | grep -oE 'href="[^"]*(2026|form345)[^"]*"' | sort -u | head -40
