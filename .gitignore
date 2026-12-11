@@ -10,3 +10,4 @@ data/**/infografia*.jpg
 # La infografía ya se publica en GitHub Pages; los dos quedan 3 días como artifact de la ejecución en Actions.
 data/latest.json
 data/**/infografia*.html
+backtest/out/prices.pkl
