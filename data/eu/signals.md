@@ -1,42 +1,36 @@
-# Señales Stonks Europa – mail del 10/12/2026
+# Señales Stonks Europa – mail del 11/12/2026
 
-Periodo: registros publicados del 09/12 al 09/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
-
-## AVISOS
-
-- Reino Unido: 3 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/cordiant-digital-infrastructure-limited-npv--cord/cdim-share-purchase/9917662, https://www.investegate.co.uk/announcement/rns/power-probe-plc--pwr/director-pdmr-shareholding/9916587, https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9916542
+Periodo: registros publicados del 10/12 al 10/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
 
 ## Oportunidades
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | APN | Applied Nutrition plc | Peter Cowgill (Consejero no ejecutivo (PDMR / Non-Executive Director)), Deepti Velury (Consejero no ejecutivo (PDMR / Non-Executive Director)) | 197,192 € | 54.5% | 3.27 GBP | 4 | Sin historial | Cluster: 4 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| CH | PSPN | PSP Swiss Property AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 280,474 € | 99.4% | 148.8 CHF | 1 | Sin historial | Compra grande: 280.474 € | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| CH | AUTN | Autoneum Holding AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 63,147 € | 38.2% | 115.0 CHF | 1 | Sin historial |  | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| GB | CHG | Chemring Group PLC | Tony Wood (Directivo (Director/PDMR)) | 58,252 € | 94.9% | 6.005 GBP | 1 | Sin historial |  | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| DE | ZAL | Zalando SE | Aktieselskabet af 1.2.2017 (Otro directivo) | 5,012,539 € | 86.9% | 29.01 EUR | 1 | Primera compra en 3 años | Compra grande: 5.012.539 €; Primera compra en mercado en 3 años (oportunista) | Compra a través de una entidad o persona vinculada, no del directivo directamente |
+| GB | MTLN | Metlen Energy & Metals PLC | KILTEO LTD (Consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC))), Loukas Ziomas (Otro directivo (Chief of Staff)) | 691,215 € | 69.4% | 40.48 EUR | 3 | Sin historial | Compra grande: 691.215 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | CHG | Chemring Group PLC | Kate Rock (Directivo (Director/PDMR)) | 64,842 € | 94.9% | 6.28 GBP | 2 | Sin historial | Cluster: 2 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | TUN | Tungsten West plc | David Cather (Consejero no ejecutivo (Non-Executive Director)) | 431,562 € | 74.6% | 0.341 GBP | 1 | Sin historial | Compra grande: 431.562 € | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| CH | LONN | Lonza Group AG | Directivo sin nombre (SIX no lo publica) (Directivo (comité ejecutivo)) | 76,555 € | 99.4% | 694.0 CHF | 1 | Sin historial |  | Suiza no publica el nombre del directivo: no se sabe si varias compras son de la misma persona; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | BREE | Breedon Group plc | Clive Watson (Consejero no ejecutivo (Non-executive Director and PDMR  Is this an)) | 59,120 € | 77.9% | 3.092 GBP | 1 | Sin historial |  | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| FR | GFC | GECINA | CREDIT AGRICOLE ASSURANCES SA à conseil d'administration (Consejero (Predica est membre du Conseil de Surveillance)) | 21,492,852 € | 96.4% | 62.05 EUR | 1 | Sin historial | Compra grande: 21.492.852 € | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| FR | NEX | NEXANS | Antonio Cammisecra (Consejero (Administrateur)) | 58,165 € | 94.5% | 103.6 EUR | 1 | Sin historial |  | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
 | País | Valor | Importe | Float | Motivo |
 |---|---|---|---|---|
-| ES | CIRSA ENTERPRISES, S.A. | 202,860 € | 23.8% | Float bajo el 30% |
-| CH | VZ Holding AG | 184,296 € | - | Plan de empleados, opciones u oferta pública (no es una compra de mercado) |
-| FR | ROCHE BOBOIS SA | 94,848 € | - | Operación fuera de mercado |
-| GB | ACG Metals Limited | 91,912 € | 63.6% | Liquidez baja: 155 mil € negociados al día (mínimo 400.000 €) |
-| GB | The Lindsell Train Investment Trust plc | 80,945 € | Sin dato | Sin datos de mercado en TradingView (float sin verificar) |
-| CH | Bellevue Group AG | 67,741 € | 52.6% | Liquidez baja: 89 mil € negociados al día (mínimo 400.000 €) |
-| GB | Real Estate Investors Plc | 36,395 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| ES | UNICAJA BANCO, S.A. | 32,300 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | Nexum Group AG | 28,850 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | Smartbroker Holding AG | 26,280 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| FR | UBISOFT ENTERTAINMENT | 25,271 € | - | Plan de empleados, opciones u oferta pública (no es una compra de mercado) |
-| IT | GENTILI MOSCONI | 21,447 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| ES | RENTA 4 BANCO, S.A. | 20,501 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Rockwood Strategic Plc | 12,177 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Cohort plc | 11,983 € | - | Operación de hace más de 30 días (publicada tarde) |
-| GB | Cohort plc | 11,983 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | ITV plc | 11,925 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| FR | FONCIERE INEA | 2,466 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| IT | MONDO TV | 692 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| FR | PATRIMOINE ET COMMERCE | 207 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| IT | EXECUS | 4,986,360,000 € | 30.7% | Capitalización de 10 M€ (mínimo 45 M€) |
+| GB | Oryx International Growth Fund Limited | 183,807 € | - | Operación de hace más de 30 días (publicada tarde) |
+| CH | nebag ag | 131,766 € | 42.1% | Liquidez baja: 35 mil € negociados al día (mínimo 400.000 €) |
+| DE | tk accelis Group AG & Co. KGaA | 70,380 € | Sin dato | Float sin verificar (TradingView sin dato) |
+| ES | IZERTIS, S.A. | 57,140 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | Bellevue Group AG | 40,378 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | The North American Income Trust plc | 29,810 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Fintel plc | 23,976 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | SkinBioTherapeutics PLC | 23,969 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Hunting PLC | 17,879 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| IT | CONFINVEST F.L. | 9,610 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Diageo plc | 7,856 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Balfour Beatty plc | 6,256 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| ES | RENTA 4 BANCO, S.A. | 4,363 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Bloomsbury Publishing PLC | 577 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| FR | PATRIMOINE ET COMMERCE | 332 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |

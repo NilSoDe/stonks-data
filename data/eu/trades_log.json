@@ -69,6 +69,13 @@
    "value_eur": 20901
   }
  ],
+ "CH0013841017": [
+  {
+   "date": "2026-12-11",
+   "name": "ch-2026-12-09-76555",
+   "value_eur": 76555
+  }
+ ],
  "CH0018294154": [
   {
    "date": "2026-12-10",
@@ -360,6 +367,11 @@
    "date": "2026-12-10",
    "name": "Antonio Cammisecra",
    "value_eur": 58165
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Antonio Cammisecra",
+   "value_eur": 58165
   }
  ],
  "FR0000121972": [
@@ -384,6 +396,13 @@
    "date": "2026-12-08",
    "name": "Charles Nouel",
    "value_eur": 101372
+  }
+ ],
+ "FR0010040865": [
+  {
+   "date": "2026-12-11",
+   "name": "CREDIT AGRICOLE ASSURANCES SA à conseil d'administration",
+   "value_eur": 21492852
   }
  ],
  "FR0013227113": [
@@ -534,6 +553,11 @@
    "date": "2026-12-10",
    "name": "Tony Wood",
    "value_eur": 58252
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Kate Rock",
+   "value_eur": 64842
   }
  ],
  "GB00B67G5X01": [
@@ -557,11 +581,25 @@
    "value_eur": 118817
   }
  ],
+ "GB00BM8NFJ84": [
+  {
+   "date": "2026-12-11",
+   "name": "Clive Watson",
+   "value_eur": 59120
+  }
+ ],
  "GB00BMWC6P49": [
   {
    "date": "2026-11-23",
    "name": "Ian Wood",
    "value_eur": 108064
+  }
+ ],
+ "GB00BP6QM557": [
+  {
+   "date": "2026-12-11",
+   "name": "David Cather",
+   "value_eur": 431562
   }
  ],
  "GB00BPJHZ015": [
@@ -598,6 +636,16 @@
    "date": "2026-11-27",
    "name": "Fotini Ioannou",
    "value_eur": 101500
+  },
+  {
+   "date": "2026-12-11",
+   "name": "KILTEO LTD",
+   "value_eur": 609766
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Loukas Ziomas",
+   "value_eur": 81448
   }
  ],
  "GB00BYW0PQ60": [

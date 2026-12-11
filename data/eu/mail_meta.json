@@ -1,52 +1,52 @@
 {
- "mail_date": "2026-12-10",
+ "mail_date": "2026-12-11",
  "send": true,
- "subject": "Stonks Europa 10/12 – 5 oportunidades",
- "n_opportunities": 5,
- "n_cards": 5,
+ "subject": "Stonks Europa 11/12 – 7 oportunidades",
+ "n_opportunities": 7,
+ "n_cards": 7,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "ZAL",
-   "marker": "ZAL",
-   "company": "Zalando SE",
-   "country": "Alemania",
+   "ticker": "MTLN",
+   "marker": "MTLN",
+   "company": "Metlen Energy & Metals PLC",
+   "country": "Reino Unido",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "APN",
-   "marker": "APN",
-   "company": "Applied Nutrition plc",
+   "ticker": "CHG",
+   "marker": "CHG",
+   "company": "Chemring Group PLC",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "PSPN",
-   "marker": "PSPN",
-   "company": "PSP Swiss Property AG",
-   "country": "Suiza",
-   "currency": "CHF",
-   "currency_symbol": "CHF",
+   "ticker": "TUN",
+   "marker": "TUN",
+   "company": "Tungsten West plc",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "5 compras pasan los filtros. Destacan ZAL, APN, PSPN.",
+ "default_resumen": "7 compras pasan los filtros. Destacan MTLN, CHG, TUN.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9303,
-  "GBP": 0.8339,
-  "USD": 1.088
+  "CHF": 0.9324,
+  "GBP": 0.83418,
+  "USD": 1.0855
  },
- "plain_text": "Stonks Europa 10/12: 5 oportunidades.\nZAL ★★ · 5,01 M€ · Aktieselskabet af 1.2.2017 (otro directivo)\nAPN ★ · 197.192 € · Peter Cowgill (consejero no ejecutivo (PDMR / Non-Executive Director), y 1 más)\nPSPN ★ · 280.474 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nAUTN ★ · 63.147 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nCHG ★ · 58.252 € · Tony Wood (directivo (Director/PDMR))",
- "html_bytes": 51955,
+ "plain_text": "Stonks Europa 11/12: 7 oportunidades.\nMTLN ★★ · 691.215 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)), y 1 más)\nCHG ★ · 64.842 € · Kate Rock (directivo (Director/PDMR))\nTUN ★ · 431.562 € · David Cather (consejero no ejecutivo (Non-Executive Director))\nLONN ★ · 76.555 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nBREE ★ · 59.120 € · Clive Watson (consejero no ejecutivo (Non-executive Director and PDMR  Is this an))\nGFC ★ · 21,49 M€ · CREDIT AGRICOLE ASSURANCES SA à conseil d'administration (consejero (Predica est membre du Conseil de Surveillance))\nNEX ★ · 58.165 € · Antonio Cammisecra (consejero (Administrateur))",
+ "html_bytes": 63122,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-10/mail.html",
- "generated_utc": "2026-12-10T09:10:16+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-11/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-11/mail.html",
+ "generated_utc": "2026-12-11T07:51:47+00:00",
  "datos_completos": true
 }
