@@ -1,5 +1,6 @@
 """Puntúa las candidatas con datos del día del mail y simula la cuenta de 10.000 $."""
 import json
+import os
 import pickle
 import sys
 from datetime import date, timedelta
@@ -12,7 +13,11 @@ import signals as S  # noqa: E402
 from render_mail import level, score_us  # noqa: E402
 
 OUT = Path(__file__).resolve().parent / "out"
-FIRST, LAST = date(2025, 7, 1), date(2026, 6, 30)
+FIRST = date.fromisoformat(os.environ.get("BT_FIRST", "2021-10-01"))
+LAST = date.fromisoformat(os.environ.get("BT_LAST", "2026-09-30"))
+# Zona de rebote del mapa de burbujas (templates/stonks_infografia.html): x = distancia al máximo de 52 semanas
+# <= -40 %, y = potencial según el objetivo medio de los analistas >= +60 %.
+ZONE_FROM_HIGH, ZONE_UPSIDE = -40.0, 60.0
 CAPITAL = 10_000.0
 FEE = 0.001
 CASH = {}  # 0,10 % por operación (compra y venta)
@@ -35,6 +40,29 @@ def shares_at(m, d):
     if ks:
         return h[ks[-1]]
     return m.get("sharesOutstanding") or m.get("impliedSharesOutstanding")
+
+
+def upside_at(m, px, d, price):
+    """Potencial del objetivo medio de analistas el día d: último objetivo de cada casa en los 365 días previos.
+    Los objetivos están en precio nominal de su fecha; se pasan a la base actual de Yahoo (ajustada por splits)."""
+    tg = m.get("targets") or []
+    lo = (d - timedelta(days=365)).isoformat()
+    last = {}
+    for day, firm, val in sorted(tg):
+        if lo <= day < d.isoformat():
+            last[firm] = (day, val)
+    if not last or not price:
+        return None
+    sp = px["Stock Splits"] if "Stock Splits" in px.columns else None
+    vals = []
+    for day, val in last.values():
+        f = 1.0
+        if sp is not None:
+            for k, r in sp[(sp.index > pd.Timestamp(day)) & (sp > 0)].items():
+                f *= float(r)
+        vals.append(val / f)
+    up = 100 * (sum(vals) / len(vals) / price - 1)
+    return up if -80 < up < 400 else None
 
 
 def score_all(cands, prices, meta):
@@ -86,6 +114,11 @@ def score_all(cands, prices, meta):
             o["status"] = "descartada: " + reason
             out.append(o)
             continue
+        hi = float(hist["High"].iloc[-252:].max())
+        o["from_high"] = 100 * (price / hi - 1) if hi else None
+        o["upside"] = upside_at(m, px, d, price)
+        o["zona_rebote"] = (o["from_high"] is not None and o["upside"] is not None
+                            and o["from_high"] <= ZONE_FROM_HIGH and o["upside"] >= ZONE_UPSIDE)
         flags, positives = [], []
         if perf_month > 20:
             flags.append(f"Ya sube un {perf_month:.0f}% en un mes")
@@ -208,35 +241,54 @@ def spy_ret(prices, a, b):
     return float(spy.loc[b, "Adj Close"]) / adj_open(spy, a) - 1
 
 
-QUARTERS = [("T3 2025", "2025-07-01", "2025-09-30"), ("T4 2025", "2025-10-01", "2025-12-31"),
-            ("T1 2026", "2026-01-01", "2026-03-31"), ("T2 2026", "2026-04-01", "2026-06-30")]
+def periods():
+    """Tramos de 12 meses desde FIRST (oct-sep)."""
+    out, a = [], FIRST
+    while a <= LAST:
+        b = min(date(a.year + 1, a.month, a.day) - timedelta(days=1), LAST)
+        out.append((f"{a:%b %Y} - {b:%b %Y}", a.isoformat(), b.isoformat()))
+        a = b + timedelta(days=1)
+    return out
 
 
-def report(hold=63, weight=0.10):
-    cands, prices, meta = load()
-    sc = score_all(cands, prices, meta)
-    three = [o for o in sc if o.get("stars") == 3]
+STRATS = {
+    "tres_estrellas": lambda o: o.get("stars") == 3,
+    "zona_rebote": lambda o: o.get("status") == "ok" and o.get("zona_rebote"),
+    "union": lambda o: o.get("stars") == 3 or (o.get("status") == "ok" and o.get("zona_rebote")),
+    "ambas": lambda o: o.get("stars") == 3 and o.get("zona_rebote"),
+}
+
+
+def report(hold=21, weight=0.02, strat="tres_estrellas", data=None):
+    cands, prices, meta = data or load()
+    sc = data[3] if data and len(data) > 3 else score_all(cands, prices, meta)
+    three = [o for o in sc if STRATS[strat](o)]
     CASH.clear()
     curve, trades, skipped = simulate(three, prices, hold, weight)
     spy = spy_curve(prices)
-    res = {"hold": hold, "weight": weight, "n_three": len(three), "n_trades": len(trades), "skipped": skipped,
-           "final": float(curve.iloc[-1]), "ret": float(curve.iloc[-1] / CAPITAL - 1),
-           "spy_final": float(spy.iloc[-1]), "spy_ret": float(spy.iloc[-1] / CAPITAL - 1)}
+    years = (curve.index[-1] - curve.index[0]).days / 365.25
+    res = {"strat": strat, "hold": hold, "weight": weight, "n_senales": len(three), "n_trades": len(trades),
+           "skipped": skipped, "final": float(curve.iloc[-1]), "ret": float(curve.iloc[-1] / CAPITAL - 1),
+           "cagr": float((curve.iloc[-1] / CAPITAL) ** (1 / years) - 1),
+           "spy_final": float(spy.iloc[-1]), "spy_ret": float(spy.iloc[-1] / CAPITAL - 1),
+           "spy_cagr": float((spy.iloc[-1] / CAPITAL) ** (1 / years) - 1)}
     dd, a, b = max_dd(curve)
     sdd, sa, sb = max_dd(spy)
     res.update(dd=dd, dd_from=str(a.date()), dd_to=str(b.date()), spy_dd=sdd, spy_dd_from=str(sa.date()), spy_dd_to=str(sb.date()))
     q = []
     prev, prev_s = CAPITAL, CAPITAL
-    for name, a, b in QUARTERS:
+    for name, a, b in periods():
         c = curve[(curve.index >= a) & (curve.index <= b)]
         s = spy[(spy.index >= a) & (spy.index <= b)]
+        if c.empty:
+            continue
         n_sig = sum(1 for o in three if a <= o["mail_date"] <= b)
         n_buy = sum(1 for t in trades if a <= str(t["entry_day"].date()) <= b)
         q.append({"q": name, "senales": n_sig, "compras": n_buy, "valor_fin": float(c.iloc[-1]),
                   "ret": float(c.iloc[-1] / prev - 1), "spy_ret": float(s.iloc[-1] / prev_s - 1),
                   "dd": max_dd(c)[0]})
         prev, prev_s = float(c.iloc[-1]), float(s.iloc[-1])
-    res["quarters"] = q
+    res["periodos"] = q
     tl = []
     for t in trades:
         pnl = t["sh"] * t["exit_px"] * (1 - (0 if t["open"] else FEE)) - t["cost"]
@@ -245,11 +297,12 @@ def report(hold=63, weight=0.10):
                    "spy": spy_ret(prices, t["entry_day"], t["exit_day"])})
     res["trades"] = sorted(tl, key=lambda x: x["entrada"])
     rets = [t["ret"] for t in tl]
-    res["hit"] = sum(r > 0 for r in rets) / len(rets)
-    res["avg_ret"] = sum(rets) / len(rets)
-    res["avg_spy"] = sum(t["spy"] for t in tl) / len(tl)
-    res["median_ret"] = sorted(rets)[len(rets) // 2]
-    inv = []
+    if rets:
+        res["hit"] = sum(r > 0 for r in rets) / len(rets)
+        res["avg_ret"] = sum(rets) / len(rets)
+        res["avg_spy"] = sum(t["spy"] for t in tl) / len(tl)
+        res["median_ret"] = sorted(rets)[len(rets) // 2]
+        res["beat_spy"] = sum(t["ret"] > t["spy"] for t in tl) / len(tl)
     cs = pd.Series(CASH).reindex(curve.index)
     res["exposicion_media"] = float((1 - cs / curve).mean())
     res["curve"] = {str(d.date()): round(v, 2) for d, v in curve.items()}
@@ -258,15 +311,18 @@ def report(hold=63, weight=0.10):
 
 
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "report":
-    out = {}
-    main_res, sc = report(21, 0.02)
-    out["principal"] = main_res
-    sens = []
-    for h, w in ((21, 0.02), (21, 0.03), (42, 0.015), (63, 0.015), (126, 0.006), (63, 0.10)):
-        if True:
-            r, _ = report(h, w)
-            sens.append({"hold": h, "weight": w, "final": r["final"], "ret": r["ret"], "dd": r["dd"], "n_trades": r["n_trades"],
-                         "hit": r["hit"], "avg_ret": r["avg_ret"], "expo": r["exposicion_media"]})
-    out["sensibilidad"] = sens
+    cands, prices, meta = load()
+    sc = score_all(cands, prices, meta)
+    data = (cands, prices, meta, sc)
+    out = {"principal": {}, "sensibilidad": []}
+    for st in STRATS:
+        r, _ = report(21, 0.02, st, data)
+        out["principal"][st] = r
+        print(st, json.dumps({k: v for k, v in r.items() if k not in ("trades", "curve", "spy_curve", "skipped", "periodos")}, default=str))
+        for h, w in ((21, 0.03), (42, 0.015), (63, 0.015), (126, 0.006)):
+            r2, _ = report(h, w, st, data)
+            out["sensibilidad"].append({"strat": st, "hold": h, "weight": w, "final": r2["final"], "ret": r2["ret"],
+                                        "cagr": r2["cagr"], "dd": r2["dd"], "n_trades": r2["n_trades"],
+                                        "hit": r2.get("hit"), "avg_ret": r2.get("avg_ret"), "avg_spy": r2.get("avg_spy"),
+                                        "expo": r2["exposicion_media"]})
     (OUT / "resultado.json").write_text(json.dumps(out, ensure_ascii=False, default=str, indent=1))
-    print(json.dumps({k: v for k, v in main_res.items() if k not in ("trades", "curve", "spy_curve", "skipped")}, indent=1, default=str))

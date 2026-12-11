@@ -23,7 +23,7 @@ def main():
     todo = [s for s in syms if s not in prices]
     for i in range(0, len(todo), 60):
         chunk = todo[i:i + 60]
-        df = yf.download(chunk, start="2020-09-01", end="2026-12-12", group_by="ticker", auto_adjust=False,
+        df = yf.download(chunk, start="2020-09-01", end="2026-12-12", group_by="ticker", auto_adjust=False, actions=True,
                          threads=True, progress=False)
         for s in chunk:
             try:
