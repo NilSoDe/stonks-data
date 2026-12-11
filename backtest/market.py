@@ -80,6 +80,9 @@ def meta_for(keep, force=False):
                 except Exception:  # noqa: BLE001
                     pass
                 m["targetMeanPrice_hoy"] = info.get("targetMeanPrice")
+                if not info.get("sharesOutstanding") and not info.get("quoteType") and attempt < 2:
+                    time.sleep(45)  # Yahoo corta el "crumb" tras muchas consultas: esperar y reintentar
+                    continue
                 break
             except Exception as e:  # noqa: BLE001
                 m = {"error": str(e)[:150]}
