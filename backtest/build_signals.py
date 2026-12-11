@@ -1,4 +1,4 @@
-"""Reconstruye las señales del mail Stonks (EE. UU.) de jul 2025 a jun 2026 con los Form 4 de la SEC.
+"""Reconstruye las señales del mail Stonks (EE. UU.) entre BT_FIRST y BT_LAST (por defecto oct 2021 - sep 2026, 5 años) con los Form 4 de la SEC.
 
 Usa las mismas funciones del repo (scripts/signals.py y scripts/render_mail.py) para filtrar y puntuar.
 Datos de mercado en el día del mail (punto en el tiempo) con precios de Yahoo Finance.
@@ -20,7 +20,8 @@ import signals as S  # noqa: E402
 from render_mail import level, score_us  # noqa: E402
 
 BT = Path(os.environ.get("BT_DIR", Path(__file__).resolve().parent))
-FIRST, LAST = date(2025, 7, 1), date(2026, 6, 30)
+FIRST = date.fromisoformat(os.environ.get("BT_FIRST", "2021-10-01"))
+LAST = date.fromisoformat(os.environ.get("BT_LAST", "2026-09-30"))
 csv.field_size_limit(10**9)
 
 
@@ -142,7 +143,7 @@ def main():
     by_tk = defaultdict(list)
     for r in rows:
         by_tk[r["Ticker"]].append(r)
-    win_rows = [r for r in rows if "2025-06-26" <= r["Filing Date"] <= LAST.isoformat()]
+    win_rows = [r for r in rows if (FIRST - timedelta(days=7)).isoformat() <= r["Filing Date"] <= LAST.isoformat()]
     win_rows, ndup = S.dedupe_rows(win_rows)
     print("compras en el periodo", len(win_rows), "duplicadas", ndup)
     form4 = {r["SEC Link"]: r["_f4"] for r in win_rows}

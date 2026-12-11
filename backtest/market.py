@@ -23,7 +23,7 @@ def main():
     todo = [s for s in syms if s not in prices]
     for i in range(0, len(todo), 60):
         chunk = todo[i:i + 60]
-        df = yf.download(chunk, start="2025-03-01", end="2026-12-11", group_by="ticker", auto_adjust=False,
+        df = yf.download(chunk, start="2020-09-01", end="2026-12-12", group_by="ticker", auto_adjust=False,
                          threads=True, progress=False)
         for s in chunk:
             try:
@@ -60,11 +60,19 @@ def main():
                 for k in ("sharesOutstanding", "floatShares", "impliedSharesOutstanding", "shortPercentOfFloat", "quoteType"):
                     m[k] = info.get(k)
                 try:
-                    sh = tk.get_shares_full(start="2025-01-01", end="2026-07-15")
+                    sh = tk.get_shares_full(start="2020-06-01", end="2026-12-12")
                     if sh is not None and len(sh):
                         m["shares_hist"] = {f"{k:%Y-%m-%d}": float(v) for k, v in sh.items()}
                 except Exception:  # noqa: BLE001
                     pass
+                try:  # historial de objetivos de precio por casa de análisis (para la "zona de rebote")
+                    ud = tk.upgrades_downgrades
+                    if ud is not None and len(ud) and "currentPriceTarget" in ud.columns:
+                        m["targets"] = [[f"{k:%Y-%m-%d}", str(r.get("Firm", "")), float(r["currentPriceTarget"])]
+                                        for k, r in ud.iterrows() if r.get("currentPriceTarget") and r["currentPriceTarget"] > 0]
+                except Exception:  # noqa: BLE001
+                    pass
+                m["targetMeanPrice_hoy"] = info.get("targetMeanPrice")
                 break
             except Exception as e:  # noqa: BLE001
                 m = {"error": str(e)[:150]}

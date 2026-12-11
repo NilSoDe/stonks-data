@@ -1,9 +1,9 @@
 name: Backtest tres estrellas (señales históricas)
 
-# Solo en la rama del backtest: reconstruye las señales de jul 2025 - jun 2026 con los Form 4 de la SEC.
+# Solo en la rama del backtest: reconstruye las señales (por defecto oct 2021 - sep 2026) con los Form 4 de la SEC.
 on:
   push:
-    branches: [backtest-3estrellas]
+    branches: [backtest-3estrellas, backtest-5anos]
     paths: ["backtest/*.py", "backtest/*.sh", ".github/workflows/backtest.yml"]
 
 permissions:
@@ -12,7 +12,7 @@ permissions:
 jobs:
   senales:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -30,6 +30,17 @@ jobs:
           git config user.name "stonks-bot"
           git config user.email "stonks-bot@users.noreply.github.com"
           git add backtest/out/candidatas.json
+          git diff --cached --quiet || git commit -q -m "Backtest: candidatas reconstruidas"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+      - name: Float, acciones en circulación y objetivos de analistas (Yahoo)
+        timeout-minutes: 180
+        continue-on-error: true
+        run: python backtest/market.py
+      - name: Guardar datos de Yahoo
+        if: always()
+        run: |
+          [ -f backtest/out/meta.json ] || exit 0
+          git add backtest/out/meta.json
           git diff --cached --quiet && exit 0
-          git commit -q -m "Backtest: candidatas reconstruidas"
+          git commit -q -m "Backtest: float y objetivos de analistas"
           git push -q origin "HEAD:$GITHUB_REF_NAME"
