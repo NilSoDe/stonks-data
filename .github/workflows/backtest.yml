@@ -20,12 +20,15 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt yfinance pandas
       - name: Descargar Form 4 trimestrales de la SEC
+        if: hashFiles('backtest/out/faltan.txt') == ''
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: bash backtest/download_sec.sh
       - name: Reconstruir candidatas
+        if: hashFiles('backtest/out/faltan.txt') == ''
         run: python backtest/build_signals.py
       - name: Guardar candidatas
+        if: hashFiles('backtest/out/faltan.txt') == ''
         run: |
           git config user.name "stonks-bot"
           git config user.email "stonks-bot@users.noreply.github.com"

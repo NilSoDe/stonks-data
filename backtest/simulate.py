@@ -147,7 +147,7 @@ def adj_open(px, day):
     return float(r["Open"]) * float(r["Adj Close"]) / float(r["Close"])
 
 
-def simulate(sigs, prices, hold_days=63, weight=0.10, end=LAST, label=""):
+def simulate(sigs, prices, hold_days=63, weight=0.10, end=LAST, label="", cash_spy=False):
     """Compra en la apertura del día del mail (sale antes de la apertura de Nueva York); vende al cierre
     tras hold_days sesiones; las abiertas a 'end' se valoran a su cierre. weight = fracción del valor de la cuenta."""
     spy = prices["SPY"]
@@ -160,6 +160,8 @@ def simulate(sigs, prices, hold_days=63, weight=0.10, end=LAST, label=""):
             by_day.setdefault(nxt[0], []).append(o)
     cash, pos, trades, curve, skipped = CAPITAL, [], [], [], []
     for i, day in enumerate(cal):
+        if cash_spy and i:  # variante: el dinero sin invertir está en SPY (sin comisiones)
+            cash *= float(spy.loc[day, "Adj Close"]) / float(spy.loc[cal[i - 1], "Adj Close"])
         # ventas de las posiciones que cumplen el plazo (al cierre)
         keep = []
         for p in pos:
@@ -259,12 +261,12 @@ STRATS = {
 }
 
 
-def report(hold=21, weight=0.02, strat="tres_estrellas", data=None):
-    cands, prices, meta = data or load()
+def report(hold=21, weight=0.02, strat="tres_estrellas", data=None, cash_spy=False):
+    cands, prices, meta = (data or load())[:3]
     sc = data[3] if data and len(data) > 3 else score_all(cands, prices, meta)
     three = [o for o in sc if STRATS[strat](o)]
     CASH.clear()
-    curve, trades, skipped = simulate(three, prices, hold, weight)
+    curve, trades, skipped = simulate(three, prices, hold, weight, cash_spy=cash_spy)
     spy = spy_curve(prices)
     years = (curve.index[-1] - curve.index[0]).days / 365.25
     res = {"strat": strat, "hold": hold, "weight": weight, "n_senales": len(three), "n_trades": len(trades),
@@ -303,6 +305,11 @@ def report(hold=21, weight=0.02, strat="tres_estrellas", data=None):
         res["avg_spy"] = sum(t["spy"] for t in tl) / len(tl)
         res["median_ret"] = sorted(rets)[len(rets) // 2]
         res["beat_spy"] = sum(t["ret"] > t["spy"] for t in tl) / len(tl)
+        ex = [t["ret"] - t["spy"] for t in tl]
+        mu = sum(ex) / len(ex)
+        sd = (sum((x - mu) ** 2 for x in ex) / (len(ex) - 1)) ** 0.5 if len(ex) > 1 else 0
+        res["exceso_medio"] = mu
+        res["t_exceso"] = mu / (sd / len(ex) ** 0.5) if sd else None
     cs = pd.Series(CASH).reindex(curve.index)
     res["exposicion_media"] = float((1 - cs / curve).mean())
     res["curve"] = {str(d.date()): round(v, 2) for d, v in curve.items()}
@@ -318,11 +325,15 @@ if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "report":
     for st in STRATS:
         r, _ = report(21, 0.02, st, data)
         out["principal"][st] = r
+        rc, _ = report(21, 0.02, st, data, cash_spy=True)
+        out.setdefault("liquidez_en_spy", {})[st] = {k: rc[k] for k in ("final", "ret", "cagr", "dd", "periodos")}
         print(st, json.dumps({k: v for k, v in r.items() if k not in ("trades", "curve", "spy_curve", "skipped", "periodos")}, default=str))
         for h, w in ((21, 0.03), (42, 0.015), (63, 0.015), (126, 0.006)):
             r2, _ = report(h, w, st, data)
             out["sensibilidad"].append({"strat": st, "hold": h, "weight": w, "final": r2["final"], "ret": r2["ret"],
                                         "cagr": r2["cagr"], "dd": r2["dd"], "n_trades": r2["n_trades"],
                                         "hit": r2.get("hit"), "avg_ret": r2.get("avg_ret"), "avg_spy": r2.get("avg_spy"),
-                                        "expo": r2["exposicion_media"]})
+                                        "expo": r2["exposicion_media"], "exceso_medio": r2.get("exceso_medio"),
+                                        "t_exceso": r2.get("t_exceso"), "hit": r2.get("hit"), "median_ret": r2.get("median_ret")})
     (OUT / "resultado.json").write_text(json.dumps(out, ensure_ascii=False, default=str, indent=1))
+    (OUT / "puntuadas.json").write_text(json.dumps(sc, ensure_ascii=False, default=str))
