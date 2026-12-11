@@ -1,9 +1,9 @@
 {
- "mail_date": "2026-12-11",
+ "mail_date": "2026-12-12",
  "send": true,
- "subject": "Stonks Europa 11/12 – 7 oportunidades",
- "n_opportunities": 7,
- "n_cards": 7,
+ "subject": "Stonks Europa 12/12 – 2 oportunidades",
+ "n_opportunities": 2,
+ "n_cards": 2,
  "discarded_floor": 50000,
  "news_for": [
   {
@@ -16,37 +16,28 @@
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "CHG",
-   "marker": "CHG",
-   "company": "Chemring Group PLC",
-   "country": "Reino Unido",
-   "currency": "GBP",
-   "currency_symbol": "£",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "TUN",
-   "marker": "TUN",
-   "company": "Tungsten West plc",
+   "ticker": "LSEG",
+   "marker": "LSEG",
+   "company": "London Stock Exchange Group plc",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "7 compras pasan los filtros. Destacan MTLN, CHG, TUN.",
+ "default_resumen": "2 compras pasan los filtros. Destacan MTLN, LSEG.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9324,
-  "GBP": 0.83418,
-  "USD": 1.0855
+  "CHF": 0.9297,
+  "GBP": 0.83505,
+  "USD": 1.082
  },
- "plain_text": "Stonks Europa 11/12: 7 oportunidades.\nMTLN ★★ · 691.215 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)), y 1 más)\nCHG ★ · 64.842 € · Kate Rock (directivo (Director/PDMR))\nTUN ★ · 431.562 € · David Cather (consejero no ejecutivo (Non-Executive Director))\nLONN ★ · 76.555 € · Directivo (nombre no publicado) (directivo (comité ejecutivo))\nBREE ★ · 59.120 € · Clive Watson (consejero no ejecutivo (Non-executive Director and PDMR  Is this an))\nGFC ★ · 21,49 M€ · CREDIT AGRICOLE ASSURANCES SA à conseil d'administration (consejero (Predica est membre du Conseil de Surveillance))\nNEX ★ · 58.165 € · Antonio Cammisecra (consejero (Administrateur))",
- "html_bytes": 63122,
+ "plain_text": "Stonks Europa 12/12: 2 oportunidades.\nMTLN ★★ · 323.938 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nLSEG ★ · 354.910 € · Elizabeth Corley (cargo no indicado)",
+ "html_bytes": 27257,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-11/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-11/mail.html",
- "generated_utc": "2026-12-11T07:51:47+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-12/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-12/mail.html",
+ "generated_utc": "2026-12-11T23:23:55+00:00",
  "datos_completos": true
 }

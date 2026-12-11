@@ -493,6 +493,13 @@
    "value_eur": 782
   }
  ],
+ "GB00B0SWJX34": [
+  {
+   "date": "2026-12-12",
+   "name": "Elizabeth Corley",
+   "value_eur": 354910
+  }
+ ],
  "GB00B0WMWD03": [
   {
    "date": "2026-11-18",
@@ -646,6 +653,11 @@
    "date": "2026-12-11",
    "name": "Loukas Ziomas",
    "value_eur": 81448
+  },
+  {
+   "date": "2026-12-12",
+   "name": "KILTEO LTD",
+   "value_eur": 323938
   }
  ],
  "GB00BYW0PQ60": [
