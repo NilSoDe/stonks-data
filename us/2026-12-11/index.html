@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="stonks-build" content="b5f0b0fc01e77499">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stonks &#183; Radar de insiders</title>
+<style>
+/* ============ TOKENS \b7  pastel monocrom\e1 tico en dos tonos opuestos: turquesa \2194  coral ============ */
+:root{
+  --bg:#EEF4F2;
+  --ink:#1F3436; --ink-2:rgba(31,52,54,.80); --ink-3:rgba(31,52,54,.62); --ink-4:rgba(31,52,54,.26);
+  --teal-1:#D3EBE6; --teal-2:#9AD6CC; --teal-3:#59B8A6; --teal-4:#2E8B7E; --teal-ink:#1D6A5F;
+  --coral-1:#FBDDD4; --coral-2:#F4AE9C; --coral-3:#E5735E; --coral-ink:#A5412F;
+  --glass-1:rgba(255,255,255,.78); --glass-2:rgba(255,255,255,.42);
+  --tint:rgba(31,70,66,.055);           /* fondo de rieles, chips y filas */
+  --line:rgba(31,70,66,.10);
+  --radius:26px; --radius-s:14px;
+  --display:'Helvetica Neue',Helvetica,Arial,sans-serif;
+  --text:'Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:var(--text);-webkit-font-smoothing:antialiased}
+body{min-height:100vh;overflow-y:auto}
+.num{font-variant-numeric:tabular-nums}
+
+/* ============ LUZ AMBIENTE (lo que el cristal refracta) ============ */
+.ambient{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ambient i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.75;animation:drift 26s ease-in-out infinite alternate}
+.ambient i:nth-child(1){width:52vw;height:52vw;left:-12vw;top:-18vw;background:radial-gradient(circle,#F6C7BA,transparent 65%)}
+.ambient i:nth-child(2){width:44vw;height:44vw;right:-10vw;top:6vh;background:radial-gradient(circle,#B6E0D8,transparent 65%);animation-delay:-8s}
+.ambient i:nth-child(3){width:46vw;height:46vw;left:28vw;bottom:-28vw;background:radial-gradient(circle,#C9E7E1,transparent 65%);animation-delay:-14s}
+.ambient i:nth-child(4){width:28vw;height:28vw;left:58vw;top:-12vw;background:radial-gradient(circle,#F8D9D0,transparent 65%);animation-delay:-4s}
+.ambient::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(31,70,66,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(31,70,66,.035) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 80%)}
+@keyframes drift{to{transform:translate3d(4vw,3vh,0) scale(1.08)}}
+
+/* ============ P\c1 GINA VERTICAL ============ */
+.track{position:relative;z-index:1;max-width:1320px;margin:0 auto;padding:28px 24px 56px;display:flex;flex-direction:column;gap:22px}
+.hero{display:grid;grid-template-columns:minmax(380px,440px) 1fr;gap:22px;align-items:stretch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:20px;align-items:stretch}
+.bottom{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:22px;align-items:start}
+
+/* ============ LIQUID GLASS (versi\f3 n clara) ============ */
+.glass{position:relative;border-radius:var(--radius);isolation:isolate;
+  background:linear-gradient(150deg,var(--glass-1),var(--glass-2) 55%,rgba(255,255,255,.58));
+  -webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.95),
+    inset 0 -1px 0 rgba(31,70,66,.04),
+    0 22px 44px -26px rgba(31,90,84,.38);
+  overflow:hidden}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;
+  background:linear-gradient(140deg,rgba(255,255,255,1),rgba(31,70,66,.07) 32%,rgba(31,70,66,.05) 62%,var(--accent,rgba(31,70,66,.2)));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(120% 60% at 12% -8%,rgba(255,255,255,.7),transparent 46%),
+    radial-gradient(260px 260px at var(--mx,-300px) var(--my,-300px),rgba(255,255,255,.6),transparent 70%)}
+.glass>*{position:relative;z-index:1}
+.sheen{position:absolute!important;inset:0;z-index:2!important;pointer-events:none;overflow:hidden;border-radius:inherit}
+.sheen::before{content:"";position:absolute;top:-50%;left:-60%;width:40%;height:200%;transform:rotate(22deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{0%,70%{left:-60%}100%{left:130%}}
+
+.kpi .label{white-space:nowrap}
+.label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);font-weight:700}
+.h-sec{font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:10px}
+.h-sec::before{content:"";width:18px;height:3px;border-radius:3px;background:var(--coral-3)}
+
+/* ============ PORTADA ============ */
+.cover{padding:30px 30px 26px;display:flex;flex-direction:column;gap:18px;--accent:rgba(229,115,94,.7)}
+.kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--coral-ink);font-weight:700}
+.date{font-family:var(--display);font-size:48px;line-height:.98;font-weight:700;letter-spacing:-.03em;margin-top:10px}
+.date span{display:block;color:var(--ink-3);font-size:22px;letter-spacing:-.01em;font-weight:500;margin-bottom:6px}
+.summary{font-size:15px;line-height:1.5;color:var(--ink-2)}
+.summary b{color:var(--ink)}
+.orbs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.orb{border-radius:20px;padding:16px 14px 14px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(255,255,255,.45));
+  box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px var(--line)}
+.orb::before{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-40px;top:-50px;background:var(--c);filter:blur(34px);opacity:.55}
+.orb b{display:block;font-family:var(--display);font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--c2,var(--ink))}
+.orb small{display:block;margin-top:8px;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);font-weight:700}
+.funnel{display:flex;flex-direction:column;gap:7px}
+.fbar{height:27px;border-radius:10px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:12px;font-weight:600;position:relative;overflow:hidden;
+  background:var(--tint);box-shadow:inset 0 0 0 1px var(--line)}
+.fbar .fill{position:absolute;left:0;top:0;bottom:0;border-radius:10px;background:var(--c);opacity:.55}
+.fbar span{position:relative}
+.fbar em{font-style:normal;color:var(--ink-3);position:relative}
+.top3{display:flex;gap:10px}
+.pill{flex:1;border-radius:16px;padding:12px;text-align:center;cursor:pointer;
+  background:linear-gradient(160deg,rgba(154,214,204,.55),rgba(154,214,204,.16));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(46,139,126,.30),0 10px 22px -12px rgba(46,139,126,.5)}
+.pill b{font-family:var(--display);font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--teal-ink)}
+.pill small{display:block;font-size:10px;color:var(--ink-2);margin-top:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;font-size:11px;color:var(--ink-2)}
+.legend div{display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px rgba(255,255,255,.7);flex:0 0 auto}
+.note{font-size:10px;line-height:1.45;color:var(--ink-3);margin-top:auto}
+
+/* ============ MAPA ============ */
+.map{padding:28px 28px 22px;display:flex;flex-direction:column;gap:14px;--accent:rgba(106,174,191,.7)}
+.map p.sub{font-size:12.5px;color:var(--ink-3);line-height:1.45;max-width:640px}
+.map svg{width:100%;height:auto;overflow:visible;margin-top:auto;margin-bottom:auto}
+.map .axis{stroke:rgba(31,70,66,.25);stroke-width:1}
+.map .grid{stroke:rgba(31,70,66,.08);stroke-width:1}
+.map text{fill:var(--ink-3);font-size:10.5px;font-family:var(--text)}
+.map .tk{fill:var(--ink);font-weight:700;font-size:11px;font-family:var(--display);letter-spacing:.02em}
+.bub{cursor:pointer;transition:transform .2s;transform-box:fill-box;transform-origin:center}
+.bub:hover{transform:scale(1.15)}
+.ranking{display:flex;flex-direction:column;gap:6px}
+.rk{display:grid;grid-template-columns:52px 1fr 70px;gap:10px;align-items:center;font-size:11.5px}
+.rk b{font-family:var(--display);font-weight:700}
+.rk .bar{height:8px;border-radius:8px;background:var(--tint);overflow:hidden}
+.rk .bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--teal-2),var(--teal-4))}
+.rk span{color:var(--ink-2);text-align:right}
+.tip{position:fixed;z-index:50;pointer-events:none;padding:10px 12px;border-radius:12px;font-size:11.5px;line-height:1.45;min-width:170px;color:var(--ink);
+  background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -12px rgba(31,90,84,.45);opacity:0;transition:opacity .15s}
+.tip b{font-family:var(--display);font-size:14px}
+
+/* ============ FICHAS ============ */
+.card-wrap{position:relative}
+.card-wrap::before{content:"";position:absolute;left:8%;right:8%;top:-4%;height:56%;border-radius:50%;z-index:0;
+  background:radial-gradient(closest-side,var(--accent),transparent);filter:blur(46px);opacity:calc(var(--aura,.4)*.55)}
+.card-wrap::after{content:"";position:absolute;left:20%;right:20%;bottom:-2%;height:22%;border-radius:50%;z-index:0;
+  background:radial-gradient(closest-side,var(--accent2,transparent),transparent);filter:blur(40px);opacity:.4}
+.card{position:relative;z-index:1;height:100%;padding:20px 20px 16px;display:flex;flex-direction:column;gap:12px}
+.card.exited{filter:saturate(.15);opacity:.8}
+.c-head{display:flex;gap:12px;align-items:flex-start}
+.rank{font-family:var(--display);font-size:30px;font-weight:700;line-height:1;color:var(--accent);min-width:42px;letter-spacing:-.03em}
+.tkr{font-family:var(--display);font-size:30px;line-height:1;font-weight:700;letter-spacing:-.025em}
+.co{font-size:11px;color:var(--ink-3);margin-top:5px;line-height:1.35}
+.stars{margin-left:auto;font-size:16px;letter-spacing:2px;white-space:nowrap;line-height:1}
+.stars .on{color:var(--teal-4)}
+.stars .off{color:var(--ink-4)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:-4px}
+.tag{font-size:9.5px;font-weight:700;letter-spacing:.12em;padding:4px 8px;border-radius:999px;color:var(--ink);background:var(--c);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.who{display:flex;align-items:center;gap:10px;font-size:12.5px;line-height:1.35}
+.who a{color:var(--ink-3);font-size:10.5px;text-decoration:none;border-bottom:1px dotted var(--ink-4)}
+.who .role{color:var(--ink-3)}
+.cluster{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.cluster .dots{display:flex;gap:3px}
+.cluster .dots i{width:7px;height:7px;border-radius:50%;background:var(--ink-4)}
+.cluster .dots i.on{background:var(--teal-4)}
+.also{font-size:10.5px;color:var(--ink-3);line-height:1.4;margin-top:-6px}
+.kpis{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:8px}
+.kpi{border-radius:var(--radius-s);padding:10px 10px 9px;background:rgba(255,255,255,.6);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px var(--line);position:relative;overflow:hidden}
+.kpi b{display:block;font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.02em;margin-top:4px;white-space:nowrap}
+.kpi.lit{background:color-mix(in srgb,var(--c) 22%,#fff);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px color-mix(in srgb,var(--c) 60%,transparent)}
+.kpi.lit b{color:color-mix(in srgb,var(--c) 45%,#14292d)}
+.kpi .flag{position:absolute;right:8px;top:8px;font-size:9px;font-weight:700;letter-spacing:.06em;color:var(--c)}
+.gauges{display:flex;flex-direction:column;gap:9px}
+.g{display:grid;grid-template-columns:92px 1fr 64px;gap:10px;align-items:center;font-size:11px}
+.g .lab{color:var(--ink-3)}
+.g .val{text-align:right;font-weight:600;white-space:nowrap}
+.rail{position:relative;height:8px;border-radius:8px;background:var(--tint);box-shadow:inset 0 1px 2px rgba(31,70,66,.12)}
+.rail .fill{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:var(--c)}
+.rail .zone{position:absolute;top:0;bottom:0;background:var(--c);opacity:.35}
+.rail .knob{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff,var(--c) 70%);box-shadow:0 0 0 2px #fff,0 2px 6px rgba(31,70,66,.3)}
+.g.lit .val{color:color-mix(in srgb,var(--c) 45%,#14292d)}
+.g.dim .rail .fill,.g.dim .rail .knob{opacity:.6}
+.perf{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end;height:74px;margin-bottom:18px;position:relative;padding-top:4px}
+.perf::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(31,70,66,.18)}
+.pc{position:relative;height:100%;display:flex;flex-direction:column;align-items:center}
+.pc .b{position:absolute;left:22%;right:22%;border-radius:4px;background:var(--c)}
+.pc small{position:absolute;bottom:-17px;font-size:9px;color:var(--ink-3);letter-spacing:.05em}
+.pc em{position:absolute;font-style:normal;font-size:9.5px;font-weight:600;color:var(--ink-2);white-space:nowrap}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:14px}
+.chip{border-radius:10px;padding:6px 7px;background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px var(--line)}
+.chip small{display:block;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.chip b{font-size:12px;font-weight:600;white-space:nowrap}
+.chip.good{background:rgba(154,214,204,.45);box-shadow:inset 0 0 0 1px rgba(46,139,126,.40)}
+.chip.good b{color:var(--teal-ink)}
+.chip.bad{background:rgba(244,174,156,.38);box-shadow:inset 0 0 0 1px rgba(229,115,94,.45)}
+.chip.bad b{color:var(--coral-ink)}
+.floatbar{display:flex;flex-direction:column;gap:5px}
+.floatbar>div:first-child{flex-wrap:wrap;gap:2px 12px}
+.floatbar .rail{height:5px}
+.notes{display:flex;flex-direction:column;gap:7px;font-size:11.5px;line-height:1.42;margin-top:auto}
+.notes div{display:flex;gap:8px}
+.notes .dot{margin-top:4px;width:8px;height:8px}
+.notes .pro{color:var(--ink-2)}
+.notes .risk{color:var(--coral-ink)}
+.notes .ok{color:var(--ink-3)}
+.foot{display:flex;justify-content:space-between;font-size:10px;color:var(--ink-3);padding-top:9px;border-top:1px solid var(--line)}
+.foot b{color:var(--ink-2);font-weight:700}
+.topbadge{position:absolute;top:0;right:24px;padding:5px 10px 6px;border-radius:0 0 10px 10px;font-size:9px;font-weight:700;letter-spacing:.18em;color:#fff;
+  background:linear-gradient(180deg,var(--teal-3),var(--teal-4));box-shadow:0 8px 18px -8px rgba(46,139,126,.7);z-index:4}
+
+/* ============ OTRAS / DESCARTADAS ============ */
+.side{padding:28px 26px;display:flex;flex-direction:column;gap:14px}
+.row{display:grid;grid-template-columns:56px 54px 86px 1fr;gap:8px;align-items:center;font-size:11.5px;padding:9px 10px;border-radius:12px;background:rgba(255,255,255,.55)}
+.row b{font-family:var(--display);font-size:14px}
+.row .ins{color:var(--ink-3);font-size:10.5px;line-height:1.3}
+.reasons{display:flex;flex-direction:column;gap:14px}
+.rs{display:flex;flex-direction:column;gap:5px}
+.rs .top{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink-2)}
+.rs .rail .fill{--c:rgba(31,52,54,.35)}
+.rs .tks{font-size:10px;color:var(--ink-3);letter-spacing:.04em}
+.big0{font-family:var(--display);font-size:64px;font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--ink-3)}
+.disc{font-size:10px;color:var(--ink-3);line-height:1.5}
+
+@media (max-width:980px){.hero{grid-template-columns:1fr}}
+@media (max-width:700px){.track{padding:14px;gap:16px}.cards{grid-template-columns:1fr}.bottom{grid-template-columns:1fr}.date{font-size:40px}.cover,.map,.side{padding:22px 18px}}
+@media (max-width:400px){.track{padding:5px}.cover,.map,.side{padding:18px 12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="ambient"><i></i><i></i><i></i><i></i></div>
+<main class="track" id="track"><div class="hero"><section class="glass cover"><div class="sheen"></div>
+   <div><div class="kicker">Stonks &#183; compras de insiders</div>
+   <div class="date"><span>Viernes</span>11 de diciembre</div></div>
+   <p class="summary"><b>14 compras</b> pasan los filtros, <b>3 con tres estrellas</b>. Destacan CLF, MTDR, CAL.</p>
+   <div class="orbs">
+     <div class="orb" style="--c:#2E8B7E"><b class="num">14</b><small>Oportunidades</small></div>
+     <div class="orb" style="--c:#E5735E"><b class="num">3</b><small>Tres estrellas</small></div>
+     <div class="orb" style="--c:rgba(31,52,54,.22);--c2:var(--ink-3)"><b class="num">33</b><small>Descartadas</small></div>
+   </div>
+   <div><div class="label" style="margin-bottom:9px">Embudo del d&#237;a</div><div class="funnel">
+     <div class="fbar" style="--c:rgba(31,52,54,.3)"><div class="fill" style="width:100%"></div><span>Compras analizadas</span><em class="num">47</em></div><div class="fbar" style="--c:#6AAEBF"><div class="fill" style="width:29.78723404255319%"></div><span>Pasan filtros</span><em class="num">14</em></div><div class="fbar" style="--c:#E5735E"><div class="fill" style="width:27.659574468085108%"></div><span>Fichas completas</span><em class="num">13</em></div><div class="fbar" style="--c:#2E8B7E"><div class="fill" style="width:6.382978723404255%"></div><span>Tres estrellas</span><em class="num">3</em></div>
+   </div></div>
+   <div><div class="label" style="margin-bottom:9px">Destacan</div><div class="top3">
+     <a class="pill" href="#c-CLF" style="text-decoration:none;color:inherit"><b>CLF</b><small>2,32 M$ &#183; 3 insid.</small></a><a class="pill" href="#c-MTDR" style="text-decoration:none;color:inherit"><b>MTDR</b><small>334.980 $ &#183; 3 insid.</small></a><a class="pill" href="#c-CAL" style="text-decoration:none;color:inherit"><b>CAL</b><small>175.764 $ &#183; 1 insid.</small></a>
+   </div></div>
+   <div><div class="label" style="margin-bottom:9px">Qu&#233; significa cada luz</div><div class="legend">
+     <div><span class="dot" style="--c:#2E8B7E"></span>Convicci&#243;n (&#9733;, cluster)</div>
+     <div><span class="dot" style="--c:#9AD6CC"></span>Squeeze (short &#8805; 10 %)</div>
+     <div><span class="dot" style="--c:#59B8A6"></span>Valor / sobreventa</div>
+     <div><span class="dot" style="--c:#E5735E"></span>Riesgo / sobrecompra</div>
+     <div><span class="dot" style="--c:#F4AE9C"></span>Ya ha corrido</div>
+     <div><span class="dot" style="--c:#D9809A"></span>Penny stock</div>
+   </div></div>
+   <p class="note">Form 4 publicados el 10/12, hora de Nueva York. Ficha ampliada (valoraci&#243;n, m&#225;rgenes, rendimiento y analistas) de TradingView.</p>
+  </section><section class="glass map"><div class="h-sec">Mapa de oportunidades</div>
+    <p class="sub">Cada burbuja es una ficha. Tama&#241;o = importe comprado por el insider &#183; color = luz de la ficha (turquesa intenso &#9733;&#9733;&#9733;, azul-turquesa &#9733;&#9733;, rosa penny, gris ya sali&#243;). Arriba a la izquierda, lo m&#225;s castigado con m&#225;s recorrido seg&#250;n analistas.</p>
+    <svg viewBox="0 0 704 480"><defs><radialGradient id="hotg"><stop offset="0" stop-color="#2E8B7E" stop-opacity=".32"></stop><stop offset="1" stop-color="#2E8B7E" stop-opacity="0"></stop></radialGradient>
+     <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter></defs>
+     <rect x="44" y="30" width="342" height="264.72727272727275" rx="18" fill="rgba(46,139,126,.08)" stroke="rgba(46,139,126,.45)" stroke-dasharray="3 5"></rect>
+     <ellipse cx="215" cy="162.36363636363637" rx="244.2857142857143" ry="189.09090909090912" fill="url(#hotg)"></ellipse>
+     <text x="59.2" y="272.72727272727275" style="fill:#2E8B7E;font-weight:700;letter-spacing:.12em;font-size:10px">ZONA DE REBOTE</text>
+     <text x="59.2" y="285.72727272727275" style="font-size:10px">Muy castigada + gran potencial</text><line class="grid" x1="82" x2="82" y1="30" y2="446"></line><text x="82" y="462" text-anchor="middle">&#8722;80 %</text><line class="grid" x1="234" x2="234" y1="30" y2="446"></line><text x="234" y="462" text-anchor="middle">&#8722;60 %</text><line class="grid" x1="386" x2="386" y1="30" y2="446"></line><text x="386" y="462" text-anchor="middle">&#8722;40 %</text><line class="grid" x1="538" x2="538" y1="30" y2="446"></line><text x="538" y="462" text-anchor="middle">&#8722;20 %</text><line class="grid" x1="690" x2="690" y1="30" y2="446"></line><text x="690" y="462" text-anchor="middle">0 %</text><line class="grid" x1="44" x2="690" y1="408.1818181818182" y2="408.1818181818182"></line><text x="36" y="411.1818181818182" text-anchor="end">+0%</text><line class="grid" x1="44" x2="690" y1="313.6363636363636" y2="313.6363636363636"></line><text x="36" y="316.6363636363636" text-anchor="end">+50%</text><line class="grid" x1="44" x2="690" y1="219.09090909090912" y2="219.09090909090912"></line><text x="36" y="222.09090909090912" text-anchor="end">+100%</text><line class="grid" x1="44" x2="690" y1="124.54545454545456" y2="124.54545454545456"></line><text x="36" y="127.54545454545456" text-anchor="end">+150%</text><line class="grid" x1="44" x2="690" y1="30" y2="30"></line><text x="36" y="33" text-anchor="end">+200%</text><line class="axis" x1="44" x2="690" y1="408.1818181818182" y2="408.1818181818182"></line>
+     <text x="690" y="476" text-anchor="end">Distancia al m&#225;ximo de 52 semanas &#8594;  m&#225;s cerca del m&#225;ximo</text>
+     <text x="8" y="14">&#8593; Objetivo de analistas</text><g class="bub" data-t="UTI"><circle cx="242.36" cy="317.41818181818184" r="61.771186420790876" fill="#6AAEBF" fill-opacity=".42" stroke="#6AAEBF" stroke-width="1.5"></circle>
+      <circle cx="223.82864407376275" cy="295.798266570905" r="21.619915247276804" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="242.36" y="250.64699539739095" text-anchor="middle">UTI</text></g><g class="bub" data-t="MELI"><circle cx="390.56" cy="315.5272727272727" r="27.929999504351784" fill="#6AAEBF" fill-opacity=".42" stroke="#6AAEBF" stroke-width="1.5"></circle>
+      <circle cx="382.18100014869447" cy="305.7517729007496" r="9.775499826523124" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="390.56" y="282.59727322292093" text-anchor="middle">MELI</text></g><g class="bub" data-t="CLF"><circle cx="466.56000000000006" cy="343.8909090909091" r="20.88550827220015" fill="#2E8B7E" fill-opacity=".42" stroke="#2E8B7E" stroke-width="1.5"></circle>
+      <circle cx="460.29434751834003" cy="336.580981195639" r="7.309927895270051" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="466.56000000000006" y="377.7764173631092" text-anchor="middle">CLF</text></g><g class="bub" data-t="TXO"><circle cx="544.84" cy="300.4" r="14.608520046518121" fill="rgba(31,52,54,.38)" fill-opacity=".42" stroke="rgba(31,52,54,.38)" stroke-width="1.5"></circle>
+      <circle cx="540.4574439860446" cy="295.2870179837186" r="5.112982016281342" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="544.84" y="280.7914799534818" text-anchor="middle">TXO</text></g><g class="bub" data-t="TEN"><circle cx="564.6" cy="345.78181818181815" r="12.21555692002631" fill="rgba(31,52,54,.38)" fill-opacity=".42" stroke="rgba(31,52,54,.38)" stroke-width="1.5"></circle>
+      <circle cx="560.9353329239922" cy="341.5063732598089" r="4.275444922009209" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="564.6" y="328.56626126179185" text-anchor="middle">TEN</text></g><g class="bub" data-t="MTDR"><circle cx="466.56000000000006" cy="321.2" r="11.660526938138473" fill="rgba(31,52,54,.38)" fill-opacity=".42" stroke="rgba(31,52,54,.38)" stroke-width="1.5"></circle>
+      <circle cx="463.0618419185585" cy="317.1188155716515" r="4.0811844283484655" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="466.56000000000006" y="304.5394730618615" text-anchor="middle">MTDR</text></g><g class="bub" data-t="OIG"><circle cx="531.16" cy="294.72727272727275" r="11.228992753618169" fill="rgba(31,52,54,.38)" fill-opacity=".42" stroke="rgba(31,52,54,.38)" stroke-width="1.5"></circle>
+      <circle cx="527.7913021739146" cy="290.7971252635064" r="3.930147463766359" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="515.9310072463818" y="298.72727272727275" text-anchor="end">OIG</text></g><g class="bub" data-t="GLPI"><circle cx="484.8" cy="343.8909090909091" r="10.959146139688022" fill="#6AAEBF" fill-opacity=".42" stroke="#6AAEBF" stroke-width="1.5"></circle>
+      <circle cx="481.5122561580936" cy="340.0552079420183" r="3.8357011488908075" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="499.759146139688" y="347.8909090909091" text-anchor="start">GLPI</text></g><g class="bub" data-t="MGY"><circle cx="450.59999999999997" cy="328.76363636363635" r="10.432272947175171" fill="#6AAEBF" fill-opacity=".42" stroke="#6AAEBF" stroke-width="1.5"></circle>
+      <circle cx="447.4703181158474" cy="325.112340832125" r="3.65129553151131" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="450.59999999999997" y="313.33136341646116" text-anchor="middle">MGY</text></g><g class="bub" data-t="WY"><circle cx="475.68" cy="343.8909090909091" r="10.397227387303523" fill="rgba(31,52,54,.38)" fill-opacity=".42" stroke="rgba(31,52,54,.38)" stroke-width="1.5"></circle>
+      <circle cx="472.56083178380896" cy="340.25187950535286" r="3.639029585556233" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="488.07722738730354" y="365.2881364782126" text-anchor="start">WY</text></g><g class="bub" data-t="CAL"><circle cx="358.64" cy="251.23636363636362" r="10.100269344281198" fill="#2E8B7E" fill-opacity=".42" stroke="#2E8B7E" stroke-width="1.5"></circle>
+      <circle cx="355.6099191967156" cy="247.7012693658652" r="3.535094270498419" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="358.64" y="236.13609429208242" text-anchor="middle">CAL</text></g><g class="bub" data-t="LX"><circle cx="82" cy="419.5272727272727" r="9.217282136808347" fill="#D9809A" fill-opacity=".42" stroke="#D9809A" stroke-width="1.5"></circle>
+      <circle cx="79.23481535895749" cy="416.30122397938976" r="3.2260487478829214" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="82" y="405.30999059046434" text-anchor="middle">LX</text></g><g class="bub" data-t="DLX"><circle cx="429.32000000000005" cy="287.16363636363633" r="9.092907735589531" fill="#6AAEBF" fill-opacity=".42" stroke="#6AAEBF" stroke-width="1.5"></circle>
+      <circle cx="426.5921276793232" cy="283.98111865618" r="3.1825177074563356" fill="#fff" fill-opacity=".55"></circle><text class="tk" x="429.32000000000005" y="273.0707286280468" text-anchor="middle">DLX</text></g></svg>
+    <div class="label">Top importe</div>
+    <div class="ranking"><div class="rk"><b>UTI</b><div class="bar"><i style="width:100%"></i></div><span class="num">32,52 M$</span></div><div class="rk"><b>MELI</b><div class="bar"><i style="width:15.461708350449452%"></i></div><span class="num">5,03 M$</span></div><div class="rk"><b>CLF</b><div class="bar"><i style="width:7.1237319593449575%"></i></div><span class="num">2,32 M$</span></div><div class="rk"><b>TXO</b><div class="bar"><i style="width:2.382523667908827%"></i></div><span class="num">774.751 $</span></div><div class="rk"><b>TEN</b><div class="bar"><i style="width:1.2420535749925226%"></i></div><span class="num">403.892 $</span></div></div>
+  </section></div><div class="cards"><div class="card-wrap" id="c-CLF" style="--accent:#2E8B7E;--accent2:#9AD6CC;--aura:0.7010994839085838">
+   <article class="glass card "><div class="sheen"></div><div class="topbadge">DESTACADA</div>
+    <div class="c-head"><div class="rank num">01</div>
+      <div><div class="tkr">CLF</div><div class="co">Cleveland-Cliffs<br>Non-Energy Minerals &#183; Steel</div></div>
+      <div class="stars" style="margin-top:20px"><span class="on">&#9733;&#9733;&#9733;</span><span class="off"></span></div></div>
+    
+    <div class="who"><div><b>Keith Koci</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-CLF" target="_blank" rel="noopener">Form 4</a><br><span class="role">EVP, presidente y CC Services</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div>
+    <div class="also">Tambi&#233;n: Lourenco Goncalves (presidente del consejo y CEO, 1,11 M$) &#183; Celso L Goncalves Jr (presidente y CFO, 1,10 M$)</div>
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">2,32 M$</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">10,84 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;2,3 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:17%"></i></div>
+    <span class="val num">+34 %</span></div>
+      <div class="g lit" style="--c:#9AD6CC"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:34.66666666666667%"></i></div>
+    <span class="val num">10,4 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:41%"></i></div>
+    <span class="val num">41</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:40.77758620689656%"></i></div>
+    <span class="val num">&#8722;29 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:13.033333333333335%"></i>
+       <em class="num" style="top:65.03333333333333%">&#8722;12 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:12.013333333333334%"></i>
+       <em class="num" style="top:64.01333333333334%">&#8722;11 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:9.406666666666666%"></i>
+       <em class="num" style="top:61.406666666666666%">&#8722;8 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:22.44%"></i>
+       <em class="num" style="top:74.44%">&#8722;20 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:14.39333333333333%"></i>
+       <em class="num" style="top:66.39333333333333%">&#8722;13 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">&#8212;</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">15,4</b></div><div class="chip "><small>P/VC</small><b class="num">1,1</b></div><div class="chip "><small>Dividendo</small><b class="num">No</b></div><div class="chip bad"><small>Margen</small><b class="num">&#8722;2,3 %</b></div><div class="chip bad"><small>ROE</small><b class="num">&#8722;8,3 %</b></div><div class="chip "><small>Ventas a/a</small><b class="num">+8,1 %</b></div><div class="chip "><small>BPA a/a</small><b class="num">+75 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">1,34</b></div><div class="chip bad"><small>Beta</small><b class="num">2,24</b></div><div class="chip "><small>Cap.</small><b class="num">6.190 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">204,3 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 98% &#183; 560,64 M acc.</span><span class="label">Insid. 1,7% / Inst. 81%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:98%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Aumenta su posici&#243;n un 54%.</span></div><div class="pro"><span class="dot" style="--c:#9AD6CC"></span><span>Short interest alto (10,4% del float): posible subida brusca si los bajistas cierran.</span></div><div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>10/12</b></span><span>Resultados <b>19/10</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-MTDR" style="--accent:rgba(31,52,54,.38);--accent2:#9AD6CC;--aura:0.15">
+   <article class="glass card exited"><div class="sheen"></div><div class="topbadge">DESTACADA</div>
+    <div class="c-head"><div class="rank num">02</div>
+      <div><div class="tkr">MTDR</div><div class="co">Matador Resources Co<br>Energy Minerals &#183; Integrated Oil</div></div>
+      <div class="stars" style="margin-top:20px"><span class="on">&#9733;&#9733;&#9733;</span><span class="off"></span></div></div>
+    <div class="tags"><span class="tag" style="--c:#F4AE9C">YA SALI&#211; EL 03/12</span></div>
+    <div class="who"><div><b>Susan M Ward</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-MTDR" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div>
+    <div class="also">Tambi&#233;n: Joseph Wm Foran (presidente del consejo y CEO, 95.480 $)</div>
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">334.980 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">47,18 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;1,4 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:23%"></i></div>
+    <span class="val num">+46 %</span></div>
+      <div class="g lit" style="--c:#9AD6CC"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:41.66666666666667%"></i></div>
+    <span class="val num">12,5 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:37%"></i></div>
+    <span class="val num">37</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:27.5369294605809%"></i></div>
+    <span class="val num">&#8722;29 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:5.8933333333333335%"></i>
+       <em class="num" style="top:57.89333333333333%">&#8722;5 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:3.853333333333333%"></i>
+       <em class="num" style="top:55.85333333333333%">&#8722;3 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:25.726666666666663%"></i>
+       <em class="num" style="top:77.72666666666666%">&#8722;23 %</em><small>3M</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:12.806666666666668%"></i>
+       <em class="num" style="bottom:64.80666666666667%">+11 %</em><small>YTD</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:6.46%"></i>
+       <em class="num" style="bottom:58.46%">+6 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip good"><small>PER</small><b class="num">8,1</b></div><div class="chip good"><small>EV/EBITDA</small><b class="num">3,8</b></div><div class="chip "><small>P/VC</small><b class="num">1,0</b></div><div class="chip "><small>Dividendo</small><b class="num">3,3 %</b></div><div class="chip "><small>Margen</small><b class="num">+16,7 %</b></div><div class="chip "><small>ROE</small><b class="num">+12,4 %</b></div><div class="chip "><small>Ventas a/a</small><b class="num">+12,8 %</b></div><div class="chip bad"><small>BPA a/a</small><b class="num">&#8722;7 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">0,82</b></div><div class="chip "><small>Beta</small><b class="num">&#8722;0,27</b></div><div class="chip "><small>Cap.</small><b class="num">5.840 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">76,0 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 93% &#183; 114,68 M acc.</span><span class="label">Insid. 7,3% / Inst. 99%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:93%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#9AD6CC"></span><span>Short interest alto (12,5% del float): posible subida brusca si los bajistas cierran.</span></div><div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>09/12</b></span><span>Resultados <b>03/11</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-CAL" style="--accent:#2E8B7E;--accent2:#9AD6CC;--aura:0.5792968461655443">
+   <article class="glass card "><div class="sheen"></div><div class="topbadge">DESTACADA</div>
+    <div class="c-head"><div class="rank num">03</div>
+      <div><div class="tkr">CAL</div><div class="co">Caleres<br>Retail Trade &#183; Apparel/Footwear Retail</div></div>
+      <div class="stars" style="margin-top:20px"><span class="on">&#9733;&#9733;&#9733;</span><span class="off"></span></div></div>
+    
+    <div class="who"><div><b>John W Schmidt</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-CAL" target="_blank" rel="noopener">Form 4</a><br><span class="role">presidente, CEO y Caleres</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">175.764 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">8,48 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;3,5 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g lit" style="--c:#2E8B7E"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:41.5%"></i></div>
+    <span class="val num">+83 %</span></div>
+      <div class="g lit" style="--c:#9AD6CC"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:41.333333333333336%"></i></div>
+    <span class="val num">12,4 %</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:25%"></i></div>
+    <span class="val num">25</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:1.5107142857142912%"></i></div>
+    <span class="val num">&#8722;44 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:13.167108753315649%"></i>
+       <em class="num" style="top:65.16710875331565%">&#8722;15 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:34%"></i>
+       <em class="num" style="top:86%">&#8722;38 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:27.05570291777188%"></i>
+       <em class="num" style="top:79.05570291777188%">&#8722;30 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:28.047745358090182%"></i>
+       <em class="num" style="top:80.04774535809018%">&#8722;31 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:28.49867374005305%"></i>
+       <em class="num" style="top:80.49867374005305%">&#8722;32 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip good"><small>PER</small><b class="num">4,5</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">6,6</b></div><div class="chip good"><small>P/VC</small><b class="num">0,4</b></div><div class="chip "><small>Dividendo</small><b class="num">3,1 %</b></div><div class="chip "><small>Margen</small><b class="num">+2,2 %</b></div><div class="chip "><small>ROE</small><b class="num">+9,5 %</b></div><div class="chip "><small>Ventas a/a</small><b class="num">+5,5 %</b></div><div class="chip "><small>BPA a/a</small><b class="num">+204 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">1,29</b></div><div class="chip "><small>Beta</small><b class="num">1,68</b></div><div class="chip "><small>Cap.</small><b class="num">292,67 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">4,7 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 95% &#183; 32,71 M acc.</span><span class="label">Insid. 5,2% / Inst. 88%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:95%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#9AD6CC"></span><span>Short interest alto (12,4% del float): posible subida brusca si los bajistas cierran.</span></div><div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="risk"><span class="dot" style="--c:#E5735E"></span><span>Aumento de posici&#243;n simb&#243;lico (+3%).</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>03/12</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-OIG" style="--accent:rgba(31,52,54,.38);--accent2:transparent;--aura:0.15">
+   <article class="glass card exited">
+    <div class="c-head"><div class="rank num">04</div>
+      <div><div class="tkr">OIG</div><div class="co">Orion180 Insurance Group<br>Finance &#183; Property/Casualty Insurance</div></div>
+      <div class="stars"><span class="on">&#9733;&#9733;</span><span class="off">&#9733;</span></div></div>
+    <div class="tags"><span class="tag" style="--c:#F4AE9C">YA SALI&#211; EL 24/11</span></div>
+    <div class="who"><div><b>Robert V Deutsch</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-OIG" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class="on"></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">285.852 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">9,54 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;5,1 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g lit" style="--c:#2E8B7E"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:30%"></i></div>
+    <span class="val num">+60 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:6.333333333333332%"></i></div>
+    <span class="val num">1,9 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:42%"></i></div>
+    <span class="val num">42</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:41.09563218390804%"></i></div>
+    <span class="val num">&#8722;21 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:10.993333333333332%"></i>
+       <em class="num" style="top:62.99333333333333%">&#8722;10 %</em><small>1S</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:3.513333333333333%"></i>
+       <em class="num" style="bottom:55.513333333333335%">+3 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:19.266666666666666%"></i>
+       <em class="num" style="top:71.26666666666667%">&#8722;17 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:19.266666666666666%"></i>
+       <em class="num" style="top:71.26666666666667%">&#8722;17 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:19.266666666666666%"></i>
+       <em class="num" style="top:71.26666666666667%">&#8722;17 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">&#8212;</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">&#8212;</b></div><div class="chip "><small>P/VC</small><b class="num">18,1</b></div><div class="chip "><small>Dividendo</small><b class="num">No</b></div><div class="chip "><small>Margen</small><b class="num">&#8212;</b></div><div class="chip "><small>ROE</small><b class="num">&#8212;</b></div><div class="chip "><small>Ventas a/a</small><b class="num">&#8212;</b></div><div class="chip "><small>BPA a/a</small><b class="num">&#8212;</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">1,27</b></div><div class="chip "><small>Beta</small><b class="num">0,62</b></div><div class="chip "><small>Cap.</small><b class="num">945,02 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">3,5 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 90% &#183; 35,38 M acc.</span><span class="label">Insid. 64,3% / Inst. 27%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:90%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Aumenta su posici&#243;n un 114%.</span></div><div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Primera compra en mercado abierto en 3 a&#241;os (oportunista).</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>09/12</b></span><span>Resultados <b>10/11</b></span><span>Patr&#243;n <b>1&#170; en 3 a&#241;os</b></span></div>
+   </article></div><div class="card-wrap" id="c-LX" style="--accent:#D9809A;--accent2:#E5735E;--aura:0.4656788205658071">
+   <article class="glass card ">
+    <div class="c-head"><div class="rank num">05</div>
+      <div><div class="tkr">LX</div><div class="co">Lexinfintech Holdings<br>Finance &#183; Finance/Rental/Leasing</div></div>
+      <div class="stars"><span class="on">&#9733;&#9733;</span><span class="off">&#9733;</span></div></div>
+    <div class="tags"><span class="tag" style="--c:#D9809A">PENNY STOCK</span></div>
+    <div class="who"><div><b>Wenjie Xiao</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-LX" target="_blank" rel="noopener">Form 4</a><br><span class="role">CEO</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">108.214 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">0,690 $</b></div>
+      <div class="kpi " style="--c:transparent"><span class="label">Vs. compra</span><b class="num">+3 %</b></div>
+    </div>
+    <div class="gauges">
+      <div class="g lit" style="--c:#E5735E"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:0%"></i></div>
+    <span class="val num">&#8722;6 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:14.000000000000002%"></i></div>
+    <span class="val num">4,2 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:58%"></i></div>
+    <span class="val num">58</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:8.014981273408239%"></i></div>
+    <span class="val num">&#8722;80 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:12.488050314465408%"></i>
+       <em class="num" style="bottom:64.48805031446541%">+29 %</em><small>1S</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:1.5%"></i>
+       <em class="num" style="bottom:53.24025157232705%">+3 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:5.816352201257861%"></i>
+       <em class="num" style="top:57.816352201257864%">&#8722;14 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:34%"></i>
+       <em class="num" style="top:86%">&#8722;80 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:33.65786163522013%"></i>
+       <em class="num" style="top:85.65786163522013%">&#8722;79 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">&#8212;</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">&#8212;</b></div><div class="chip good"><small>P/VC</small><b class="num">0,1</b></div><div class="chip good"><small>Dividendo</small><b class="num">42,7 %</b></div><div class="chip bad"><small>Margen</small><b class="num">&#8722;0,8 %</b></div><div class="chip bad"><small>ROE</small><b class="num">&#8722;0,8 %</b></div><div class="chip bad"><small>Ventas a/a</small><b class="num">&#8722;10 %</b></div><div class="chip bad"><small>BPA a/a</small><b class="num">&#8722;107 %</b></div><div class="chip good"><small>Deuda/patr.</small><b class="num">0,19</b></div><div class="chip "><small>Beta</small><b class="num">1,41</b></div><div class="chip "><small>Cap.</small><b class="num">116,35 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">952 mil $</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 100% &#183; 132,59 M acc.</span><span class="label">Insid. 0,0% / Inst. 19%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:100%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Primera compra en mercado abierto en 3 a&#241;os (oportunista).</span></div>
+      <div class="risk"><span class="dot" style="--c:#E5735E"></span><span>Penny stock: alta volatilidad y diferencial amplio.</span></div><div class="risk"><span class="dot" style="--c:#E5735E"></span><span>Aumento de posici&#243;n simb&#243;lico (+2%).</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>03/12</b></span><span>Patr&#243;n <b>1&#170; en 3 a&#241;os</b></span></div>
+   </article></div><div class="card-wrap" id="c-DLX" style="--accent:#6AAEBF;--accent2:#E5735E;--aura:0.46305854620093656">
+   <article class="glass card ">
+    <div class="c-head"><div class="rank num">06</div>
+      <div><div class="tkr">DLX</div><div class="co">Deluxe<br>Commercial Services &#183; Commercial Printing/Forms</div></div>
+      <div class="stars"><span class="on">&#9733;&#9733;</span><span class="off">&#9733;</span></div></div>
+    
+    <div class="who"><div><b>Barry C McCarthy</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-DLX" target="_blank" rel="noopener">Form 4</a><br><span class="role">presidente y CEO</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">100.009 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">21,06 $</b></div>
+      <div class="kpi " style="--c:transparent"><span class="label">Vs. compra</span><b class="num">+0,9 %</b></div>
+    </div>
+    <div class="gauges">
+      <div class="g lit" style="--c:#2E8B7E"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:32%"></i></div>
+    <span class="val num">+64 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:28.999999999999996%"></i></div>
+    <span class="val num">8,7 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:36%"></i></div>
+    <span class="val num">36</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:7.167272727272729%"></i></div>
+    <span class="val num">&#8722;34 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:6.46%"></i>
+       <em class="num" style="top:58.46%">&#8722;6 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:21.30666666666667%"></i>
+       <em class="num" style="top:73.30666666666667%">&#8722;19 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:13.373333333333335%"></i>
+       <em class="num" style="top:65.37333333333333%">&#8722;12 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:6.46%"></i>
+       <em class="num" style="top:58.46%">&#8722;6 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:2.04%"></i>
+       <em class="num" style="top:54.04%">&#8722;2 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">12,2</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">7,5</b></div><div class="chip "><small>P/VC</small><b class="num">1,4</b></div><div class="chip good"><small>Dividendo</small><b class="num">5,6 %</b></div><div class="chip "><small>Margen</small><b class="num">+3,8 %</b></div><div class="chip "><small>ROE</small><b class="num">+11,6 %</b></div><div class="chip "><small>Ventas a/a</small><b class="num">+0,4 %</b></div><div class="chip bad"><small>BPA a/a</small><b class="num">&#8722;6 %</b></div><div class="chip bad"><small>Deuda/patr.</small><b class="num">2,97</b></div><div class="chip "><small>Beta</small><b class="num">0,38</b></div><div class="chip "><small>Cap.</small><b class="num">966,72 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">10,7 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 97% &#183; 44,50 M acc.</span><span class="label">Insid. 3,1% / Inst. 93%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:97%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="risk"><span class="dot" style="--c:#E5735E"></span><span>Aumento de posici&#243;n simb&#243;lico (+1%).</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>04/11</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-MELI" style="--accent:#6AAEBF;--accent2:transparent;--aura:0.5930555555555556">
+   <article class="glass card ">
+    <div class="c-head"><div class="rank num">07</div>
+      <div><div class="tkr">MELI</div><div class="co">Mercadolibre<br>Retail Trade &#183; Internet Retail</div></div>
+      <div class="stars"><span class="on">&#9733;&#9733;</span><span class="off">&#9733;</span></div></div>
+    
+    <div class="who"><div><b>Richard A Sanders</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-MELI" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">5,03 M$</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">1.420,00 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;1,2 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:24.5%"></i></div>
+    <span class="val num">+49 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:9.666666666666666%"></i></div>
+    <span class="val num">2,9 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:37%"></i></div>
+    <span class="val num">37</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:8.58169934640523%"></i></div>
+    <span class="val num">&#8722;39 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:5.647840531561462%"></i>
+       <em class="num" style="top:57.647840531561464%">&#8722;5 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:6.890365448504983%"></i>
+       <em class="num" style="top:58.89036544850498%">&#8722;6 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:29.820598006644513%"></i>
+       <em class="num" style="top:81.82059800664452%">&#8722;26 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:33.88704318936877%"></i>
+       <em class="num" style="top:85.88704318936877%">&#8722;30 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:34%"></i>
+       <em class="num" style="top:86%">&#8722;30 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">38,1</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">18,2</b></div><div class="chip "><small>P/VC</small><b class="num">8,8</b></div><div class="chip "><small>Dividendo</small><b class="num">No</b></div><div class="chip "><small>Margen</small><b class="num">+4,9 %</b></div><div class="chip good"><small>ROE</small><b class="num">+26,2 %</b></div><div class="chip good"><small>Ventas a/a</small><b class="num">+47,1 %</b></div><div class="chip bad"><small>BPA a/a</small><b class="num">&#8722;9 %</b></div><div class="chip bad"><small>Deuda/patr.</small><b class="num">2,66</b></div><div class="chip "><small>Beta</small><b class="num">1,25</b></div><div class="chip "><small>Cap.</small><b class="num">71.990 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">918,2 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 93% &#183; 46,99 M acc.</span><span class="label">Insid. 7,3% / Inst. 79%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:93%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Aumenta su posici&#243;n un 689%.</span></div><div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Primera compra en mercado abierto en 3 a&#241;os (oportunista).</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>04/11</b></span><span>Patr&#243;n <b>1&#170; en 3 a&#241;os</b></span></div>
+   </article></div><div class="card-wrap" id="c-UTI" style="--accent:#6AAEBF;--accent2:#9AD6CC;--aura:0.5930555555555556">
+   <article class="glass card ">
+    <div class="c-head"><div class="rank num">08</div>
+      <div><div class="tkr">UTI</div><div class="co">Universal Technical Institute<br>Commercial Services &#183; Miscellaneous Commercial Services</div></div>
+      <div class="stars"><span class="on">&#9733;&#9733;</span><span class="off">&#9733;</span></div></div>
+    <div class="tags"><span class="tag" style="--c:#F4AE9C">FONDO (CONSEJO)</span></div>
+    <div class="who"><div><b>Coliseum Capital Management, LLC</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-UTI" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">32,52 M$</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">21,11 $</b></div>
+      <div class="kpi " style="--c:transparent"><span class="label">Vs. compra</span><b class="num">+0,5 %</b></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:24%"></i></div>
+    <span class="val num">+48 %</span></div>
+      <div class="g lit" style="--c:#9AD6CC"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:45.33333333333333%"></i></div>
+    <span class="val num">13,6 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:53%"></i></div>
+    <span class="val num">53</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:11.614129110840441%"></i></div>
+    <span class="val num">&#8722;59 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:8.16%"></i>
+       <em class="num" style="bottom:60.16%">+7 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:3.173333333333333%"></i>
+       <em class="num" style="top:55.17333333333333%">&#8722;3 %</em><small>1M</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:2.2666666666666666%"></i>
+       <em class="num" style="bottom:54.266666666666666%">+2 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:21.30666666666667%"></i>
+       <em class="num" style="top:73.30666666666667%">&#8722;19 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:14.96%"></i>
+       <em class="num" style="top:66.96000000000001%">&#8722;13 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">35,1</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">11,6</b></div><div class="chip "><small>P/VC</small><b class="num">3,2</b></div><div class="chip "><small>Dividendo</small><b class="num">No</b></div><div class="chip "><small>Margen</small><b class="num">+3,7 %</b></div><div class="chip "><small>ROE</small><b class="num">+9,7 %</b></div><div class="chip "><small>Ventas a/a</small><b class="num">+7,3 %</b></div><div class="chip bad"><small>BPA a/a</small><b class="num">&#8722;47 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">0,89</b></div><div class="chip "><small>Beta</small><b class="num">0,99</b></div><div class="chip "><small>Cap.</small><b class="num">1.160 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">33,1 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 97% &#183; 53,48 M acc.</span><span class="label">Insid. 2,9% / Inst. 107%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:97%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Aumenta su posici&#243;n un 78%.</span></div><div class="pro"><span class="dot" style="--c:#9AD6CC"></span><span>Short interest alto (13,6% del float): posible subida brusca si los bajistas cierran.</span></div><div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>18/11</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-WY" style="--accent:rgba(31,52,54,.38);--accent2:transparent;--aura:0.15">
+   <article class="glass card exited">
+    <div class="c-head"><div class="rank num">09</div>
+      <div><div class="tkr">WY</div><div class="co">Weyerhaeuser Co<br>Finance &#183; Real Estate Investment Trusts</div></div>
+      <div class="stars"><span class="on">&#9733;</span><span class="off">&#9733;&#9733;</span></div></div>
+    <div class="tags"><span class="tag" style="--c:#F4AE9C">YA SALI&#211; EL 16/11</span></div>
+    <div class="who"><div><b>Sara Grootwassink Lewis</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-WY" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class="on"></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">202.145 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">19,93 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;1,4 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:17%"></i></div>
+    <span class="val num">+34 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:16.666666666666664%"></i></div>
+    <span class="val num">5 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:45%"></i></div>
+    <span class="val num">45</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:17.662032085561503%"></i></div>
+    <span class="val num">&#8722;28 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:2.6066666666666665%"></i>
+       <em class="num" style="top:54.60666666666667%">&#8722;2 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:4.986666666666666%"></i>
+       <em class="num" style="top:56.986666666666665%">&#8722;4 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:11.446666666666667%"></i>
+       <em class="num" style="top:63.446666666666665%">&#8722;10 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:18.133333333333333%"></i>
+       <em class="num" style="top:70.13333333333333%">&#8722;16 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:11.673333333333336%"></i>
+       <em class="num" style="top:63.67333333333333%">&#8722;10 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">31,8</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">20,6</b></div><div class="chip "><small>P/VC</small><b class="num">1,5</b></div><div class="chip good"><small>Dividendo</small><b class="num">4,1 %</b></div><div class="chip "><small>Margen</small><b class="num">+6,5 %</b></div><div class="chip "><small>ROE</small><b class="num">+4,8 %</b></div><div class="chip bad"><small>Ventas a/a</small><b class="num">&#8722;1,1 %</b></div><div class="chip "><small>BPA a/a</small><b class="num">+38 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">0,57</b></div><div class="chip "><small>Beta</small><b class="num">0,33</b></div><div class="chip "><small>Cap.</small><b class="num">14.360 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">177,4 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 99% &#183; 714,16 M acc.</span><span class="label">Insid. 0,9% / Inst. 92%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:99%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>09/12</b></span><span>Resultados <b>29/10</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-TEN" style="--accent:rgba(31,52,54,.38);--accent2:#E5735E;--aura:0.15">
+   <article class="glass card exited">
+    <div class="c-head"><div class="rank num">10</div>
+      <div><div class="tkr">TEN</div><div class="co">Tsakos Energy Navigation<br>Transportation &#183; Marine Shipping</div></div>
+      <div class="stars"><span class="on">&#9733;</span><span class="off">&#9733;&#9733;</span></div></div>
+    <div class="tags"><span class="tag" style="--c:#F4AE9C">YA SALI&#211; EL 25/11</span></div>
+    <div class="who"><div><b>Nikolaos Tsakos</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-TEN" target="_blank" rel="noopener">Form 4</a><br><span class="role">CEO</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">403.892 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">47,38 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;1,1 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:16.5%"></i></div>
+    <span class="val num">+33 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:7.666666666666666%"></i></div>
+    <span class="val num">2,3 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:51%"></i></div>
+    <span class="val num">51</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:73.31707317073169%"></i></div>
+    <span class="val num">&#8722;17 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:1.5%"></i>
+       <em class="num" style="bottom:52.326352530541016%">+1 %</em><small>1S</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:2.610820244328098%"></i>
+       <em class="num" style="bottom:54.610820244328096%">+9 %</em><small>1M</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:1.5%"></i>
+       <em class="num" style="bottom:53.33507853403141%">+5 %</em><small>3M</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:34%"></i>
+       <em class="num" style="bottom:86%">+115 %</em><small>YTD</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:28.837696335078537%"></i>
+       <em class="num" style="bottom:80.83769633507853%">+97 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip good"><small>PER</small><b class="num">3,3</b></div><div class="chip good"><small>EV/EBITDA</small><b class="num">4,8</b></div><div class="chip good"><small>P/VC</small><b class="num">0,6</b></div><div class="chip good"><small>Dividendo</small><b class="num">4,2 %</b></div><div class="chip good"><small>Margen</small><b class="num">+42,8 %</b></div><div class="chip good"><small>ROE</small><b class="num">+22,6 %</b></div><div class="chip good"><small>Ventas a/a</small><b class="num">+40,3 %</b></div><div class="chip "><small>BPA a/a</small><b class="num">+353 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">0,97</b></div><div class="chip "><small>Beta</small><b class="num">0,86</b></div><div class="chip "><small>Cap.</small><b class="num">1.400 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">20,4 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 71% &#183; 20,98 M acc.</span><span class="label">Insid. 28,8% / Inst. 42%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:71%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="risk"><span class="dot" style="--c:#E5735E"></span><span>Aumento de posici&#243;n simb&#243;lico (menos del 1%).</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>19/11</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-TXO" style="--accent:rgba(31,52,54,.38);--accent2:#E5735E;--aura:0.15">
+   <article class="glass card exited">
+    <div class="c-head"><div class="rank num">11</div>
+      <div><div class="tkr">TXO</div><div class="co">Txo Partners<br>Energy Minerals &#183; Integrated Oil</div></div>
+      <div class="stars"><span class="on">&#9733;</span><span class="off">&#9733;&#9733;</span></div></div>
+    <div class="tags"><span class="tag" style="--c:#F4AE9C">YA SALI&#211; EL 08/12</span></div>
+    <div class="who"><div><b>Bob R Simpson</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-TXO" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero y accionista del 10%</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">774.751 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">12,60 $</b></div>
+      <div class="kpi " style="--c:transparent"><span class="label">Vs. compra</span><b class="num">+0,1 %</b></div>
+    </div>
+    <div class="gauges">
+      <div class="g lit" style="--c:#2E8B7E"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:28.5%"></i></div>
+    <span class="val num">+57 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:3.3333333333333335%"></i></div>
+    <span class="val num">1 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:43%"></i></div>
+    <span class="val num">43</span></div>
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:45.45986238532111%"></i></div>
+    <span class="val num">&#8722;19 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:1.5%"></i>
+       <em class="num" style="top:53.36%">&#8722;1 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:5.8933333333333335%"></i>
+       <em class="num" style="top:57.89333333333333%">&#8722;5 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:19.833333333333336%"></i>
+       <em class="num" style="top:71.83333333333334%">&#8722;18 %</em><small>3M</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:20.173333333333336%"></i>
+       <em class="num" style="bottom:72.17333333333333%">+18 %</em><small>YTD</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:5.213333333333333%"></i>
+       <em class="num" style="bottom:57.21333333333333%">+5 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">&#8212;</b></div><div class="chip good"><small>EV/EBITDA</small><b class="num">4,0</b></div><div class="chip "><small>P/VC</small><b class="num">1,2</b></div><div class="chip good"><small>Dividendo</small><b class="num">11,8 %</b></div><div class="chip bad"><small>Margen</small><b class="num">&#8722;14,1 %</b></div><div class="chip bad"><small>ROE</small><b class="num">&#8722;11,1 %</b></div><div class="chip good"><small>Ventas a/a</small><b class="num">+49,6 %</b></div><div class="chip bad"><small>BPA a/a</small><b class="num">&#8722;458 %</b></div><div class="chip good"><small>Deuda/patr.</small><b class="num">0,45</b></div><div class="chip "><small>Beta</small><b class="num">0,03</b></div><div class="chip "><small>Cap.</small><b class="num">698,62 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">2,2 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 69% &#183; 38,47 M acc.</span><span class="label">Insid. 30,6% / Inst. 22%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:69%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="risk"><span class="dot" style="--c:#E5735E"></span><span>Aumento de posici&#243;n simb&#243;lico (+1%).</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>08/12</b></span><span>Resultados <b>02/12</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-GLPI" style="--accent:#6AAEBF;--accent2:transparent;--aura:0.3969366074579863">
+   <article class="glass card ">
+    <div class="c-head"><div class="rank num">12</div>
+      <div><div class="tkr">GLPI</div><div class="co">Gaming &amp; Leisure Properties<br>Finance &#183; Real Estate Investment Trusts</div></div>
+      <div class="stars"><span class="on">&#9733;</span><span class="off">&#9733;&#9733;</span></div></div>
+    
+    <div class="who"><div><b>Earl C Shanks</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-GLPI" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">257.110 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">36,47 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;0,7 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:17%"></i></div>
+    <span class="val num">+34 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:13.333333333333334%"></i></div>
+    <span class="val num">4 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:35%"></i></div>
+    <span class="val num">35</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:4.083916083916077%"></i></div>
+    <span class="val num">&#8722;27 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:2.153333333333333%"></i>
+       <em class="num" style="top:54.153333333333336%">&#8722;2 %</em><small>1S</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:7.82%"></i>
+       <em class="num" style="top:59.82%">&#8722;7 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:10.426666666666666%"></i>
+       <em class="num" style="top:62.42666666666666%">&#8722;9 %</em><small>3M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:20.62666666666667%"></i>
+       <em class="num" style="top:72.62666666666667%">&#8722;18 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:13.826666666666664%"></i>
+       <em class="num" style="top:65.82666666666667%">&#8722;12 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">11,2</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">11,9</b></div><div class="chip "><small>P/VC</small><b class="num">2,1</b></div><div class="chip good"><small>Dividendo</small><b class="num">8,6 %</b></div><div class="chip good"><small>Margen</small><b class="num">+55,2 %</b></div><div class="chip good"><small>ROE</small><b class="num">+19,6 %</b></div><div class="chip "><small>Ventas a/a</small><b class="num">+7,3 %</b></div><div class="chip "><small>BPA a/a</small><b class="num">+18 %</b></div><div class="chip "><small>Deuda/patr.</small><b class="num">1,69</b></div><div class="chip "><small>Beta</small><b class="num">0,28</b></div><div class="chip "><small>Cap.</small><b class="num">10.610 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">105,4 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 96% &#183; 279,08 M acc.</span><span class="label">Insid. 4,1% / Inst. 95%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:96%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>10/12</b></span><span>Resultados <b>29/10</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div><div class="card-wrap" id="c-MGY" style="--accent:#6AAEBF;--accent2:transparent;--aura:0.3894715513259914">
+   <article class="glass card ">
+    <div class="c-head"><div class="rank num">13</div>
+      <div><div class="tkr">MGY</div><div class="co">Magnolia Oil &amp; Gas<br>Energy Minerals &#183; Oil &amp; Gas Production</div></div>
+      <div class="stars"><span class="on">&#9733;</span><span class="off">&#9733;&#9733;</span></div></div>
+    
+    <div class="who"><div><b>James R Larson</b> <a href="https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-MGY" target="_blank" rel="noopener">Form 4</a><br><span class="role">consejero</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div></div></div>
+    
+    <div class="kpis">
+      <div class="kpi lit" style="--c:#2E8B7E"><span class="label">Importe</span><b class="num">205.380 $</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">22,45 $</b></div>
+      <div class="kpi lit" style="--c:#59B8A6"><span class="label">Vs. compra</span><b class="num">&#8722;1,6 %</b><span class="flag" title="BAJO PRECIO INSIDER">&#9679;</span></div>
+    </div>
+    <div class="gauges">
+      <div class="g dim" style="--c:#6AAEBF"><span class="lab">Objetivo analist.</span>
+    <div class="rail"><i class="fill" style="width:21%"></i></div>
+    <span class="val num">+42 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">Short float</span>
+    <div class="rail"><i class="fill" style="width:28.000000000000004%"></i></div>
+    <span class="val num">8,4 %</span></div>
+      <div class="g dim" style="--c:rgba(31,52,54,.38)"><span class="lab">RSI</span>
+    <div class="rail"><i class="zone" style="--c:#59B8A6;left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:#E5735E;left:70%;width:30%;border-radius:0 8px 8px 0"></i><i class="knob" style="left:39%"></i></div>
+    <span class="val num">39</span></div>
+      <div class="g lit" style="--c:#59B8A6"><span class="lab">Rango 52 sem.</span>
+    <div class="rail"><i class="knob" style="left:11.866141732283477%"></i></div>
+    <span class="val num">&#8722;32 % m&#225;x</span></div>
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf"><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:2.2666666666666666%"></i>
+       <em class="num" style="top:54.266666666666666%">&#8722;2 %</em><small>1S</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:1.5%"></i>
+       <em class="num" style="bottom:52.34%">+0 %</em><small>1M</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:21.42%"></i>
+       <em class="num" style="top:73.42%">&#8722;19 %</em><small>3M</small></div><div class="pc" style="--c:#59B8A6"><i class="b" style="bottom:50%;height:2.833333333333333%"></i>
+       <em class="num" style="bottom:54.833333333333336%">+3 %</em><small>YTD</small></div><div class="pc" style="--c:#E5735E"><i class="b" style="top:50%;height:1.5866666666666664%"></i>
+       <em class="num" style="top:53.586666666666666%">&#8722;1 %</em><small>1A</small></div></div></div>
+    <div class="chips"><div class="chip "><small>PER</small><b class="num">10,1</b></div><div class="chip "><small>EV/EBITDA</small><b class="num">6,7</b></div><div class="chip "><small>P/VC</small><b class="num">1,4</b></div><div class="chip "><small>Dividendo</small><b class="num">3 %</b></div><div class="chip good"><small>Margen</small><b class="num">+25,5 %</b></div><div class="chip "><small>ROE</small><b class="num">+13,7 %</b></div><div class="chip good"><small>Ventas a/a</small><b class="num">+26,4 %</b></div><div class="chip "><small>BPA a/a</small><b class="num">+24 %</b></div><div class="chip good"><small>Deuda/patr.</small><b class="num">0,46</b></div><div class="chip "><small>Beta</small><b class="num">&#8722;0,29</b></div><div class="chip "><small>Cap.</small><b class="num">5.980 M$</b></div><div class="chip "><small>Liquidez</small><b class="num">83,7 M$</b></div></div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float 99% &#183; 263,86 M acc.</span><span class="label">Insid. 0,9% / Inst. 106%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:99%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      <div class="pro"><span class="dot" style="--c:#6AAEBF"></span><span>Compra oportunista, fuera de su patr&#243;n habitual.</span></div>
+      <div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>
+    </div>
+    <div class="foot"><span>Operaci&#243;n <b>09/12</b></span><span>Resultados <b>04/11</b></span><span>Patr&#243;n <b>Oportunista</b></span></div>
+   </article></div></div><div class="bottom"><section class="glass side" style="--accent:rgba(106,174,191,.7)"><div class="h-sec">Otras oportunidades</div>
+   <p class="disc">Pasan los filtros pero sin ficha ampliada.</p>
+   <div class="row"><b>LAB</b><span class="stars" style="margin:0;font-size:12px"><span class="on">&#9733;</span><span class="off">&#9733;&#9733;</span></span><span class="num">829.753 $</span><span class="ins">Casdin Partners Master Fund, L.P.<br>consejero y accionista del 10% &#183; float 96%</span></div>
+  </section><section class="glass side" style="--accent:rgba(31,52,54,.3)"><div class="h-sec">Descartadas</div>
+   <div style="display:flex;align-items:flex-end;gap:14px"><div class="big0 num">33</div>
+     <p class="disc" style="padding-bottom:6px">8 con motivo visible + 25 compras de menos de 100.000 $ que no se muestran.</p></div>
+   <div class="reasons"><div class="rs"><div class="top"><span>Float bajo el 50%</span><b class="num">4</b></div>
+      <div class="rail"><i class="fill" style="width:100%"></i></div>
+      <div class="tks">SKYD <span style="opacity:.6">9,84 M$</span> &#183; BKV <span style="opacity:.6">1,08 M$</span> &#183; VANI <span style="opacity:.6">862.504 $</span> &#183; ECX <span style="opacity:.6">413.959 $</span></div></div><div class="rs"><div class="top"><span>Plan 10b5-1 (programada)</span><b class="num">2</b></div>
+      <div class="rail"><i class="fill" style="width:50%"></i></div>
+      <div class="tks">TEAM <span style="opacity:.6">1,84 M$</span> &#183; API <span style="opacity:.6">255.067 $</span></div></div><div class="rs"><div class="top"><span>No es directivo ni consejero (10%)</span><b class="num">2</b></div>
+      <div class="rail"><i class="fill" style="width:50%"></i></div>
+      <div class="tks">PRTA <span style="opacity:.6">732.033 $</span> &#183; UTGN <span style="opacity:.6">106.144 $</span></div></div></div>
+   <p class="disc" style="margin-top:auto">An&#225;lisis automatizado, no es asesoramiento financiero. Verifica antes de operar.<br>Fuentes: se&#241;ales del d&#237;a &#183; TradingView.</p>
+  </section></div></main>
+<div class="tip" id="tip"></div>
+
+<!-- ============ DATOS DEL D&#205;A (lo &#250;nico que cambia cada d&#237;a) ============ -->
+<script id="report-data" type="application/json">
+{"meta":{"kicker":"Stonks \u00b7 compras de insiders","date_label":"Viernes 11 de diciembre","filed":"10/12","opportunities":14,"three_star":3,"discarded":33,"discarded_hidden":25,"highlights":["CLF","MTDR","CAL"],"summary":"14 compras pasan los filtros, 3 con tres estrellas. Destacan CLF, MTDR, CAL.","source_note":"Form 4 publicados el 10/12, hora de Nueva York. Ficha ampliada (valoraci\u00f3n, m\u00e1rgenes, rendimiento y analistas) de TradingView.","disclaimer":"An\u00e1lisis automatizado, no es asesoramiento financiero. Verifica antes de operar."},"cards":[{"rank":1,"ticker":"CLF","name":"Cleveland-Cliffs","sector":"Non-Energy Minerals","industry":"Steel","stars":3,"tags":[],"insider":{"name":"Keith Koci","role":"EVP, presidente y CC Services","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-CLF"},"also":[{"name":"Lourenco Goncalves","role":"presidente del consejo y CEO","amount":"1,11 M$"},{"name":"Celso L Goncalves Jr","role":"presidente y CFO","amount":"1,10 M$"}],"amount_label":"2,32 M$","amount_usd":2316501,"price_label":"10,84 $","cluster":3,"trade_date":"10/12","earnings":"19/10","mcap_label":"6.190 M $","liquidity_label":"204,3 M$/d\u00eda","vs_buy":-2.3,"pattern":"Oportunista","short_float":10.4,"insider_pct":1.74,"inst_pct":81.24,"per":null,"ev_ebitda":15.4,"pbv":1.1,"div":0,"margin":-2.3,"roe":-8.3,"sales_yoy":8.1,"eps_yoy":75.2,"de":1.34,"beta":2.24,"perf":{"1S":-11.5,"1M":-10.6,"3M":-8.3,"YTD":-19.8,"1A":-12.7},"from_high":-29.4,"from_low":40.2,"rsi":41,"analysts":{"rating":"Compra","count":18,"upside":34},"float_pct":98,"shares_label":"560,64 M","pro":["Aumenta su posici\u00f3n un 54%.","Short interest alto (10,4% del float): posible subida brusca si los bajistas cierran.","Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":[]},{"rank":2,"ticker":"MTDR","name":"Matador Resources Co","sector":"Energy Minerals","industry":"Integrated Oil","stars":3,"tags":[{"label":"YA SALI\u00d3 EL 03/12","kind":"exited"}],"insider":{"name":"Susan M Ward","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-MTDR"},"also":[{"name":"Joseph Wm Foran","role":"presidente del consejo y CEO","amount":"95.480 $"}],"amount_label":"334.980 $","amount_usd":334980,"price_label":"47,18 $","cluster":3,"trade_date":"09/12","earnings":"03/11","mcap_label":"5.840 M $","liquidity_label":"76,0 M$/d\u00eda","vs_buy":-1.4,"pattern":"Oportunista","short_float":12.5,"insider_pct":7.33,"inst_pct":98.55,"per":8.1,"ev_ebitda":3.8,"pbv":1.0,"div":3.3,"margin":16.7,"roe":12.4,"sales_yoy":12.8,"eps_yoy":-7.3,"de":0.82,"beta":-0.27,"perf":{"1S":-5.2,"1M":-3.4,"3M":-22.7,"YTD":11.3,"1A":5.7},"from_high":-29.4,"from_low":18.8,"rsi":37,"analysts":{"rating":"Compra fuerte","count":27,"upside":46},"float_pct":93,"shares_label":"114,68 M","pro":["Short interest alto (12,5% del float): posible subida brusca si los bajistas cierran.","Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":[]},{"rank":3,"ticker":"CAL","name":"Caleres","sector":"Retail Trade","industry":"Apparel/Footwear Retail","stars":3,"tags":[],"insider":{"name":"John W Schmidt","role":"presidente, CEO y Caleres","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-CAL"},"also":[],"amount_label":"175.764 $","amount_usd":175764,"price_label":"8,48 $","cluster":1,"trade_date":"08/12","earnings":"03/12","mcap_label":"292,67 M $","liquidity_label":"4,7 M$/d\u00eda","vs_buy":-3.5,"pattern":"Oportunista","short_float":12.4,"insider_pct":5.21,"inst_pct":87.83,"per":4.5,"ev_ebitda":6.6,"pbv":0.4,"div":3.1,"margin":2.2,"roe":9.5,"sales_yoy":5.5,"eps_yoy":204.1,"de":1.29,"beta":1.68,"perf":{"1S":-14.6,"1M":-37.7,"3M":-30.0,"YTD":-31.1,"1A":-31.6},"from_high":-43.6,"from_low":1.2,"rsi":25,"analysts":{"rating":"Compra fuerte","count":2,"upside":83},"float_pct":95,"shares_label":"32,71 M","pro":["Short interest alto (12,4% del float): posible subida brusca si los bajistas cierran.","Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":["Aumento de posici\u00f3n simb\u00f3lico (+3%)."]},{"rank":4,"ticker":"OIG","name":"Orion180 Insurance Group","sector":"Finance","industry":"Property/Casualty Insurance","stars":2,"tags":[{"label":"YA SALI\u00d3 EL 24/11","kind":"exited"}],"insider":{"name":"Robert V Deutsch","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-OIG"},"also":[],"amount_label":"285.852 $","amount_usd":285852,"price_label":"9,54 $","cluster":2,"trade_date":"09/12","earnings":"10/11","mcap_label":"945,02 M $","liquidity_label":"3,5 M$/d\u00eda","vs_buy":-5.1,"pattern":"1\u00aa en 3 a\u00f1os","short_float":1.9,"insider_pct":64.28,"inst_pct":26.82,"per":null,"ev_ebitda":null,"pbv":18.1,"div":0,"margin":null,"roe":null,"sales_yoy":null,"eps_yoy":null,"de":1.27,"beta":0.62,"perf":{"1S":-9.7,"1M":3.1,"3M":-17.0,"YTD":-17.0,"1A":-17.0},"from_high":-20.9,"from_low":22.6,"rsi":42,"analysts":{"rating":"Compra fuerte","count":7,"upside":60},"float_pct":90,"shares_label":"35,38 M","pro":["Aumenta su posici\u00f3n un 114%.","Primera compra en mercado abierto en 3 a\u00f1os (oportunista)."],"risk":[]},{"rank":5,"ticker":"LX","name":"Lexinfintech Holdings","sector":"Finance","industry":"Finance/Rental/Leasing","stars":2,"tags":[{"label":"PENNY STOCK","kind":"penny"}],"insider":{"name":"Wenjie Xiao","role":"CEO","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-LX"},"also":[],"amount_label":"108.214 $","amount_usd":108214,"price_label":"0,690 $","cluster":1,"trade_date":"08/12","earnings":"03/12","mcap_label":"116,35 M $","liquidity_label":"952 mil $/d\u00eda","vs_buy":3.0,"pattern":"1\u00aa en 3 a\u00f1os","short_float":4.2,"insider_pct":0.0,"inst_pct":18.53,"per":null,"ev_ebitda":null,"pbv":0.1,"div":42.7,"margin":-0.8,"roe":-0.8,"sales_yoy":-10.0,"eps_yoy":-106.9,"de":0.19,"beta":1.41,"perf":{"1S":29.2,"1M":2.9,"3M":-13.6,"YTD":-79.5,"1A":-78.7},"from_high":-80.0,"from_low":53.5,"rsi":58,"analysts":{"rating":"Compra","count":3,"upside":-6},"float_pct":100,"shares_label":"132,59 M","pro":["Primera compra en mercado abierto en 3 a\u00f1os (oportunista)."],"risk":["Penny stock: alta volatilidad y diferencial amplio.","Aumento de posici\u00f3n simb\u00f3lico (+2%)."]},{"rank":6,"ticker":"DLX","name":"Deluxe","sector":"Commercial Services","industry":"Commercial Printing/Forms","stars":2,"tags":[],"insider":{"name":"Barry C McCarthy","role":"presidente y CEO","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-DLX"},"also":[],"amount_label":"100.009 $","amount_usd":100009,"price_label":"21,06 $","cluster":1,"trade_date":"08/12","earnings":"04/11","mcap_label":"966,72 M $","liquidity_label":"10,7 M$/d\u00eda","vs_buy":0.9,"pattern":"Oportunista","short_float":8.7,"insider_pct":3.05,"inst_pct":92.7,"per":12.2,"ev_ebitda":7.5,"pbv":1.4,"div":5.6,"margin":3.8,"roe":11.6,"sales_yoy":0.4,"eps_yoy":-5.5,"de":2.97,"beta":0.38,"perf":{"1S":-5.7,"1M":-18.8,"3M":-11.8,"YTD":-5.7,"1A":-1.8},"from_high":-34.3,"from_low":4.2,"rsi":36,"analysts":{"rating":"Compra fuerte","count":4,"upside":64},"float_pct":97,"shares_label":"44,50 M","pro":["Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":["Aumento de posici\u00f3n simb\u00f3lico (+1%)."]},{"rank":7,"ticker":"MELI","name":"Mercadolibre","sector":"Retail Trade","industry":"Internet Retail","stars":2,"tags":[],"insider":{"name":"Richard A Sanders","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-MELI"},"also":[],"amount_label":"5,03 M$","amount_usd":5027851,"price_label":"1.420,00 $","cluster":1,"trade_date":"08/12","earnings":"04/11","mcap_label":"71.990 M $","liquidity_label":"918,2 M$/d\u00eda","vs_buy":-1.2,"pattern":"1\u00aa en 3 a\u00f1os","short_float":2.9,"insider_pct":7.3,"inst_pct":79.39,"per":38.1,"ev_ebitda":18.2,"pbv":8.8,"div":0,"margin":4.9,"roe":26.2,"sales_yoy":47.1,"eps_yoy":-9.0,"de":2.66,"beta":1.25,"perf":{"1S":-5.0,"1M":-6.1,"3M":-26.4,"YTD":-30.0,"1A":-30.1},"from_high":-39.4,"from_low":6.5,"rsi":37,"analysts":{"rating":"Compra fuerte","count":28,"upside":49},"float_pct":93,"shares_label":"46,99 M","pro":["Aumenta su posici\u00f3n un 689%.","Primera compra en mercado abierto en 3 a\u00f1os (oportunista)."],"risk":[]},{"rank":8,"ticker":"UTI","name":"Universal Technical Institute","sector":"Commercial Services","industry":"Miscellaneous Commercial Services","stars":2,"tags":[{"label":"FONDO (CONSEJO)","kind":"fund"}],"insider":{"name":"Coliseum Capital Management, LLC","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-UTI"},"also":[],"amount_label":"32,52 M$","amount_usd":32518082,"price_label":"21,11 $","cluster":1,"trade_date":"08/12","earnings":"18/11","mcap_label":"1.160 M $","liquidity_label":"33,1 M$/d\u00eda","vs_buy":0.5,"pattern":"Oportunista","short_float":13.6,"insider_pct":2.93,"inst_pct":106.9,"per":35.1,"ev_ebitda":11.6,"pbv":3.2,"div":0,"margin":3.7,"roe":9.7,"sales_yoy":7.3,"eps_yoy":-47.0,"de":0.89,"beta":0.99,"perf":{"1S":7.2,"1M":-2.8,"3M":2.0,"YTD":-18.8,"1A":-13.2},"from_high":-58.9,"from_low":23.2,"rsi":53,"analysts":{"rating":"Compra fuerte","count":7,"upside":48},"float_pct":97,"shares_label":"53,48 M","pro":["Aumenta su posici\u00f3n un 78%.","Short interest alto (13,6% del float): posible subida brusca si los bajistas cierran.","Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":[]},{"rank":9,"ticker":"WY","name":"Weyerhaeuser Co","sector":"Finance","industry":"Real Estate Investment Trusts","stars":1,"tags":[{"label":"YA SALI\u00d3 EL 16/11","kind":"exited"}],"insider":{"name":"Sara Grootwassink Lewis","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-WY"},"also":[],"amount_label":"202.145 $","amount_usd":202145,"price_label":"19,93 $","cluster":2,"trade_date":"09/12","earnings":"29/10","mcap_label":"14.360 M $","liquidity_label":"177,4 M$/d\u00eda","vs_buy":-1.4,"pattern":"Oportunista","short_float":5.0,"insider_pct":0.86,"inst_pct":91.62,"per":31.8,"ev_ebitda":20.6,"pbv":1.5,"div":4.1,"margin":6.5,"roe":4.8,"sales_yoy":-1.1,"eps_yoy":37.5,"de":0.57,"beta":0.33,"perf":{"1S":-2.3,"1M":-4.4,"3M":-10.1,"YTD":-16.0,"1A":-10.3},"from_high":-28.2,"from_low":9.2,"rsi":45,"analysts":{"rating":"Compra fuerte","count":14,"upside":34},"float_pct":99,"shares_label":"714,16 M","pro":["Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":[]},{"rank":10,"ticker":"TEN","name":"Tsakos Energy Navigation","sector":"Transportation","industry":"Marine Shipping","stars":1,"tags":[{"label":"YA SALI\u00d3 EL 25/11","kind":"exited"}],"insider":{"name":"Nikolaos Tsakos","role":"CEO","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-TEN"},"also":[],"amount_label":"403.892 $","amount_usd":403892,"price_label":"47,38 $","cluster":1,"trade_date":"08/12","earnings":"19/11","mcap_label":"1.400 M $","liquidity_label":"20,4 M$/d\u00eda","vs_buy":-1.1,"pattern":"Oportunista","short_float":2.3,"insider_pct":28.75,"inst_pct":41.51,"per":3.3,"ev_ebitda":4.8,"pbv":0.6,"div":4.2,"margin":42.8,"roe":22.6,"sales_yoy":40.3,"eps_yoy":353.4,"de":0.97,"beta":0.86,"perf":{"1S":1.1,"1M":8.8,"3M":4.5,"YTD":114.6,"1A":97.2},"from_high":-16.5,"from_low":118.8,"rsi":51,"analysts":{"rating":"Compra fuerte","count":3,"upside":33},"float_pct":71,"shares_label":"20,98 M","pro":["Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":["Aumento de posici\u00f3n simb\u00f3lico (menos del 1%)."]},{"rank":11,"ticker":"TXO","name":"Txo Partners","sector":"Energy Minerals","industry":"Integrated Oil","stars":1,"tags":[{"label":"YA SALI\u00d3 EL 08/12","kind":"exited"}],"insider":{"name":"Bob R Simpson","role":"consejero y accionista del 10%","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-TXO"},"also":[],"amount_label":"774.751 $","amount_usd":774751,"price_label":"12,60 $","cluster":1,"trade_date":"08/12","earnings":"02/12","mcap_label":"698,62 M $","liquidity_label":"2,2 M$/d\u00eda","vs_buy":0.1,"pattern":"Oportunista","short_float":1.0,"insider_pct":30.62,"inst_pct":21.8,"per":null,"ev_ebitda":4.0,"pbv":1.2,"div":11.8,"margin":-14.1,"roe":-11.1,"sales_yoy":49.6,"eps_yoy":-458.4,"de":0.45,"beta":0.03,"perf":{"1S":-1.2,"1M":-5.2,"3M":-17.5,"YTD":17.8,"1A":4.6},"from_high":-19.1,"from_low":24.5,"rsi":43,"analysts":{"rating":"Compra fuerte","count":5,"upside":57},"float_pct":69,"shares_label":"38,47 M","pro":["Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":["Aumento de posici\u00f3n simb\u00f3lico (+1%)."]},{"rank":12,"ticker":"GLPI","name":"Gaming & Leisure Properties","sector":"Finance","industry":"Real Estate Investment Trusts","stars":1,"tags":[],"insider":{"name":"Earl C Shanks","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-GLPI"},"also":[],"amount_label":"257.110 $","amount_usd":257110,"price_label":"36,47 $","cluster":1,"trade_date":"10/12","earnings":"29/10","mcap_label":"10.610 M $","liquidity_label":"105,4 M$/d\u00eda","vs_buy":-0.7,"pattern":"Oportunista","short_float":4.0,"insider_pct":4.07,"inst_pct":94.94,"per":11.2,"ev_ebitda":11.9,"pbv":2.1,"div":8.6,"margin":55.2,"roe":19.6,"sales_yoy":7.3,"eps_yoy":17.6,"de":1.69,"beta":0.28,"perf":{"1S":-1.9,"1M":-6.9,"3M":-9.2,"YTD":-18.2,"1A":-12.2},"from_high":-27.0,"from_low":1.6,"rsi":35,"analysts":{"rating":"Compra fuerte","count":23,"upside":34},"float_pct":96,"shares_label":"279,08 M","pro":["Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":[]},{"rank":13,"ticker":"MGY","name":"Magnolia Oil & Gas","sector":"Energy Minerals","industry":"Oil & Gas Production","stars":1,"tags":[],"insider":{"name":"James R Larson","role":"consejero","form4":"https://nilsode.github.io/stonks-data/us/2026-12-11/mail.html#c-MGY"},"also":[],"amount_label":"205.380 $","amount_usd":205380,"price_label":"22,45 $","cluster":1,"trade_date":"09/12","earnings":"04/11","mcap_label":"5.980 M $","liquidity_label":"83,7 M$/d\u00eda","vs_buy":-1.6,"pattern":"Oportunista","short_float":8.4,"insider_pct":0.92,"inst_pct":106.06,"per":10.1,"ev_ebitda":6.7,"pbv":1.4,"div":3.0,"margin":25.5,"roe":13.7,"sales_yoy":26.4,"eps_yoy":23.7,"de":0.46,"beta":-0.29,"perf":{"1S":-2.0,"1M":0.3,"3M":-18.9,"YTD":2.5,"1A":-1.4},"from_high":-31.5,"from_low":6.6,"rsi":39,"analysts":{"rating":"Compra fuerte","count":24,"upside":42},"float_pct":99,"shares_label":"263,86 M","pro":["Compra oportunista, fuera de su patr\u00f3n habitual."],"risk":[]}],"others":[{"ticker":"LAB","stars":1,"amount_label":"829.753 $","float_pct":96,"insider":"Casdin Partners Master Fund, L.P.","role":"consejero y accionista del 10%"}],"discarded":[{"ticker":"SKYD","amount_label":"9,84 M$","float_label":"48,8% / 49,1%","reason":"Float bajo el 50%"},{"ticker":"TEAM","amount_label":"1,84 M$","float_label":"\u2014","reason":"Plan 10b5-1 (Form 4)"},{"ticker":"BKV","amount_label":"1,08 M$","float_label":"29,4% / 29,3%","reason":"Float bajo el 50%"},{"ticker":"VANI","amount_label":"862.504 $","float_label":"41,9% / 42,0%","reason":"Float bajo el 50%"},{"ticker":"PRTA","amount_label":"732.033 $","float_label":"\u2014","reason":"No es directivo ni consejero (10%)"},{"ticker":"ECX","amount_label":"413.959 $","float_label":"48,1% / 44,6%","reason":"Float bajo el 50%"},{"ticker":"API","amount_label":"255.067 $","float_label":"\u2014","reason":"Plan 10b5-1 (Form 4)"},{"ticker":"UTGN","amount_label":"106.144 $","float_label":"\u2014","reason":"No es directivo ni consejero (10%)"}]}
+</script>
+
+<script>
+const D = JSON.parse(document.getElementById('report-data').textContent);
+const C = {gold:'#2E8B7E', cyan:'#9AD6CC', green:'#59B8A6', red:'#E5735E', pink:'#D9809A', blue:'#6AAEBF', amber:'#F4AE9C', mute:'rgba(31,52,54,.38)'};  // turquesa (bien) \u2194 coral (riesgo)
+const fmt = (n,d=1)=> n==null ? '\u2014' : (n>0?'+':n<0?'\u2212':'')+Math.abs(n).toLocaleString('es-ES',{maximumFractionDigits:d})+' %';
+const fmtP = (n,d=1)=> n==null ? '\u2014' : Math.abs(n).toLocaleString('es-ES',{maximumFractionDigits:d})+' %';
+const fx = (n,d=1)=> n==null ? '\u2014' : (n<0?'\u2212':'')+Math.abs(n).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- REGLAS DE ILUMINACI\u00d3N ---------- */
+const RULES = {
+  squeeze: c => c.short_float>=10,                 // cian
+  oversold: c => c.rsi<=30,  overbought: c => c.rsi>=70,
+  belowInsider: c => c.vs_buy<=0,                  // verde: cotiza por debajo del precio del insider
+  chased: c => c.vs_buy>=10 || c.perf['1M']>=20,   // \u00e1mbar: ya ha corrido
+  bigUpside: c => c.analysts.upside>=50, negUpside: c => c.analysts.upside<0,
+  nearLow: c => c.from_low<=10,
+};
+function score(c){ // 0..1 \u2192 intensidad del aura
+  const amt = clamp((Math.log10(c.amount_usd)-5)/(Math.log10(5e6)-5),0,1);
+  return clamp(c.stars/3*.45 + clamp(c.cluster,1,9)/9*.25 + amt*.2 + (c.short_float>=15?.1:0),0,1);
+}
+function accentOf(c){
+  if(c.tags.some(t=>t.kind==='exited')) return C.mute;
+  if(c.tags.some(t=>t.kind==='penny')) return C.pink;
+  return c.stars>=3 ? C.gold : C.blue;
+}
+function chip(label,val,cls=''){return `<div class="chip ${cls}"><small>${label}</small><b class="num">${val}</b></div>`}
+
+/* ---------- PANEL 1 \u00b7 PORTADA ---------- */
+function cover(){
+  const m=D.meta, total=m.opportunities+m.discarded;
+  const byT=t=>D.cards.find(c=>c.ticker===t);
+  return `<section class="glass cover"><div class="sheen"></div>
+   <div><div class="kicker">${esc(m.kicker)}</div>
+   <div class="date">${(()=>{const [d,...r]=m.date_label.split(' ');return `<span>${esc(d)}</span>${esc(r.join(' '))}`})()}</div></div>
+   <p class="summary">${esc(m.summary).replace(/(\d+ compras|\d+ con tres estrellas)/g,'<b>$1</b>')}</p>
+   <div class="orbs">
+     <div class="orb" style="--c:${C.gold}"><b class="num">${m.opportunities}</b><small>Oportunidades</small></div>
+     <div class="orb" style="--c:${C.red}"><b class="num">${m.three_star}</b><small>Tres estrellas</small></div>
+     <div class="orb" style="--c:rgba(31,52,54,.22);--c2:var(--ink-3)"><b class="num">${m.discarded}</b><small>Descartadas</small></div>
+   </div>
+   <div><div class="label" style="margin-bottom:9px">Embudo del d\u00eda</div><div class="funnel">
+     ${[['Compras analizadas',total,'rgba(31,52,54,.3)'],['Pasan filtros',m.opportunities,C.blue],['Fichas completas',D.cards.length,C.red],['Tres estrellas',m.three_star,C.gold]]
+       .map(([l,v,c])=>`<div class="fbar" style="--c:${c}"><div class="fill" style="width:${v/total*100}%"></div><span>${l}</span><em class="num">${v}</em></div>`).join('')}
+   </div></div>
+   <div><div class="label" style="margin-bottom:9px">Destacan</div><div class="top3">
+     ${m.highlights.map(t=>{const c=byT(t);return `<a class="pill" href="#c-${t}" style="text-decoration:none;color:inherit"><b>${t}</b><small>${c?esc(c.amount_label)+' \u00b7 '+c.cluster+' insid.':''}</small></a>`}).join('')}
+   </div></div>
+   <div><div class="label" style="margin-bottom:9px">Qu\u00e9 significa cada luz</div><div class="legend">
+     <div><span class="dot" style="--c:${C.gold}"></span>Convicci\u00f3n (\u2605, cluster)</div>
+     <div><span class="dot" style="--c:${C.cyan}"></span>Squeeze (short \u2265 10 %)</div>
+     <div><span class="dot" style="--c:${C.green}"></span>Valor / sobreventa</div>
+     <div><span class="dot" style="--c:${C.red}"></span>Riesgo / sobrecompra</div>
+     <div><span class="dot" style="--c:${C.amber}"></span>Ya ha corrido</div>
+     <div><span class="dot" style="--c:${C.pink}"></span>Penny stock</div>
+   </div></div>
+   <p class="note">${esc(m.source_note)}</p>
+  </section>`;
+}
+
+/* ---------- PANEL 2 \u00b7 MAPA ---------- */
+function map(){
+  const W=704,H=480,P={l:44,r:14,t:30,b:34};
+  const xs=v=>P.l+(v-(-85))/(0-(-85))*(W-P.l-P.r);          // distancia a m\u00e1x. 52s
+  const ys=v=>H-P.b-(clamp(v,-20,200)-(-20))/(200-(-20))*(H-P.t-P.b); // potencial analistas
+  const r=a=>6+Math.sqrt(a/5.06e6)*22;
+  let g='';
+  for(let v=-80;v<=0;v+=20) g+=`<line class="grid" x1="${xs(v)}" x2="${xs(v)}" y1="${P.t}" y2="${H-P.b}"/><text x="${xs(v)}" y="${H-P.b+16}" text-anchor="middle">${v===0?'0':'\u2212'+Math.abs(v)} %</text>`;
+  for(let v=0;v<=200;v+=50) g+=`<line class="grid" x1="${P.l}" x2="${W-P.r}" y1="${ys(v)}" y2="${ys(v)}"/><text x="${P.l-8}" y="${ys(v)+3}" text-anchor="end">+${v}%</text>`;
+  const hot=`<defs><radialGradient id="hotg"><stop offset="0" stop-color="${C.gold}" stop-opacity=".32"/><stop offset="1" stop-color="${C.gold}" stop-opacity="0"/></radialGradient>
+     <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+     <rect x="${xs(-85)}" y="${ys(200)}" width="${xs(-40)-xs(-85)}" height="${ys(60)-ys(200)}" rx="18" fill="rgba(46,139,126,.08)" stroke="rgba(46,139,126,.45)" stroke-dasharray="3 5"/>
+     <ellipse cx="${(xs(-85)+xs(-40))/2}" cy="${(ys(200)+ys(60))/2}" rx="${(xs(-40)-xs(-85))/1.4}" ry="${(ys(60)-ys(200))/1.4}" fill="url(#hotg)"/>
+     <text x="${xs(-83)}" y="${ys(60)-22}" style="fill:${C.gold};font-weight:700;letter-spacing:.12em;font-size:10px">ZONA DE REBOTE</text>
+     <text x="${xs(-83)}" y="${ys(60)-9}" style="font-size:10px">Muy castigada + gran potencial</text>`;
+  const sorted=[...D.cards].sort((a,b)=>b.amount_usd-a.amount_usd);
+  const placed=[]; // evita solapes de etiquetas
+  const hit=(a)=>placed.some(p=>!(a.x2<p.x1||a.x1>p.x2||a.y2<p.y1||a.y1>p.y2));
+  const pts=sorted.map(c=>({c,col:accentOf(c),x:xs(clamp(c.from_high,-85,0)),y:ys(c.analysts.upside),rr:r(c.amount_usd)}));
+  pts.forEach(p=>placed.push({x1:p.x-p.rr,x2:p.x+p.rr,y1:p.y-p.rr,y2:p.y+p.rr}));
+  const labels=pts.map(p=>{const w=p.c.ticker.length*7.4+4,h=12;
+    const cands=[[0,-p.rr-5,'middle'],[0,p.rr+13,'middle'],[p.rr+4,4,'start'],[-p.rr-4,4,'end'],[p.rr+2,-p.rr-2,'start'],[-p.rr-2,-p.rr-2,'end'],[p.rr+2,p.rr+11,'start'],[-p.rr-2,p.rr+11,'end']];
+    for(const [dx,dy,an] of cands){const lx=p.x+dx,ly=p.y+dy,x1=an==='middle'?lx-w/2:an==='start'?lx:lx-w;const box={x1,x2:x1+w,y1:ly-h+2,y2:ly+2};
+      if(!hit(box)){placed.push(box);return `<text class="tk" x="${lx}" y="${ly}" text-anchor="${an}">${p.c.ticker}</text>`}}
+    return `<text class="tk" x="${p.x}" y="${p.y-p.rr-5}" text-anchor="middle">${p.c.ticker}</text>`});
+  const b=pts.map((p,i)=>`<g class="bub" data-t="${p.c.ticker}"><circle cx="${p.x}" cy="${p.y}" r="${p.rr}" fill="${p.col}" fill-opacity=".42" stroke="${p.col}" stroke-width="1.5"/>
+      <circle cx="${p.x-p.rr*.3}" cy="${p.y-p.rr*.35}" r="${p.rr*.35}" fill="#fff" fill-opacity=".55"/>${labels[i]}</g>`).join('');
+  const axes=`<line class="axis" x1="${P.l}" x2="${W-P.r}" y1="${ys(0)}" y2="${ys(0)}"/>
+     <text x="${W-P.r}" y="${H-4}" text-anchor="end">Distancia al m\u00e1ximo de 52 semanas \u2192  m\u00e1s cerca del m\u00e1ximo</text>
+     <text x="${P.l-36}" y="${P.t-16}">\u2191 Objetivo de analistas</text>`;
+  const max=sorted[0].amount_usd;
+  return `<section class="glass map"><div class="h-sec">Mapa de oportunidades</div>
+    <p class="sub">Cada burbuja es una ficha. Tama\u00f1o = importe comprado por el insider \u00b7 color = luz de la ficha (turquesa intenso \u2605\u2605\u2605, azul-turquesa \u2605\u2605, rosa penny, gris ya sali\u00f3). Arriba a la izquierda, lo m\u00e1s castigado con m\u00e1s recorrido seg\u00fan analistas.</p>
+    <svg viewBox="0 0 ${W} ${H}">${hot}${g}${axes}${b}</svg>
+    <div class="label">Top importe</div>
+    <div class="ranking">${sorted.slice(0,5).map(c=>`<div class="rk"><b>${c.ticker}</b><div class="bar"><i style="width:${c.amount_usd/max*100}%"></i></div><span class="num">${esc(c.amount_label)}</span></div>`).join('')}</div>
+  </section>`;
+}
+
+/* ---------- PANEL 3 \u00b7 FICHA ---------- */
+function gauge(label,val,pct,c,{lit=false,zones='',knob=false}={}){
+  return `<div class="g ${lit?'lit':'dim'}" style="--c:${c}"><span class="lab">${label}</span>
+    <div class="rail">${zones}${knob?`<i class="knob" style="left:${pct}%"></i>`:`<i class="fill" style="width:${pct}%"></i>`}</div>
+    <span class="val num">${val}</span></div>`;
+}
+function card(c){
+  const acc=accentOf(c), exited=c.tags.some(t=>t.kind==='exited'), isTop=D.meta.highlights.includes(c.ticker);
+  const stars='<span class="on">'+'\u2605'.repeat(c.stars)+'</span><span class="off">'+'\u2605'.repeat(3-c.stars)+'</span>';
+  // KPI vs compra
+  const vsCol = RULES.belowInsider(c)?C.green : c.vs_buy>=10?C.amber : null;
+  const vsFlag = RULES.belowInsider(c)?'BAJO PRECIO INSIDER' : c.vs_buy>=10?'YA SUBE':'';
+  // gauges
+  const up=c.analysts.upside, upCol=up<0?C.red:up>=50?C.gold:C.blue;
+  const sqCol=c.short_float>=10?C.cyan:C.mute;
+  const rsiCol=c.rsi<=30?C.green:c.rsi>=70?C.red:C.mute;
+  const pos52 = (()=>{const P=1,hi=P/(1+c.from_high/100),lo=P/(1+c.from_low/100);return clamp((P-lo)/(hi-lo)*100,0,100)})();
+  const posCol = c.from_low<=10?C.green : c.from_high>=-5?C.amber : C.blue;
+  const rsiZones=`<i class="zone" style="--c:${C.green};left:0;width:30%;border-radius:8px 0 0 8px"></i><i class="zone" style="--c:${C.red};left:70%;width:30%;border-radius:0 8px 8px 0"></i>`;
+  // rendimiento
+  const pmax=Math.max(30,...Object.values(c.perf).map(Math.abs));
+  const perf=Object.entries(c.perf).map(([k,v])=>{const h=Math.abs(v)/pmax*34, col=v>=0?C.green:C.red;
+     return `<div class="pc" style="--c:${col}"><i class="b" style="${v>=0?`bottom:50%`:`top:50%`};height:${Math.max(h,1.5)}%"></i>
+       <em class="num" style="${v>=0?`bottom:${50+h+2}%`:`top:${50+h+2}%`}">${fmt(v,0)}</em><small>${k}</small></div>`}).join('');
+  // fundamentales con luz
+  const F=[
+    ['PER',fx(c.per),c.per!=null&&c.per<10?'good':c.per>40?'bad':''],
+    ['EV/EBITDA',fx(c.ev_ebitda),c.ev_ebitda!=null&&c.ev_ebitda<6?'good':c.ev_ebitda>30?'bad':''],
+    ['P/VC',fx(c.pbv),c.pbv!=null&&c.pbv<1?'good':''],
+    ['Dividendo',c.div?fmtP(c.div):'No',c.div>=4?'good':''],
+    ['Margen',fmt(c.margin),c.margin<0?'bad':c.margin>=20?'good':''],
+    ['ROE',fmt(c.roe),c.roe<0?'bad':c.roe>=15?'good':''],
+    ['Ventas a/a',fmt(c.sales_yoy),c.sales_yoy<0?'bad':c.sales_yoy>=20?'good':''],
+    ['BPA a/a',fmt(c.eps_yoy,0),c.eps_yoy<0?'bad':''],
+    ['Deuda/patr.',fx(c.de,2),c.de>=2?'bad':c.de!=null&&c.de<.5?'good':''],
+    ['Beta',fx(c.beta,2),c.beta>=2?'bad':''],
+    ['Cap.',esc(c.mcap_label).replace(' M $',' M$'),''],
+    ['Liquidez',esc(c.liquidity_label).replace('/d\u00eda',''),''],
+  ];
+  const aura=exited?.15:(.25+score(c)*.65);
+  const acc2 = RULES.squeeze(c)?C.cyan : (c.risk.length?C.red:'transparent');
+  return `<div class="card-wrap" id="c-${c.ticker}" style="--accent:${acc};--accent2:${acc2};--aura:${aura}">
+   <article class="glass card ${exited?'exited':''}">${isTop?'<div class="sheen"></div><div class="topbadge">DESTACADA</div>':''}
+    <div class="c-head"><div class="rank num">${String(c.rank).padStart(2,'0')}</div>
+      <div><div class="tkr">${c.ticker}</div><div class="co">${esc(c.name)}<br>${esc(c.sector)} \u00b7 ${esc(c.industry)}</div></div>
+      <div class="stars" ${isTop?'style="margin-top:20px"':''}>${stars}</div></div>
+    ${c.tags.length?`<div class="tags">${c.tags.map(t=>`<span class="tag" style="--c:${t.kind==='penny'?C.pink:C.amber}">${esc(t.label)}</span>`).join('')}</div>`:''}
+    <div class="who"><div><b>${esc(c.insider.name)}</b> <a href="${esc(c.insider.form4)}" target="_blank" rel="noopener">Form 4</a><br><span class="role">${esc(c.insider.role)}</span></div>
+      <div class="cluster"><span class="label">Cluster 30d</span><div class="dots">${Array.from({length:Math.max(c.cluster,3)},(_,i)=>`<i class="${i<c.cluster?'on':''}"></i>`).join('')}</div></div></div>
+    ${c.also.length?`<div class="also">Tambi\u00e9n: ${c.also.map(a=>`${esc(a.name)} (${esc(a.role)}, ${esc(a.amount)})`).join(' \u00b7 ')}</div>`:''}
+    <div class="kpis">
+      <div class="kpi lit" style="--c:${C.gold}"><span class="label">Importe</span><b class="num">${esc(c.amount_label)}</b></div>
+      <div class="kpi"><span class="label">Precio</span><b class="num">${esc(c.price_label)}</b></div>
+      <div class="kpi ${vsCol?'lit':''}" style="--c:${vsCol||'transparent'}"><span class="label">Vs. compra</span><b class="num">${fmt(c.vs_buy)}</b>${vsFlag?`<span class="flag" title="${vsFlag}">\u25cf</span>`:''}</div>
+    </div>
+    <div class="gauges">
+      ${gauge('Objetivo analist.',fmt(up,0),clamp(up,0,200)/2,upCol,{lit:up>=50||up<0})}
+      ${gauge('Short float',fmtP(c.short_float),clamp(c.short_float/30*100,0,100),sqCol,{lit:RULES.squeeze(c)})}
+      ${gauge('RSI',c.rsi,c.rsi,rsiCol,{lit:c.rsi<=30||c.rsi>=70,zones:rsiZones,knob:true})}
+      ${gauge('Rango 52 sem.',fmt(c.from_high,0)+' m\u00e1x',pos52,posCol,{lit:c.from_low<=10||c.from_high>=-5,knob:true})}
+    </div>
+    <div><div class="label" style="margin-bottom:4px">Rendimiento</div><div class="perf">${perf}</div></div>
+    <div class="chips">${F.map(f=>chip(...f)).join('')}</div>
+    <div class="floatbar"><div style="display:flex;justify-content:space-between"><span class="label">Float ${c.float_pct}% \u00b7 ${esc(c.shares_label)} acc.</span><span class="label">Insid. ${fx(c.insider_pct,1)}% / Inst. ${fx(c.inst_pct,0)}%</span></div>
+      <div class="rail" style="--c:rgba(31,52,54,.4)"><i class="fill" style="width:${c.float_pct}%;box-shadow:none"></i></div></div>
+    <div class="notes">
+      ${c.pro.map(p=>`<div class="pro"><span class="dot" style="--c:${/short/i.test(p)?C.cyan:/debajo/i.test(p)?C.green:C.blue}"></span><span>${esc(p)}</span></div>`).join('')}
+      ${c.risk.length?c.risk.map(r=>`<div class="risk"><span class="dot" style="--c:${C.red}"></span><span>${esc(r)}</span></div>`).join('')
+        :`<div class="ok"><span class="dot" style="--c:rgba(31,52,54,.25);box-shadow:none"></span><span>Sin avisos de riesgo destacados.</span></div>`}
+    </div>
+    <div class="foot"><span>Operaci\u00f3n <b>${esc(c.trade_date)}</b></span><span>Resultados <b>${esc(c.earnings)}</b></span><span>Patr\u00f3n <b>${esc(c.pattern)}</b></span></div>
+   </article></div>`;
+}
+
+/* ---------- PANEL 4 \u00b7 OTRAS + DESCARTADAS ---------- */
+function others(){
+  if(!D.others.length) return '';
+  return `<section class="glass side" style="--accent:rgba(106,174,191,.7)"><div class="h-sec">Otras oportunidades</div>
+   <p class="disc">Pasan los filtros pero sin ficha ampliada.</p>
+   ${D.others.map(o=>`<div class="row"><b>${o.ticker}</b><span class="stars" style="margin:0;font-size:12px"><span class="on">${'\u2605'.repeat(o.stars)}</span><span class="off">${'\u2605'.repeat(3-o.stars)}</span></span><span class="num">${esc(o.amount_label)}</span><span class="ins">${esc(o.insider)}<br>${esc(o.role)} \u00b7 float ${o.float_pct}%</span></div>`).join('')}
+  </section>`;
+}
+function discarded(){
+  const groups={};
+  D.discarded.forEach(d=>{const k=d.reason.replace(/Ya cotiza un \d+% por encima del precio del insider/,'Ya cotiza muy por encima del insider').replace(/Plan 10b5-1.*/,'Plan 10b5-1 (programada)');(groups[k]=groups[k]||[]).push(d)});
+  const arr=Object.entries(groups).sort((a,b)=>b[1].length-a[1].length), mx=arr[0][1].length;
+  return `<section class="glass side" style="--accent:rgba(31,52,54,.3)"><div class="h-sec">Descartadas</div>
+   <div style="display:flex;align-items:flex-end;gap:14px"><div class="big0 num">${D.meta.discarded}</div>
+     <p class="disc" style="padding-bottom:6px">${D.discarded.length} con motivo visible + ${D.meta.discarded_hidden} compras de menos de 100.000 $ que no se muestran.</p></div>
+   <div class="reasons">${arr.map(([k,v])=>`<div class="rs"><div class="top"><span>${esc(k)}</span><b class="num">${v.length}</b></div>
+      <div class="rail"><i class="fill" style="width:${v.length/mx*100}%"></i></div>
+      <div class="tks">${v.map(d=>`${d.ticker} <span style="opacity:.6">${esc(d.amount_label)}</span>`).join(' \u00b7 ')}</div></div>`).join('')}</div>
+   <p class="disc" style="margin-top:auto">${esc(D.meta.disclaimer)}<br>Fuentes: se\u00f1ales del d\u00eda \u00b7 TradingView.</p>
+  </section>`;
+}
+
+/* ---------- MONTAJE ---------- */
+document.getElementById('track').innerHTML = `<div class="hero">${cover()}${map()}</div><div class="cards">${D.cards.map(card).join('')}</div><div class="bottom">${others()}${discarded()}</div>`;
+
+/* luz que sigue al puntero sobre el cristal */
+document.addEventListener('pointermove',e=>{const el=e.target.closest('.glass');if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')});
+/* tooltip del mapa */
+const tip=document.getElementById('tip');
+document.querySelectorAll('.bub').forEach(g=>{const c=D.cards.find(x=>x.ticker===g.dataset.t);
+  g.addEventListener('pointerenter',()=>{tip.innerHTML=`<b>${c.ticker}</b> \u00b7 ${'\u2605'.repeat(c.stars)}<br>${esc(c.name)}<br>Importe <b class="num" style="font-size:11.5px">${esc(c.amount_label)}</b><br>Objetivo ${fmt(c.analysts.upside,0)} \u00b7 ${fmt(c.from_high,0)} desde m\u00e1x.<br>Short ${fmtP(c.short_float)} \u00b7 RSI ${c.rsi}`;tip.style.opacity=1});
+  g.addEventListener('pointermove',e=>{tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY+14)+'px'});
+  g.addEventListener('pointerleave',()=>tip.style.opacity=0);
+  g.addEventListener('click',()=>document.getElementById('c-'+c.ticker).scrollIntoView({behavior:'smooth',block:'center'}));
+});
+document.querySelectorAll('.pill').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth',block:'center'})}));
+</script>
+</body>
+</html>
