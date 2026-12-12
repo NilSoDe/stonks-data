@@ -1,0 +1,10 @@
+{
+ "id": "S0002",
+ "tarea": "sec_submissions",
+ "parametros": {
+  "origen": "S0001",
+  "desde": "2021-09-01",
+  "hasta": "2026-09-30"
+ },
+ "motivo": "Fase 1: hora de aceptación, tickers, nombres anteriores y bajas de los emisores con compras en la ventana del backtest"
+}
