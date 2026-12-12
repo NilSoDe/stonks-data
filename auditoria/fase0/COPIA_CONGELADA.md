@@ -51,10 +51,22 @@ python3 -I auditoria/scripts/recuperar_congelado.py \
   https://raw.githubusercontent.com/NilSoDe/stonks-data/auditoria/auditoria/fase0/MANIFEST_CONGELADO.csv
 ```
 
+Para la descarga de E0002, el origen es `/mnt/project-files/auditoria/E0002/descarga` y el manifiesto
+`.../auditoria/fase0/MANIFEST_E0002_DESCARGA.csv` (sus rutas son relativas a `descarga/`).
+
 El script copia cada fichero del manifiesto a una carpeta nueva, calcula su SHA-256 y termina con código 1 si falta
 algo o algún hash no coincide. NSD también puede descargar los ficheros desde la biblioteca del proyecto y comprobarlos
 con `sha256sum` frente al manifiesto.
 
 ## Pruebas de recuperación
 
-Se rellenan en `fase0/INFORME_CIERRE_FASE0.md`, con el resultado de cada prueba.
+| Prueba | Dónde | Resultado |
+| --- | --- | --- |
+| Huellas MD5 del almacén frente a los ficheros locales | este contenedor | 14/14 congelado y 5/5 E0002; todos subidos |
+| R1: `congelado` con manifiesto de Git | este contenedor | 13/13 correctos (16:43 UTC) |
+| R3: `E0002/descarga` con manifiesto de Git | este contenedor | 3/3 correctos (16:43 UTC) |
+| R4: `congelado` con manifiesto de Git | **otro contenedor, caché vacía** | 13/13 correctos (16:44:55 a 16:45:05 UTC) |
+| R5: `E0002/descarga` con manifiesto de Git | **otro contenedor, caché vacía** | 3/3 correctos (16:45:05 a 16:45:12 UTC) |
+
+R2 fue un error de uso (origen `E0002` en vez de `E0002/descarga`) y se repitió bien como R3. Detalle en
+`fase0/INFORME_CIERRE_FASE0.md`.
