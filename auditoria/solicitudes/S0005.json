@@ -1,0 +1,11 @@
+{
+ "id": "S0005",
+ "tarea": "sec_eventos",
+ "parametros": {
+  "origen": "S0001",
+  "identidad": "S0002",
+  "desde": "2021-09-01",
+  "hasta": "2026-09-30"
+ },
+ "motivo": "F2.2: fusiones, ofertas, registros y bajas en bolsa, salidas a bolsa y 8-K de sucesión de los emisores con compras y de los dueños actuales de sus símbolos"
+}
