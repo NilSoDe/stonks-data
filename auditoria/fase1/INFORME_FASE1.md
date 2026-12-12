@@ -22,6 +22,10 @@ informe» como autorización para ejecutar la Fase 1 completa de datos y parar a
 - **Deslistados:** 512 emisores de las fichas están dados de baja (509 entre 2021 y 2026). De las 2.306 fichas sin
   precios, 1.697 son de valores para los que Yahoo no devuelve nada y 609 de valores con menos de 22 sesiones de
   historia (salidas a bolsa recientes), no de deslistados.
+  **Corrección F2.0 (12/12/2026, hallazgo F2-01):** esta afirmación es incorrecta. 401 de esas 609 fichas (116
+  tickers) son series de Yahoo truncadas de emisores que ya presentaban informes periódicos al menos 90 días antes del
+  mail; solo 207 (165 tickers) son probables salidas a bolsa recientes y 1 no tiene CIK único. Las fichas sin precios
+  utilizables por un problema de datos son 2.098. Ver `fase2/F2.0_DIAGNOSTICO_Y_ESPECIFICACION.md`.
 - **Acciones y float con fecha de publicación (XBRL):** 5.671 de 5.842 emisores tienen XBRL (570.169 hechos). Con la regla de publicación, 10.365 fichas
   tienen número de acciones y 10.920 float en USD disponibles el día del mail. La capitalización original difiere más de
   x2 de la estimada con XBRL en 592 fichas; en 393 las acciones coinciden y el fallo es el precio ajustado por splits
@@ -72,6 +76,7 @@ informe» como autorización para ejecutar la Fase 1 completa de datos y parar a
 | --- | --- | --- | --- |
 | Precios de valores deslistados o que Yahoo ya no sirve | 1.697 fichas | No: ni la SEC ni Yahoo los dan; las fuentes con deslistadas son de pago | Se dejan marcados como ausentes |
 | Precios previos a la salida a bolsa (menos de 22 sesiones) | 609 fichas | No aplica: no existían | Correcto excluirlas, pero no es supervivencia |
+| Corrección F2.0: series de Yahoo truncadas dentro de esas 609 | 401 fichas | Quizá con el ticker histórico (se prueba en F2.2) | Ausentes, igual que las 1.697 |
 | Float en acciones en la fecha del mail | todas las fichas | No: XBRL solo da el float en USD una vez al año | Se conserva el dato XBRL en USD con su fecha; el % es una estimación marcada |
 | Acciones y float XBRL de emisores sin XBRL | 171 emisores (fondos, LP y otros sin XBRL); 514 fichas sin ningún dato XBRL, 101 de ellas válidas | No | Ausente |
 | Objetivos de analistas point-in-time | todas las fichas | No (solo Yahoo, sin garantía de fecha) | Fuera del alcance de esta fase |

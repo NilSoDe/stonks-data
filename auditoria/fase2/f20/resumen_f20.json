@@ -1,0 +1,157 @@
+{
+ "fichas_por_grupo": {
+  "descartada": 2302,
+  "ok": 7333,
+  "sin precios: Yahoo no devolvió precios": 1697,
+  "sin precios: historia insuficiente antes del mail (<22 sesiones)": 609
+ },
+ "compras_por_grupo": {
+  "descartada": 3229,
+  "ok": 9668,
+  "sin precios: Yahoo no devolvió precios": 2336,
+  "sin precios: historia insuficiente antes del mail (<22 sesiones)": 1147
+ },
+ "compras_sin_precio_de_yahoo": 2336,
+ "compras_sin_precio_de_yahoo_fuera_de_las_1697": 0,
+ "compras_por_ficha_en_las_1697": 1.377,
+ "de_las_2336": {
+  "accessions_distintas": 2336,
+  "tickers_distintos": 622,
+  "ciks_distintos": 601,
+  "repetidas_en_otro_formulario_de_la_ficha": 139,
+  "enmiendas": 48,
+  "formulario_conjunto": 127
+ },
+ "historia_insuficiente_609": {
+  "por_clasificacion": {
+   "serie de Yahoo truncada: el emisor ya presentaba informes periódicos": 401,
+   "probable salida a bolsa reciente": 207,
+   "sin CIK único": 1
+  },
+  "tickers_por_clasificacion": {
+   "probable salida a bolsa reciente": 165,
+   "serie de Yahoo truncada: el emisor ya presentaba informes periódicos": 116,
+   "sin CIK único": 1
+  },
+  "regla": "truncada si el primer 10-K/10-Q/20-F/40-F en EDGAR es al menos 90 días anterior al mail"
+ },
+ "perfil": {
+  "sin precios: Yahoo no devolvió precios": {
+   "fichas": 1697,
+   "por_anio_mail": {
+    "2022": 677,
+    "2023": 410,
+    "2021": 278,
+    "2024": 183,
+    "2025": 116,
+    "2026": 33
+   },
+   "por_sector_sic": {
+    "manufactura": 665,
+    "servicios": 335,
+    "finanzas, seguros e inmobiliario": 333,
+    "transporte y servicios públicos": 109,
+    "comercio minorista": 75,
+    "minería": 48,
+    "comercio mayorista": 45,
+    "sin SIC": 38,
+    "construcción": 29,
+    "agricultura": 20
+   },
+   "por_float_publicado_xbrl": {
+    "1.000-10.000 M$": 472,
+    "250 M$ - 1.000 M$": 393,
+    "50-250 M$": 343,
+    "sin float XBRL": 174,
+    "< 50 M$": 173,
+    ">= 10.000 M$": 83,
+    "float 0 (no cotizaba en la fecha de referencia)": 59
+   },
+   "por_estado_del_emisor": {
+    "deslistada o dada de baja": 1088,
+    "cotiza y presenta informes": 299,
+    "cotiza y presenta informes (con algún Form 25/15: otra clase o cambio de bolsa)": 282,
+    "tiene ticker pero sin informes periódicos recientes": 20,
+    "sin ticker y sin informes recientes (probable baja sin formulario 25/15 en EDGAR)": 4,
+    "presenta informes pero sin ticker en la SEC": 3,
+    "sin informes periódicos en EDGAR (fondo, LP o no obligado)": 1
+   },
+   "tickers_distintos": 622,
+   "top_tickers": {
+    "SOL": 21,
+    "COMM": 16,
+    "EVA": 15,
+    "GNTY": 14,
+    "LGF.B": 13,
+    "MODG": 13,
+    "GEF,GEF.B": 13,
+    "AXDX": 12,
+    "LAZY": 12,
+    "HRT": 12,
+    "PGRE": 12,
+    "FPAY": 11,
+    "DISH": 11,
+    "AXIA3": 11,
+    "SKLZ": 10
+   }
+  },
+  "sin precios: historia insuficiente antes del mail (<22 sesiones)": {
+   "fichas": 609,
+   "por_anio_mail": {
+    "2022": 158,
+    "2024": 109,
+    "2025": 102,
+    "2023": 101,
+    "2026": 86,
+    "2021": 53
+   },
+   "por_sector_sic": {
+    "manufactura": 245,
+    "finanzas, seguros e inmobiliario": 150,
+    "servicios": 97,
+    "transporte y servicios públicos": 33,
+    "comercio minorista": 29,
+    "comercio mayorista": 26,
+    "minería": 14,
+    "sin SIC": 8,
+    "construcción": 6,
+    "varios CIK": 1
+   },
+   "por_float_publicado_xbrl": {
+    "sin float XBRL": 215,
+    "1.000-10.000 M$": 188,
+    "250 M$ - 1.000 M$": 86,
+    "50-250 M$": 44,
+    "< 50 M$": 31,
+    ">= 10.000 M$": 30,
+    "float 0 (no cotizaba en la fecha de referencia)": 15
+   },
+   "por_estado_del_emisor": {
+    "cotiza y presenta informes": 255,
+    "deslistada o dada de baja": 193,
+    "cotiza y presenta informes (con algún Form 25/15: otra clase o cambio de bolsa)": 151,
+    "tiene ticker pero sin informes periódicos recientes": 6,
+    "presenta informes pero sin ticker en la SEC": 3,
+    "varios CIK": 1
+   },
+   "tickers_distintos": 274,
+   "top_tickers": {
+    "TCBI": 74,
+    "SIX": 18,
+    "CAMP": 16,
+    "UUU": 16,
+    "WBD": 13,
+    "LAZR": 11,
+    "WOLF": 11,
+    "DOMO": 9,
+    "RBOT": 8,
+    "BBBY": 7,
+    "HI": 7,
+    "FG": 7,
+    "UTZ": 6,
+    "NA": 5,
+    "OLPX": 5
+   }
+  }
+ }
+}

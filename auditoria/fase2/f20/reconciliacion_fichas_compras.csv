@@ -1,0 +1,9 @@
+grupo_ficha,categoria_precio_compra,compras,fichas_del_grupo
+descartada,coherente,2925,2302
+descartada,incoherente,304,2302
+ok,coherente,9517,7333
+ok,incoherente,151,7333
+sin precios: Yahoo no devolvió precios,sin precio de Yahoo,2336,1697
+sin precios: historia insuficiente antes del mail (<22 sesiones),Yahoo empieza después de la compra,586,609
+sin precios: historia insuficiente antes del mail (<22 sesiones),coherente,476,609
+sin precios: historia insuficiente antes del mail (<22 sesiones),incoherente,85,609
