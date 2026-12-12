@@ -1,0 +1,17 @@
+# Versiones exactas con las que se ejecutaron E0001 y E0002 (Fase 0, 2026-12-12, Python 3.13.18).
+# El entorno completo está en fase0/pip_freeze_local.txt (leído con importlib.metadata del intérprete usado).
+pandas==3.0.5
+numpy==2.5.3
+yfinance==1.8.0
+curl_cffi==0.17.1
+requests==2.32.3
+beautifulsoup4==4.12.3
+soupsieve==2.9.2
+lxml==6.1.3
+python-dateutil==2.9.0.post0
+pytz==2026.6
+peewee==4.5.3
+platformdirs==4.14.10
+protobuf==7.36.1
+websockets==17.4
+pytest==9.1.1
