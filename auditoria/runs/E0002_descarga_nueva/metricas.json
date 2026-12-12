@@ -1,0 +1,70 @@
+{
+ "id": "E0002",
+ "modo": "descarga_nueva",
+ "inicio_utc": "2026-12-12T16:39:54+00:00",
+ "fin_utc": "2026-12-12T16:40:18+00:00",
+ "config": {
+  "strat": "zona_rebote",
+  "w": 0.02,
+  "hold": 21,
+  "regime": "iwm200",
+  "stop": null,
+  "idle": "spy_regime"
+ },
+ "metricas": {
+  "final_declarado_por_stats": 20551.803985216604,
+  "cagr_declarado_por_stats": 0.15508207932795548,
+  "final_real_usd": 20531.007327631945,
+  "patrimonio_primer_dia_usd": 9989.880860288655,
+  "cagr_real_desde_10000": 0.15484805574595306,
+  "max_dd": -0.14008916492533185,
+  "dd_pico": "2021-11-08",
+  "dd_valle": "2023-03-23",
+  "calmar_stats": 1.107024082916155,
+  "vol_anual": 0.13660711979980714,
+  "sharpe_rf0_diario": 1.129150479867389,
+  "sesiones": 1254,
+  "primer_dia": "2021-10-01",
+  "ultimo_dia": "2026-09-30",
+  "anios": 4.996577686516085,
+  "exposicion_media_senales": 0.1851201305506095,
+  "n_compras": 557,
+  "n_cerradas": 537,
+  "n_abiertas_al_final": 20,
+  "n_senales_precalculadas": 2489,
+  "n_senales_zona_en_periodo": 1529,
+  "pnl_cerradas_usd": 4968.367488427893,
+  "pnl_abiertas_usd": -348.0091494503116,
+  "spy_compra_y_mantiene": {
+   "final": 18777.25356294559,
+   "cagr": 0.13439394054500853,
+   "dd": -0.2449637010221758,
+   "calmar": 0.5486279803261229
+  },
+  "spy_con_filtro_iwm200_y_bil": {
+   "final": 16780.956214786507,
+   "cagr": 0.10915984311143112,
+   "dd": -0.10912924368875443,
+   "calmar": 1.0002803961765185
+  }
+ },
+ "comprobaciones": {
+  "codigo_identico_a_git": {
+   "backtest/afinar.py": "1bcdecc514412487b414b2e32af666cd3e9cd850764ed61300edd821e1fcbe04",
+   "backtest/simulate.py": "d7ad8b2d3f2a32251cf4ccf6cd81646475c74c7027304aafca7f4f1563a40359",
+   "scripts/signals.py": "710ba3d0caa0024cf807a9223821567e15e5ca1f9fe00472ba09273231df18c9",
+   "scripts/render_mail.py": "4552ab560d51018057c8176189228148aecfd76a5e3d04b7b842560ea7935fea"
+  },
+  "rama_auditoria_commit": "b69562ae780a4598433685b7be73c4dd793b2d0a",
+  "arbol_sucio": false,
+  "puntuadas_nuevas_sha256": "2c55b2cacfc163b88700ac29bb490430192f42231ae213736f7e0b3180848721",
+  "instrumentacion_curva_identica": true
+ },
+ "entorno": {
+  "python": "3.13.18",
+  "sistema": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3"
+ },
+ "codigo_evaluado_commit": "1ccd51761677775972232b52cdca8c5c820cf431"
+}

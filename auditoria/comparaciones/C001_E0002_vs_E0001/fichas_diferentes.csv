@@ -1,0 +1,5 @@
+mail,ticker,estado_A,estado_B,zona_A,zona_B,estrellas_A,estrellas_B,from_high_A,from_high_B,upside_A,upside_B
+2025-05-07,OGN,ok,sin precios,True,False,3,,-60.476190633465144,,97.1522428737915,
+2025-05-16,OGN,ok,sin precios,True,False,3,,-62.034630679925186,,105.24514322077874,
+2025-11-14,OGN,ok,sin precios,True,False,2,,-55.774810864736324,,106.69291649004293,
+2026-05-08,OGN,ok,sin precios,False,False,1,,-0.8928563192385108,,-14.414412453554915,

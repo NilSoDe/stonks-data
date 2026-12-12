@@ -106,3 +106,20 @@ def test_descarga_rechaza_carpeta_existente(tmp_path):
                        capture_output=True, text=True)
     assert r.returncode != 0 and "ya existe" in r.stderr
     assert (out / "prices.pkl").read_bytes() == b"original"
+
+
+def test_recuperacion_verifica_y_detecta_corrupcion(tmp_path):
+    origen = _datos(tmp_path)
+    man = tmp_path / "m.csv"
+    MF.crear(origen, man)
+    ok = subprocess.run([sys.executable, "-I", str(SCRIPTS / "recuperar_congelado.py"), str(origen), str(tmp_path / "r1"), str(man)],
+                        capture_output=True, text=True)
+    assert ok.returncode == 0 and '"todo_ok": true' in ok.stdout
+    assert (tmp_path / "r1" / "sub" / "b.bin").read_bytes() == b"\x00\x01\x02"
+    (origen / "a.txt").write_text("HOLA")
+    mal = subprocess.run([sys.executable, "-I", str(SCRIPTS / "recuperar_congelado.py"), str(origen), str(tmp_path / "r2"), str(man)],
+                         capture_output=True, text=True)
+    assert mal.returncode == 1 and '"todo_ok": false' in mal.stdout
+    otra = subprocess.run([sys.executable, "-I", str(SCRIPTS / "recuperar_congelado.py"), str(origen), str(tmp_path / "r1"), str(man)],
+                          capture_output=True, text=True)
+    assert otra.returncode != 0 and "ya existe" in otra.stderr

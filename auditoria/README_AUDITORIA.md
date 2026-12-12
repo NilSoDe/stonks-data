@@ -1,0 +1,79 @@
+# Auditoría cuantitativa independiente de Stonks: fase 2
+
+Esta carpeta contiene la auditoría independiente de la estrategia afinada del backtest de Stonks. Vive en la rama
+aislada `auditoria`, creada desde `1ccd51761677775972232b52cdca8c5c820cf431` (último commit de `backtest-5anos`, el estado
+exacto con el que se calculó la estrategia afinada).
+
+**Estado actual: Fase 0 terminada (congelar y reproducir).** La Fase 1 no empieza sin autorización expresa.
+
+## Reglas de aislamiento que se cumplen
+
+- No se modifican `main`, `backtest-5anos`, `backtest-3estrellas` ni ninguna otra rama. Su estado antes de empezar está en
+  `fase0/ramas_antes.csv` y se comprueba de nuevo al cerrar cada fase.
+- No se modifican `scripts/`, `templates/`, el mail diario, sus reglas, sus destinatarios ni los workflows de producción.
+- No se sobrescriben datos históricos ni resultados originales: `backtest/out/` queda intacto (hashes comprobados antes
+  y después en el informe de cierre).
+- No se borran cachés ni ficheros existentes.
+- No se publica ni se imprime ningún secreto. `SEC_CONTACT` no se ha leído en esta fase.
+- No se envían órdenes a ningún broker ni se hace ninguna operación financiera.
+- Cada ejecución tiene un ID único y carpetas propias; nada se reescribe: las correcciones son ejecuciones nuevas.
+
+## Estructura
+
+| Ruta | Qué es |
+| --- | --- |
+| `EXPERIMENT_LOG.csv` | Registro central de ejecuciones. Solo se añaden filas (`scripts/registrar_experimento.py`). |
+| `AUDIT_FINDINGS.md` | Hallazgos, con su evidencia y su estado (demostrado, pendiente, refutado). |
+| `DATA_SOURCES.md` | Fuentes de datos, cómo se obtienen, fechas, límites y condiciones de uso. |
+| `DATA_DICTIONARY.md` | Campos de cada fichero de entrada y de salida. |
+| `requirements-auditoria.txt` | Versiones exactas usadas. Entorno completo en `fase0/pip_freeze_local.txt` y `fase0/entorno.json`. |
+| `fase0/` | Estado de ramas, manifiestos de entradas, copia congelada, discrepancia 20.495 / 20.474 e informe de cierre. |
+| `runs/E0001_original/` | Reproducción exacta con datos congelados. |
+| `runs/E0002_descarga_nueva/` | Reproducción con descarga nueva de precios. |
+| `comparaciones/C001_E0002_vs_E0001/` | Deriva entre las dos reproducciones (solo lectura de ambas). |
+| `scripts/` | Manifiestos, registro, descarga, reproducción y comparación. |
+| `tests/` | Tests de la Fase 0 (`python3 -m pytest auditoria/tests`). |
+
+## Cómo reproducir la Fase 0
+
+Requisitos: Python 3.13 con `requirements-auditoria.txt`, acceso a los ficheros privados del proyecto
+(`/mnt/project-files/auditoria/congelado/`, ver `fase0/COPIA_CONGELADA.md`) y una copia de esta rama.
+
+```bash
+# 1. Verificar la copia congelada
+python3 -I auditoria/scripts/manifest.py verificar <congelado> <congelado>/MANIFEST_CONGELADO.csv
+
+# 2. E0001: reproducción exacta (código extraído del tar de 1ccd517, datos de la copia congelada)
+python3 -I auditoria/scripts/reproducir_original.py congelado <congelado> <trabajo_nuevo> auditoria/runs/<carpeta_nueva> <ID_nuevo>
+
+# 3. E0002: descarga nueva de precios y reproducción con ellos
+python3 -I auditoria/scripts/descargar_precios.py <congelado>/datos/candidatas.json <descarga_nueva>
+python3 -I auditoria/scripts/reproducir_original.py descarga_nueva <congelado> <descarga_nueva> <trabajo_nuevo> auditoria/runs/<carpeta_nueva> <ID_nuevo>
+
+# 4. Comparación (solo lectura de ambas ejecuciones)
+python3 -I auditoria/scripts/comparar_ejecuciones.py <trabajo_A> <resultados_A> <trabajo_B> <resultados_B> auditoria/comparaciones/<carpeta_nueva>
+```
+
+Los scripts se niegan a escribir en carpetas que ya existen y a registrar un ID repetido.
+
+## Diseño de seguridad del futuro workflow de GitHub Actions (no creado en la Fase 0)
+
+`workflow_dispatch` exige que el workflow esté en la rama por defecto, y `main` no se toca. El workflow se creará al
+empezar la Fase 1, con autorización, y cumplirá estas condiciones:
+
+1. **Solo en la rama `auditoria`:** `on: push: branches: [auditoria]` con filtro `paths: auditoria/solicitudes/**`.
+   Sin `schedule`, sin `pull_request`, sin `workflow_run` y sin `repository_dispatch`. Un trabajo comprueba además
+   `github.ref == 'refs/heads/auditoria'` y se detiene si no coincide.
+2. **Permisos mínimos:** `permissions: {}` a nivel de workflow. Solo el trabajo que guarda resultados recibe
+   `contents: write`, y únicamente hace `git push origin HEAD:auditoria`. El checkout usa `persist-credentials: false`
+   en los trabajos que no suben nada.
+3. **Lista cerrada de tareas:** la solicitud es un JSON con un campo `tarea` que se compara contra una lista fija
+   escrita en el propio workflow (por ejemplo `sec_form345`, `sec_submissions`, `xbrl_companyfacts`, `bce_eurusd`).
+   Los parámetros se validan con expresiones regulares estrictas (trimestres `20\d\dq[1-4]`, CIK de 10 dígitos).
+   Ningún valor de la solicitud se interpola en comandos de shell: se pasan como variables de entorno a scripts
+   Python versionados en la rama, que vuelven a validarlos. No hay `eval`, ni `bash -c` con contenido de la solicitud,
+   ni descarga de código.
+4. **Secretos solo donde hacen falta:** `SEC_CONTACT` solo se expone, como variable de entorno, al paso que llama a la
+   SEC. Nunca se imprime. Los pasos que no hablan con la SEC no lo reciben.
+5. **Sin efectos en producción:** acciones de terceros fijadas por SHA, `concurrency` para no solapar ejecuciones,
+   `timeout-minutes` en cada trabajo y commits con `[skip ci]`.

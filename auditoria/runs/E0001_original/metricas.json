@@ -1,0 +1,89 @@
+{
+ "id": "E0001",
+ "modo": "congelado",
+ "inicio_utc": "2026-12-12T16:16:22+00:00",
+ "fin_utc": "2026-12-12T16:16:50+00:00",
+ "config": {
+  "strat": "zona_rebote",
+  "w": 0.02,
+  "hold": 21,
+  "regime": "iwm200",
+  "stop": null,
+  "idle": "spy_regime"
+ },
+ "metricas": {
+  "final_declarado_por_stats": 20494.75256390731,
+  "cagr_declarado_por_stats": 0.1544396292117547,
+  "final_real_usd": 20474.013637452947,
+  "patrimonio_primer_dia_usd": 9989.880860288655,
+  "cagr_real_desde_10000": 0.1542057357923443,
+  "max_dd": -0.14008912782881744,
+  "dd_pico": "2021-11-08",
+  "dd_valle": "2023-03-23",
+  "calmar_stats": 1.1024383662411898,
+  "vol_anual": 0.1366373190349888,
+  "sharpe_rf0_diario": 1.124837244372209,
+  "sesiones": 1254,
+  "primer_dia": "2021-10-01",
+  "ultimo_dia": "2026-09-30",
+  "anios": 4.996577686516085,
+  "exposicion_media_senales": 0.18514912024039967,
+  "n_compras": 557,
+  "n_cerradas": 537,
+  "n_abiertas_al_final": 20,
+  "n_senales_precalculadas": 2492,
+  "n_senales_zona_en_periodo": 1532,
+  "pnl_cerradas_usd": 4915.669049555796,
+  "pnl_abiertas_usd": -347.0430825842879,
+  "spy_compra_y_mantiene": {
+   "final": 18777.2479192942,
+   "cagr": 0.13439387230808864,
+   "dd": -0.24496400799085838,
+   "calmar": 0.5486270142718435
+  },
+  "spy_con_filtro_iwm200_y_bil": {
+   "final": 16780.947048192782,
+   "cagr": 0.10915972185274225,
+   "dd": -0.10912941957068789,
+   "calmar": 1.000277672896764
+  }
+ },
+ "comprobaciones": {
+  "codigo_identico_a_git": {
+   "backtest/afinar.py": "1bcdecc514412487b414b2e32af666cd3e9cd850764ed61300edd821e1fcbe04",
+   "backtest/simulate.py": "d7ad8b2d3f2a32251cf4ccf6cd81646475c74c7027304aafca7f4f1563a40359",
+   "scripts/signals.py": "710ba3d0caa0024cf807a9223821567e15e5ca1f9fe00472ba09273231df18c9",
+   "scripts/render_mail.py": "4552ab560d51018057c8176189228148aecfd76a5e3d04b7b842560ea7935fea"
+  },
+  "rama_auditoria_commit": "b69562ae780a4598433685b7be73c4dd793b2d0a",
+  "arbol_sucio": false,
+  "repuntuacion_identica_a_puntuadas_congelado": true,
+  "instrumentacion_curva_identica": true,
+  "igual_a_afinado_elegidas": {
+   "final": true,
+   "cagr": "True",
+   "dd": true,
+   "calmar": "True",
+   "n": true,
+   "expo_senal": true
+  },
+  "igual_a_fila_afinado_json": {
+   "all_final": true,
+   "all_dd": true,
+   "all_n": true
+  },
+  "valores_declarados": {
+   "final": 20494.75256390731,
+   "cagr": 0.1544396292117547,
+   "dd": -0.14008912782881744,
+   "n": 557
+  }
+ },
+ "entorno": {
+  "python": "3.13.18",
+  "sistema": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3"
+ },
+ "codigo_evaluado_commit": "1ccd51761677775972232b52cdca8c5c820cf431"
+}

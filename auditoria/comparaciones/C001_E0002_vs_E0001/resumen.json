@@ -1,0 +1,148 @@
+{
+ "tickers": 3277,
+ "vacios_A": 622,
+ "vacios_B": 627,
+ "vacios_solo_A": 0,
+ "vacios_solo_B": 5,
+ "con_datos_en_ambas": 2650,
+ "tickers_con_fechas_distintas": 1,
+ "tickers_splits_distintos": 0,
+ "tickers_dif_Close_mayor_1e-09": 1,
+ "tickers_dif_Close_mayor_0.001": 1,
+ "tickers_dif_Close_mayor_0.01": 0,
+ "tickers_dif_Close_mayor_0.1": 0,
+ "tickers_dif_Adj Close_mayor_1e-09": 1127,
+ "tickers_dif_Adj Close_mayor_0.001": 29,
+ "tickers_dif_Adj Close_mayor_0.01": 11,
+ "tickers_dif_Adj Close_mayor_0.1": 0,
+ "fichas_A": 11941,
+ "fichas_B": 11941,
+ "ok_A": 7333,
+ "ok_B": 7329,
+ "zona_A": 1532,
+ "zona_B": 1529,
+ "fichas_con_diferencias": 4,
+ "operaciones_A": 557,
+ "operaciones_B": 557,
+ "operaciones_solo_A": 1,
+ "operaciones_solo_B": 1,
+ "operaciones_comunes_distintas": 555,
+ "max_dif_diaria_patrimonio_usd": 59.37799329545669,
+ "metricas": {
+  "final_declarado_por_stats": {
+   "A": 20494.75256390731,
+   "B": 20551.803985216604,
+   "dif": 57.0514213092938
+  },
+  "cagr_declarado_por_stats": {
+   "A": 0.1544396292117547,
+   "B": 0.15508207932795548,
+   "dif": 0.0006424501162007878
+  },
+  "final_real_usd": {
+   "A": 20474.013637452947,
+   "B": 20531.007327631945,
+   "dif": 56.993690178998804
+  },
+  "patrimonio_primer_dia_usd": {
+   "A": 9989.880860288655,
+   "B": 9989.880860288655,
+   "dif": 0.0
+  },
+  "cagr_real_desde_10000": {
+   "A": 0.1542057357923443,
+   "B": 0.15484805574595306,
+   "dif": 0.0006423199536087498
+  },
+  "max_dd": {
+   "A": -0.14008912782881744,
+   "B": -0.14008916492533185,
+   "dif": -3.7096514415857484e-08
+  },
+  "dd_pico": {
+   "A": "2021-11-08",
+   "B": "2021-11-08",
+   "dif": null
+  },
+  "dd_valle": {
+   "A": "2023-03-23",
+   "B": "2023-03-23",
+   "dif": null
+  },
+  "calmar_stats": {
+   "A": 1.1024383662411898,
+   "B": 1.107024082916155,
+   "dif": 0.004585716674965212
+  },
+  "vol_anual": {
+   "A": 0.1366373190349888,
+   "B": 0.13660711979980714,
+   "dif": -3.0199235181660455e-05
+  },
+  "sharpe_rf0_diario": {
+   "A": 1.124837244372209,
+   "B": 1.129150479867389,
+   "dif": 0.0043132354951800345
+  },
+  "sesiones": {
+   "A": 1254,
+   "B": 1254,
+   "dif": 0
+  },
+  "primer_dia": {
+   "A": "2021-10-01",
+   "B": "2021-10-01",
+   "dif": null
+  },
+  "ultimo_dia": {
+   "A": "2026-09-30",
+   "B": "2026-09-30",
+   "dif": null
+  },
+  "anios": {
+   "A": 4.996577686516085,
+   "B": 4.996577686516085,
+   "dif": 0.0
+  },
+  "exposicion_media_senales": {
+   "A": 0.18514912024039967,
+   "B": 0.1851201305506095,
+   "dif": -2.8989689790176465e-05
+  },
+  "n_compras": {
+   "A": 557,
+   "B": 557,
+   "dif": 0
+  },
+  "n_cerradas": {
+   "A": 537,
+   "B": 537,
+   "dif": 0
+  },
+  "n_abiertas_al_final": {
+   "A": 20,
+   "B": 20,
+   "dif": 0
+  },
+  "n_senales_precalculadas": {
+   "A": 2492,
+   "B": 2489,
+   "dif": -3
+  },
+  "n_senales_zona_en_periodo": {
+   "A": 1532,
+   "B": 1529,
+   "dif": -3
+  },
+  "pnl_cerradas_usd": {
+   "A": 4915.669049555796,
+   "B": 4968.367488427893,
+   "dif": 52.69843887209663
+  },
+  "pnl_abiertas_usd": {
+   "A": -347.0430825842879,
+   "B": -348.0091494503116,
+   "dif": -0.9660668660237093
+  }
+ }
+}
