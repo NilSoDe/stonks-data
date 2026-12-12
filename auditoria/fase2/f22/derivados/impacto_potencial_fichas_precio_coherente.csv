@@ -1,0 +1,20 @@
+mail,ticker,lineas,importe_derivados_usd,titulos,ya_pasa_v1,pasaria_nueva_v1_cota_superior,ya_pasa_v3,pasaria_nueva_v3_cota_superior
+2022-03-15,SBGI,1,15491196.0,Class B Common Stock,False,True,False,True
+2022-07-13,SBGI,4,124740000.0,Class B Common Stock,False,True,False,True
+2023-02-17,ROAD,1,15660.0,Class B Common Stock,False,False,False,False
+2023-03-22,BRK.A,1,24599299.45,Class A Common Stock,False,True,False,True
+2023-05-01,MCOM,1,92407.92,Common Stock Warranrts,False,False,False,False
+2023-05-16,JXN,1,114046.59,Depositary Shares,False,True,False,True
+2025-12-12,ROAD,1,230000.0,Class B Common Stock,False,True,False,True
+2025-12-15,IIIV,1,184975.0,Common Units,False,True,False,True
+2026-01-05,ABTC,2,64957774.0,Class B Common Stock,False,True,False,True
+2026-03-06,BRK.A,18,15308372.29,Class A Common Stock,False,True,False,True
+2026-03-24,AERO,3,442320.96,American Depositary Shares,False,True,False,True
+2026-04-15,AERO,1,8552.32,American Depositary Shares,False,False,False,False
+2026-05-01,IPX,2,241482.3,American Depository Shares; American Depository Shares (ADS),True,False,True,False
+2026-05-06,BIP,1,74840.0,Class A Exchangeable Subordinate Voting Shares,False,False,False,False
+2026-07-14,IPX,2,150573.0,American Depository Shares (ADS),True,False,True,False
+2026-07-16,IPX,1,99996.0,American Depository Shares (ADS),False,False,False,False
+2026-07-30,AERO,1,99990.0,American Depositary Shares,False,False,False,False
+2026-08-05,AERO,1,121891.0,American Depositary Shares,False,True,False,True
+2026-09-29,MSC,2,978250.0,American Depositary Shares,False,True,False,True

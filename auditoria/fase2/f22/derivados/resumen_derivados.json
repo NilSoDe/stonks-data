@@ -1,0 +1,47 @@
+{
+ "formularios": 1848,
+ "formularios_tambien_en_S0001": 0,
+ "tipos_formulario": {
+  "4": 1780,
+  "4/A": 57,
+  "5": 11
+ },
+ "lineas_P": 3129,
+ "lineas_P_en_mails_del_periodo": 2991,
+ "ciks_emisor": 544,
+ "simbolos": 557,
+ "declarantes": 1428,
+ "familia_derivado": {
+  "warrant o derecho (derivado)": 1535,
+  "otro derivado": 1494,
+  "opción (derivado)": 100
+ },
+ "familia_como_no_derivado": {
+  "warrant o derecho": 1530,
+  "preferente": 450,
+  "deuda": 359,
+  "incierta: título no reconocido": 289,
+  "incierta: compensación": 172,
+  "ordinaria": 137,
+  "ADS/ADR": 103,
+  "unidad": 43,
+  "participación cotizada (LP/trust)": 34,
+  "incierta: restringida": 12
+ },
+ "lineas_titulo_de_accion": 274,
+ "lineas_titulo_de_accion_cargo_califica": 160,
+ "importe_lineas_titulo_de_accion_usd": 831348529.94,
+ "pares_mail_ticker_potenciales": 46,
+ "fichas_nuevas_v1_cota_superior": 30,
+ "fichas_nuevas_v3_cota_superior": 30,
+ "fichas_que_ya_pasan_v3_y_tendrian_mas_importe": 3,
+ "efecto_en_versiones": "ninguno por regla: v1 (original) y v2-v4 solo leen no derivados; el impacto potencial es una sensibilidad de cota superior",
+ "refinado_con_precio": {
+  "criterio": "precio del Form 4 entre 0,80 y 1,25 veces el cierre nominal del símbolo declarado en la fecha",
+  "lineas_titulo_de_accion_cargo_califica_con_precio_coherente": 45,
+  "pares_mail_ticker": 19,
+  "fichas_nuevas_v1": 11,
+  "fichas_nuevas_v3": 11,
+  "fichas_v3_con_mas_importe": 2
+ }
+}

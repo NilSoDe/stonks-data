@@ -1,0 +1,9 @@
+mail,ticker,causa_F21,pasa_v3_inciertas,pasa_v3_con_clases_resueltas,lineas_de_clase,resoluciones,motivos
+2021-11-08,EVER,caso G: otra clase o clase incierta,True,True,1,ordinaria de la clase cotizada (1),solo EVER es coherente con el precio (única clase con precio)
+2021-12-08,EVER,caso G: otra clase o clase incierta,True,True,4,ordinaria de la clase cotizada (4),solo EVER es coherente con el precio (única clase con precio)
+2024-09-06,TDUP,caso G: otra clase o clase incierta,True,True,1,ordinaria de la clase cotizada (1),solo TDUP es coherente con el precio (única clase con precio)
+2025-08-20,STRZ,caso G: otra clase o clase incierta,True,True,1,ordinaria de la clase cotizada (1),solo STRZ es coherente con el precio (única clase con precio)
+2025-11-20,STRZ,caso G: otra clase o clase incierta,True,True,2,ordinaria de la clase cotizada (2),solo STRZ es coherente con el precio (única clase con precio)
+2026-02-26,STEP,caso G: otra clase o clase incierta,True,True,3,ordinaria de la clase cotizada (3),solo STEP es coherente con el precio (única clase con precio)
+2026-06-05,GLIBK,caso G: otra clase o clase incierta,True,False,4,sigue incierta (4),"varias clases coherentes con el precio (GLIBA, GLIBK) y la letra no decide"
+2026-06-12,STEP,caso G: otra clase o clase incierta,True,True,2,ordinaria de la clase cotizada (2),solo STEP es coherente con el precio (única clase con precio)

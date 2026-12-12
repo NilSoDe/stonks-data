@@ -1,0 +1,16 @@
+{
+ "cambios_de_categoria": {
+  "incierta: ordinaria sin clase en emisor con varias clases -> ordinaria de la clase cotizada": 145,
+  "incierta: ordinaria sin clase en emisor con varias clases -> ordinaria de otra clase": 32,
+  "incierta: varias clases sin sufijo en el símbolo (se verifica con precios en F2.2) -> ordinaria de la clase cotizada": 723,
+  "incierta: varias clases sin sufijo en el símbolo (se verifica con precios en F2.2) -> ordinaria de otra clase": 154,
+  "ordinaria de otra clase -> ordinaria de la clase cotizada": 8
+ },
+ "fichas_pasan_v3_F21": 12132,
+ "fichas_pasan_v3_inciertas_F21": 12289,
+ "fichas_pasan_v3c": 12233,
+ "entran_respecto_a_v3": 101,
+ "salen_respecto_a_v3": 0,
+ "E0001_que_dejaban_de_pasar_por_clase_y_vuelven": 7,
+ "E0001_reconciliadas": 8
+}

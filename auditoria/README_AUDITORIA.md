@@ -83,3 +83,13 @@ obtiene con `git clone` del repositorio público, y la lista cerrada vive en `sc
    SEC. Nunca se imprime. Los pasos que no hablan con la SEC no lo reciben.
 5. **Sin efectos en producción:** acciones de terceros fijadas por SHA, `concurrency` para no solapar ejecuciones,
    `timeout-minutes` en cada trabajo y commits con `[skip ci]`.
+
+## Workflow de fuentes externas (`.github/workflows/auditoria_externos.yml`, creado en F2.2)
+
+Decisión D12: las fuentes públicas que no son la SEC van en un workflow separado. Se dispara solo con un push a
+`auditoria` que añade exactamente un `auditoria/solicitudes_externas/X####.json`; no recibe ningún secreto; la lista
+cerrada (`scripts/externos.py`) tiene una tarea, `ecb_eurusd`, sin parámetros, y el cliente solo habla con
+`data-api.ecb.europa.eu` y `www.ecb.europa.eu`. Mismas reglas que el workflow de la SEC: permisos mínimos, código
+obtenido con `git clone`, carpeta de salida nueva (`auditoria/datos_externos/X####/`) y commit con `[skip ci]`.
+
+Las tareas de la SEC añadidas en F2.2 (`sec_form345_derivados`, `sec_eventos`) usan el workflow de la SEC existente.

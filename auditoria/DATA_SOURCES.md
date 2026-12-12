@@ -49,6 +49,15 @@ su estado HTTP, tamaño y SHA-256.
 | S0001 | `www.sec.gov/files/structureddata/.../<q>_form345.zip` (y la ruta nueva desde 2026q2) | 37 zips (2017q3 a 2026q3): índice de todos los formularios y detalle completo de los 147.155 con compras P | 12/12/2026 17:10 UTC, run 49002011009 |
 | S0002 | `data.sec.gov/submissions/CIK##########.json` (+ páginas antiguas) y `www.sec.gov/files/company_tickers(_exchange).json` | Entidad, nombres anteriores, hora de aceptación, formularios de baja e informes periódicos de 5.842 emisores; tabla ticker-CIK actual | 12/12/2026 17:12 UTC, run 49002287798 |
 | S0003 | `data.sec.gov/api/xbrl/companyfacts/CIK##########.json` | `dei:EntityCommonStockSharesOutstanding`, `dei:EntityPublicFloat` y `us-gaap:CommonStockSharesOutstanding` con fecha de referencia, de presentación y accession | 12/12/2026 17:32 UTC, run 49002314860 |
+| S0004 | Los mismos zips Form 345 que S0001, 2021q3 a 2026q3 | Formularios cuyas compras P están solo en derivados (1.848), con todas sus tablas, y lista de formularios con P en derivados (F2.2, hallazgo F2-11) | 12/12/2026 21:21 UTC, run 49027781944 |
+| S0005 | `data.sec.gov/submissions/CIK##########.json` (+ páginas antiguas) | Eventos desde 2015 de 5.869 CIK (emisores con compras y 27 dueños actuales de sus símbolos): fusiones, ofertas, 8-A, bajas, salidas a bolsa, 8-K 1.03/2.01/3.01/3.03/5.01/5.03 | 12/12/2026 21:42 UTC, run 49027845109 |
+
+## Usadas en F2.2 fuera de la SEC
+
+| Solicitud | Fuente | Qué se guardó | Ejecución |
+| --- | --- | --- | --- |
+| X0001 (workflow `auditoria_externos.yml`, sin secretos) | API SDMX del BCE (`EXR/D.USD.EUR.SP00.A`) y `eurofxref-hist.zip` | Tipo de referencia USD por EUR, 1999-01-04 a 2026-12-11 (7.156 días), en bruto y en tabla con fecha de referencia y fecha de publicación según la regla del BCE (16:00 CET; la API no da la hora real de cada dato). Las dos fuentes coinciden en todos los días | 12/12/2026 21:22 UTC, run 49027848769 |
+| Descarga local privada | Yahoo Finance, endpoint chart v8 (`period1=0`, diario, dividendos, splits) | 8.563 símbolos (5.933 con serie) el 12/12/2026 21:24-21:50 UTC, y un reintento de 265 respuestas truncadas. Los precios NO están en el repositorio público: copia en la carpeta privada del proyecto y hashes en `fase2/f22/precios/MANIFEST_PRECIOS_F22.csv` | local, `scripts/fase2/f22_precios_descarga.py` |
 
 Límites conocidos:
 

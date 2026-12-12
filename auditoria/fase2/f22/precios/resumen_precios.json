@@ -1,0 +1,64 @@
+{
+ "simbolos_pedidos": 8563,
+ "con_serie": 5933,
+ "sin_serie": 2630,
+ "splits": 6468,
+ "splits_verificados": 6292,
+ "splits_no_verificados": 131,
+ "dividendos": 213705,
+ "saltos_sin_split": 6449,
+ "fichas": 12597,
+ "estado_fichas_v1": {
+  "válida con el símbolo declarado": 9557,
+  "sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta": 836,
+  "recuperada con otro símbolo del mismo CIK": 724,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 203,
+  "sin datos en Yahoo para ningún símbolo del CIK: quiebra": 191,
+  "identidad dudosa: precios incoherentes": 146,
+  "identidad dudosa: solo coherente en banda amplia": 75,
+  "serie empieza después del mail: salida a bolsa reciente (evidencia SEC)": 68,
+  "sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada": 65,
+  "cubierta sin poder verificar identidad por precio": 35,
+  "serie de otro emisor (símbolo reutilizado)": 33,
+  "sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado": 7,
+  "hueco de cotización en la fecha del mail": 1
+ },
+ "estado_fichas_v3": {
+  "válida con el símbolo declarado": 9651,
+  "sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta": 969,
+  "recuperada con otro símbolo del mismo CIK": 723,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 203,
+  "sin datos en Yahoo para ningún símbolo del CIK: quiebra": 194,
+  "identidad dudosa: precios incoherentes": 146,
+  "serie empieza después del mail: salida a bolsa reciente (evidencia SEC)": 70,
+  "identidad dudosa: solo coherente en banda amplia": 69,
+  "sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada": 61,
+  "serie de otro emisor (símbolo reutilizado)": 33,
+  "sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado": 7,
+  "cubierta sin poder verificar identidad por precio": 5,
+  "hueco de cotización en la fecha del mail": 1
+ },
+ "estado_de_las_2098": {
+  "sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta": 836,
+  "recuperada con otro símbolo del mismo CIK": 716,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 193,
+  "sin datos en Yahoo para ningún símbolo del CIK: quiebra": 191,
+  "serie empieza después del mail: salida a bolsa reciente (evidencia SEC)": 67,
+  "sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada": 65,
+  "válida con el símbolo declarado": 18,
+  "sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado": 7,
+  "cubierta sin poder verificar identidad por precio": 5
+ },
+ "estado_E0001": {
+  "válida con el símbolo declarado": 546,
+  "identidad dudosa: precios incoherentes": 5,
+  "identidad dudosa: solo coherente en banda amplia": 5,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 1
+ },
+ "lineas_clase_evaluadas": 3292,
+ "resolucion_clases": {
+  "sigue incierta": 2074,
+  "ordinaria de la clase cotizada": 876,
+  "ordinaria de otra clase cotizada": 342
+ }
+}
