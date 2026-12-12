@@ -1,0 +1,17 @@
+{
+ "ciks_pedidos": 5842,
+ "ciks_con_xbrl": 5671,
+ "ciks_sin_xbrl_404": 171,
+ "ciks_error": 0,
+ "hechos": 570169,
+ "peticiones_http": 5842,
+ "id": "S0003",
+ "tarea": "xbrl_companyfacts",
+ "parametros": {
+  "origen": "S0001",
+  "desde": "2021-09-01",
+  "hasta": "2026-09-30"
+ },
+ "inicio_utc": "2026-12-12T17:32:24+00:00",
+ "fin_utc": "2026-12-12T18:03:43+00:00"
+}
