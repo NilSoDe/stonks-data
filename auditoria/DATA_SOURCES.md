@@ -38,14 +38,33 @@ Presupuesto para datos externos: 0 EUR. Solo fuentes públicas y gratuitas. Sin 
   (`scripts/descargar_precios.py`). Fecha y detalle en `runs/E0002_descarga_nueva/` y en la copia de la descarga en
   `/mnt/project-files/auditoria/E0002/`.
 
+## Usadas en la Fase 1 (descargadas por el workflow `auditoria.yml`)
+
+Todas con el User-Agent `Stonks auditoria <contacto del secreto SEC_CONTACT>` (el contacto no se imprime), un máximo
+de 6 peticiones por segundo (la SEC permite 10) y reintentos ante 403, 429 y 5xx. Cada respuesta queda registrada con
+su estado HTTP, tamaño y SHA-256.
+
+| Solicitud | Fuente | Qué se guardó | Ejecución |
+| --- | --- | --- | --- |
+| S0001 | `www.sec.gov/files/structureddata/.../<q>_form345.zip` (y la ruta nueva desde 2026q2) | 37 zips (2017q3 a 2026q3): índice de todos los formularios y detalle completo de los 147.155 con compras P | 12/12/2026 17:10 UTC, run 49002011009 |
+| S0002 | `data.sec.gov/submissions/CIK##########.json` (+ páginas antiguas) y `www.sec.gov/files/company_tickers(_exchange).json` | Entidad, nombres anteriores, hora de aceptación, formularios de baja e informes periódicos de 5.842 emisores; tabla ticker-CIK actual | 12/12/2026 17:12 UTC, run 49002287798 |
+| S0003 | `data.sec.gov/api/xbrl/companyfacts/CIK##########.json` | `dei:EntityCommonStockSharesOutstanding`, `dei:EntityPublicFloat` y `us-gaap:CommonStockSharesOutstanding` con fecha de referencia, de presentación y accession | 12/12/2026 17:32 UTC, run 49002314860 |
+
+Límites conocidos:
+
+- `acceptanceDateTime` de EDGAR está en UTC (comprobado: los Form 4 se concentran a las 20-21 UTC, las 16-17 de Nueva
+  York, y ninguno pasa de las 03:00 UTC).
+- `companyfacts` solo contiene hechos sin dimensiones: en empresas con varias clases el dato por clase puede faltar.
+- `EntityPublicFloat` es el valor en USD de las acciones en manos de no afiliados al cierre del segundo trimestre
+  fiscal, publicado una vez al año en el 10-K. No es un número de acciones ni un dato diario.
+- La tabla ticker-CIK es la de hoy: sirve para detectar tickers reutilizados, no da el histórico.
+
 ## Previstas para fases siguientes (no usadas todavía)
 
 | Fuente | Para qué | Fase |
 | --- | --- | --- |
-| EDGAR submissions (`data.sec.gov/submissions/CIK##########.json`) | Hora de aceptación, tickers históricos, nombres anteriores, Form 25 | 1 y 2 |
-| XBRL companyfacts (`data.sec.gov/api/xbrl/companyfacts/`) | `dei:EntityCommonStockSharesOutstanding` y `dei:EntityPublicFloat` con fecha de referencia y de publicación | 1 |
 | BCE, tipo de cambio de referencia EUR/USD | Conversión a EUR | 4 |
 | FRED, letras del Tesoro a 3 meses (DTB3) | Tipo sin riesgo para Sharpe y Sortino | 6 |
 
-`data.sec.gov`, el BCE y FRED no están permitidos en la red de esta sesión: se descargarán con el workflow de la rama
-`auditoria`, cuando se cree con autorización.
+El BCE y FRED no están en la red de esta sesión ni en la lista cerrada del workflow: añadirlos exigirá una tarea nueva
+y tu autorización.

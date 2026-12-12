@@ -1,10 +1,18 @@
 {
  "operaciones": 557,
  "pnl_total_registrado": 4568.63,
- "operaciones_con_alguna_alerta": 23,
- "pnl_operaciones_con_alerta": 303.53,
- "pnl_operaciones_sin_alerta": 4265.1,
+ "operaciones_con_alguna_alerta": 83,
+ "pnl_operaciones_con_alerta": -300.67,
+ "pnl_operaciones_sin_alerta": 4869.29,
  "por_alerta": {
+  "capitalización original >= 50 M$ pero estimada con XBRL < 50 M$": {
+   "operaciones": 7,
+   "pnl": -308.47
+  },
+  "capitalización original fuera de x2 de la estimada con XBRL": {
+   "operaciones": 43,
+   "pnl": -519.24
+  },
   "compra contada dos veces en la ficha": {
    "operaciones": 6,
    "pnl": -34.65
@@ -12,6 +20,10 @@
   "compra de una clase no ordinaria": {
    "operaciones": 5,
    "pnl": 284.87
+  },
+  "float actual >= 50 % pero estimado con XBRL < 50 %": {
+   "operaciones": 22,
+   "pnl": 39.99
   },
   "incluye una enmienda (4/A)": {
    "operaciones": 6,
@@ -21,10 +33,17 @@
    "operaciones": 5,
    "pnl": 316.77
   },
-  "ticker de otro CIK hoy": {
+  "ticker de otro CIK hoy con precio coherente (probable reorganización)": {
    "operaciones": 2,
    "pnl": -5.31
   }
  },
- "nota": "El P&L es el registrado por el motor original con los datos originales (incluida la caché de Yahoo). Si la serie de precios es de otra empresa, ese P&L tampoco es real; no se recalcula aquí."
+ "nota": "El P&L es el registrado por el motor original con los datos originales (incluida la caché de Yahoo). Si la serie de precios es de otra empresa, ese P&L tampoco es real; no se recalcula aquí.",
+ "fichas_ticker_de_otro_cik_con_precios_por_coherencia_y_estado": {
+  "precio coherente / descartada": 2,
+  "precio coherente / ok": 35,
+  "precio coherente / sin precios": 1,
+  "precio incoherente / descartada": 22,
+  "precio incoherente / ok": 18
+ }
 }

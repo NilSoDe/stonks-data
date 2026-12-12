@@ -90,6 +90,8 @@ def main(o345, osub):
             "nombres_anteriores": " | ".join(f"{n['name']} ({n['from'][:10]} a {n['to'][:10]})" for n in nombres.get(c, [])),
             "primera_baja_cotizacion": min((x["fecha"] for x in bajas if x["tipo"] == "baja de cotización"), default=""),
             "primera_baja_registro": min((x["fecha"] for x in bajas if x["tipo"] == "baja de registro"), default=""),
+            "ultima_baja_cotizacion": max((x["fecha"] for x in bajas if x["tipo"] == "baja de cotización"), default=""),
+            "ultima_baja_registro": max((x["fecha"] for x in bajas if x["tipo"] == "baja de registro"), default=""),
             "en_fichas": c in ciks_fichas, "tickers_en_fichas": ";".join(sorted(t for t, v in tick_cik.items() if c in v)),
             "edgar_descargado": c in ent})
     ult_periodico = {}
@@ -173,7 +175,7 @@ def main(o345, osub):
            "tickers_sin_precios_backtest": len(sin_precio), "fichas_sin_precios_backtest": sum(fichas_sin_precio.values())}
     # ¿cuántos tickers sin precios tienen explicación en los datos de la SEC?
     expl = Counter()
-    for t in sin_precio:
+    for t in sorted(sin_precio):
         cs = tick_cik.get(t, set())
         tags = []
         if not cs:
@@ -187,8 +189,11 @@ def main(o345, osub):
         elif cs and simbolo(t) not in set().union(*(sec_map.get(c, set()) for c in cs)):
             tags.append("ticker cambiado")
         expl[" + ".join(tags) or "sin explicación en la SEC"] += 1
-    res["tickers_sin_precios_por_explicacion"] = dict(expl.most_common())
+    res["tickers_sin_precios_por_explicacion"] = dict(sorted(expl.items(), key=lambda kv: (-kv[1], kv[0])))
     res["estado_probable_ciks_fichas"] = dict(Counter(f_["estado_probable"] for f_ in filas if f_["en_fichas"]))
+    res["deslistadas_fichas_por_anio_ultima_baja"] = dict(sorted(Counter(
+        max(f_["ultima_baja_cotizacion"], f_["ultima_baja_registro"])[:4] for f_ in filas
+        if f_["en_fichas"] and f_["estado_probable"] == "deslistada o dada de baja").items()))
     # tickers sin precios que la SEC no explica: ¿había historia suficiente (22 sesiones) en Yahoo antes del mail?
     sin_expl = []
     for o in sc:

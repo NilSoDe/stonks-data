@@ -23,11 +23,15 @@ def leer(ruta):
 def main():
     ops = leer(REPO / "auditoria" / "runs" / "E0001_original" / "operaciones.csv")
     alertas = defaultdict(set)
+    incoherentes = set()
     for r in leer(FASE1 / "coherencia" / "fichas_coherencia_precio.csv"):
         if r["compras_comparables"] != "0" and r["compras_incoherentes"] == r["compras_comparables"]:
             alertas[(r["mail"], r["ticker"])].add("precio del Form 4 incoherente con Yahoo")
+            incoherentes.add((r["mail"], r["ticker"]))
     for r in leer(FASE1 / "identidad" / "fichas_ticker_de_otro_cik_hoy.csv"):
-        alertas[(r["mail"], r["ticker"])].add("ticker de otro CIK hoy")
+        k = (r["mail"], r["ticker"])
+        alertas[k].add("ticker de otro CIK hoy y precio incoherente (probable serie de otra empresa)" if k in incoherentes
+                       else "ticker de otro CIK hoy con precio coherente (probable reorganización)")
     for r in leer(FASE1 / "comparacion" / "compras_fichas_vs_form4.csv"):
         k = (r["mail"], r["ticker"])
         if r["clase_no_ordinaria"] == "True":
@@ -43,6 +47,8 @@ def main():
         a, b = num(r.get("cap_original")), num(r.get("cap_estimada_xbrl"))
         if a and b and not 0.5 <= a / b <= 2:
             alertas[k].add("capitalización original fuera de x2 de la estimada con XBRL")
+        if a and b and a >= 5e7 > b:
+            alertas[k].add("capitalización original >= 50 M$ pero estimada con XBRL < 50 M$")
         fo, fe = num(r.get("float_pct_original")), num(r.get("float_pct_estimado_xbrl"))
         if fo is not None and fe is not None and fo >= 50 > fe:
             alertas[k].add("float actual >= 50 % pero estimado con XBRL < 50 %")
@@ -64,6 +70,14 @@ def main():
            "por_alerta": {a: {"operaciones": len(v), "pnl": pnl(v)} for a, v in sorted(por.items())},
            "nota": "El P&L es el registrado por el motor original con los datos originales (incluida la caché de Yahoo). "
                    "Si la serie de precios es de otra empresa, ese P&L tampoco es real; no se recalcula aquí."}
+    # todas las fichas (no solo las operadas) con ticker que hoy es de otro CIK, según la coherencia del precio
+    estado = {(r["mail"], r["ticker"]): r["estado_original"] for r in leer(FASE1 / "coherencia" / "fichas_coherencia_precio.csv")}
+    reuso = Counter()
+    for r in leer(FASE1 / "identidad" / "fichas_ticker_de_otro_cik_hoy.csv"):
+        if r["habia_precios_en_la_fecha"] == "True":
+            k = (r["mail"], r["ticker"])
+            reuso[("precio incoherente" if k in incoherentes else "precio coherente") + " / " + estado.get(k, "")] += 1
+    res["fichas_ticker_de_otro_cik_con_precios_por_coherencia_y_estado"] = dict(sorted(reuso.items()))
     escribir_json(FASE1 / "alertas" / "resumen_alertas_operaciones.json", res)
     print(json.dumps(res, indent=1, ensure_ascii=False))
 

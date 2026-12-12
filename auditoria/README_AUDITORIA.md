@@ -4,7 +4,8 @@ Esta carpeta contiene la auditoría independiente de la estrategia afinada del b
 aislada `auditoria`, creada desde `1ccd51761677775972232b52cdca8c5c820cf431` (último commit de `backtest-5anos`, el estado
 exacto con el que se calculó la estrategia afinada).
 
-**Estado actual: Fase 0 terminada (congelar y reproducir).** La Fase 1 no empieza sin autorización expresa.
+**Estado actual: Fase 1 terminada (reconstrucción y validación de datos), informe en `fase1/INFORME_FASE1.md`.** La
+Fase 2 no empieza sin autorización expresa.
 
 ## Reglas de aislamiento que se cumplen
 
@@ -14,7 +15,7 @@ exacto con el que se calculó la estrategia afinada).
 - No se sobrescriben datos históricos ni resultados originales: `backtest/out/` queda intacto (hashes comprobados antes
   y después en el informe de cierre).
 - No se borran cachés ni ficheros existentes.
-- No se publica ni se imprime ningún secreto. `SEC_CONTACT` no se ha leído en esta fase.
+- No se publica ni se imprime ningún secreto. `SEC_CONTACT` solo lo recibe el paso del workflow que habla con la SEC.
 - No se envían órdenes a ningún broker ni se hace ninguna operación financiera.
 - Cada ejecución tiene un ID único y carpetas propias; nada se reescribe: las correcciones son ejecuciones nuevas.
 
@@ -27,7 +28,11 @@ exacto con el que se calculó la estrategia afinada).
 | `DATA_SOURCES.md` | Fuentes de datos, cómo se obtienen, fechas, límites y condiciones de uso. |
 | `DATA_DICTIONARY.md` | Campos de cada fichero de entrada y de salida. |
 | `requirements-auditoria.txt` | Versiones exactas usadas. Entorno completo en `fase0/pip_freeze_local.txt` y `fase0/entorno.json`. |
-| `fase0/` | Estado de ramas, manifiestos de entradas, copia congelada, discrepancia 20.495 / 20.474 e informe de cierre. |
+| `fase0/` | Estado de ramas, manifiestos de entradas, copia congelada, discrepancias 20.495 / 20.474 y 20.551 / 20.531 e informe de cierre. |
+| `solicitudes/` | Solicitudes de datos al workflow (`S####.json`, una por push, nunca se modifican). |
+| `datos_fase1/` | Datos públicos de la SEC descargados por cada solicitud, sin modificar después. |
+| `fase1/` | Plan, análisis derivados (Form 4, comparación con las fichas, identidad, coherencia, XBRL, alertas) e informe. |
+| `scripts/solicitud.py`, `scripts/tareas/`, `scripts/fase1/` | Validador del workflow, tareas de descarga de la lista cerrada y análisis locales. |
 | `runs/E0001_original/` | Reproducción exacta con datos congelados. |
 | `runs/E0002_descarga_nueva/` | Reproducción con descarga nueva de precios. |
 | `comparaciones/C001_E0002_vs_E0001/` | Deriva entre las dos reproducciones (solo lectura de ambas). |
@@ -56,10 +61,11 @@ python3 -I auditoria/scripts/comparar_ejecuciones.py <trabajo_A> <resultados_A> 
 
 Los scripts se niegan a escribir en carpetas que ya existen y a registrar un ID repetido.
 
-## Diseño de seguridad del futuro workflow de GitHub Actions (no creado en la Fase 0)
+## Diseño de seguridad del workflow de GitHub Actions (`.github/workflows/auditoria.yml`, creado en la Fase 1)
 
-`workflow_dispatch` exige que el workflow esté en la rama por defecto, y `main` no se toca. El workflow se creará al
-empezar la Fase 1, con autorización, y cumplirá estas condiciones:
+`workflow_dispatch` exige que el workflow esté en la rama por defecto, y `main` no se toca. El workflow se creó al
+empezar la Fase 1 y cumple estas condiciones (la implementación final no usa ninguna acción de terceros: el código se
+obtiene con `git clone` del repositorio público, y la lista cerrada vive en `scripts/solicitud.py`):
 
 1. **Solo en la rama `auditoria`:** `on: push: branches: [auditoria]` con filtro `paths: auditoria/solicitudes/**`.
    Sin `schedule`, sin `pull_request`, sin `workflow_run` y sin `repository_dispatch`. Un trabajo comprueba además

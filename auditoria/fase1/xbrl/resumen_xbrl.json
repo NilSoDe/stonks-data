@@ -1,0 +1,79 @@
+{
+ "fichas": 11941,
+ "fichas_con_un_cik": 11940,
+ "hechos_xbrl_sin_hora_de_aceptacion": 30551,
+ "fichas_con_acciones_xbrl_pit": 10365,
+ "fichas_con_float_xbrl_pit": 10920,
+ "fichas_con_acciones_gaap_pit": 9417,
+ "fichas_sin_ningun_dato_xbrl": 514,
+ "edad_mediana_acciones_dias": 28,
+ "edad_mediana_float_dias": 406.0,
+ "fichas_con_dato_acciones_aun_no_publicado": 745,
+ "comparables_acciones": 8035,
+ "ratio_yahoo_xbrl_mediana": 1.000000038975094,
+ "ratio_yahoo_xbrl_fuera_de_10pct": 806,
+ "ratio_yahoo_xbrl_fuera_de_x2": 246,
+ "ratio_yahoo_xbrl_fuera_de_x10": 84,
+ "fuente_acciones_yahoo": {
+  "sin dato": 2758,
+  "shares_hist": 9164,
+  "actual": 19
+ },
+ "por_estado_original": {
+  "ok": {
+   "fichas": 7333,
+   "con_acciones_xbrl": 6587,
+   "con_float_xbrl": 6991
+  },
+  "descartada": {
+   "fichas": 2302,
+   "con_acciones_xbrl": 1989,
+   "con_float_xbrl": 2012
+  },
+  "sin precios": {
+   "fichas": 2305,
+   "con_acciones_xbrl": 1789,
+   "con_float_xbrl": 1917
+  }
+ },
+ "motivos_sin_cap_estimada": {
+  "sin acciones XBRL publicadas": 1077,
+  "acciones XBRL de más de 400 días": 384,
+  "sin cierre de Yahoo": 334
+ },
+ "motivos_sin_float_estimado": {
+  "sin cierre de Yahoo en la fecha del float": 780,
+  "sin acciones XBRL a menos de 120 días de la fecha del float": 1058,
+  "sin float XBRL publicado": 846,
+  "float XBRL = 0 (no cotizaba en la fecha de referencia)": 251,
+  "float XBRL de más de 640 días": 85
+ },
+ "cap_fuera_de_x2_por_causa": {
+  "mismas acciones: el precio ajustado por splits posteriores no cuadra con las acciones de la fecha": 393,
+  "acciones de Yahoo distintas de las publicadas en XBRL": 199
+ },
+ "cap": {
+  "comparables": 7902,
+  "ratio_original_xbrl_mediana": 1.0000000844744852,
+  "fuera_de_x2": 592,
+  "original_mayor_100MM": 233,
+  "xbrl_mayor_100MM": 215,
+  "cruzan_umbral_50M_original_si_xbrl_no": 137,
+  "cruzan_umbral_50M_original_no_xbrl_si": 8
+ },
+ "float_pct": {
+  "comparables": 6563,
+  "diferencia_mediana_puntos_xbrl_menos_original": 0.38851990341711495,
+  "estimado_fuera_de_0_120": 171,
+  "original_ge_50_estimado_lt_50": 262,
+  "original_lt_50_estimado_ge_50": 207,
+  "fichas_con_float_original": 8696,
+  "fichas_con_float_estimado": 7223
+ },
+ "emisores_con_acciones_dei": 4704,
+ "emisores_con_float_dei": 4947,
+ "emisores_con_acciones_gaap": 4399,
+ "hechos_acciones_dei": 192624,
+ "hechos_float_dei": 58350,
+ "hechos_acciones_gaap": 319195
+}

@@ -27,6 +27,10 @@ from comun import DATOS, FASE1, ORIG, escribir_csv, escribir_json, filas_gz, num
 ACCIONES = ("dei", "EntityCommonStockSharesOutstanding")
 FLOAT = ("dei", "EntityPublicFloat")
 ACCIONES_GAAP = ("us-gaap", "CommonStockSharesOutstanding")
+MIN_ACCIONES = 10_000  # por debajo son valores de relleno (1, 100 o 1.000 acciones de sociedades recién creadas)
+MAX_EDAD_ACCIONES = 400  # días entre la fecha de referencia y el mail para usar un número de acciones
+MAX_EDAD_FLOAT = 640  # el float se publica una vez al año, unos 8-9 meses después de su fecha de referencia
+MAX_DIAS_FLOAT_ACCIONES = 120
 
 
 def disponibilidad(osub):
@@ -125,23 +129,43 @@ def main(osub, oxb):
         px = precios.get(ysym(t))
         if len(cs) == 1 and px is not None and not px.empty:
             c = next(iter(cs))
-            x = pit(hechos.get((c, ACCIONES), []), d) or pit(hechos.get((c, ACCIONES_GAAP), []), d)
+            # acciones para la estimación: el hecho publicado más reciente de dei o us-gaap, sin valores de relleno
+            todas = [y for y in hechos.get((c, ACCIONES), []) + hechos.get((c, ACCIONES_GAAP), [])
+                     if y["valor"] and y["valor"] >= MIN_ACCIONES]
+            x = pit(todas, d)
             cierre, _ = cierre_ajustado_antes(px, pd.Timestamp(d))
-            if x and cierre:
+            if not x:
+                f["cap_estimada_motivo_sin_dato"] = "sin acciones XBRL publicadas"
+            elif (date.fromisoformat(d) - date.fromisoformat(x["fin"])).days > MAX_EDAD_ACCIONES:
+                f["cap_estimada_motivo_sin_dato"] = "acciones XBRL de más de 400 días"
+            elif not cierre:
+                f["cap_estimada_motivo_sin_dato"] = "sin cierre de Yahoo"
+            else:
+                f["acciones_estimacion"] = x["valor"]
+                f["acciones_estimacion_fin"] = x["fin"]
                 f["cap_estimada_xbrl"] = x["valor"] * cierre * factor_splits_despues(px, pd.Timestamp(x["fin"]))
             fl = pit(hechos.get((c, FLOAT), []), d)
-            if fl:
-                cands = [y for y in hechos.get((c, ACCIONES), []) + hechos.get((c, ACCIONES_GAAP), [])
-                         if y["valor"] and y["disponible_desde"] <= d]
-                if cands:
+            if fl and fl["valor"] <= 0:
+                f["float_estimado_motivo_sin_dato"] = "float XBRL = 0 (no cotizaba en la fecha de referencia)"
+            elif fl and (date.fromisoformat(d) - date.fromisoformat(fl["fin"])).days > MAX_EDAD_FLOAT:
+                f["float_estimado_motivo_sin_dato"] = "float XBRL de más de 640 días"
+            elif fl:
+                cands = [y for y in todas if y["disponible_desde"] <= d and
+                         abs((date.fromisoformat(y["fin"]) - date.fromisoformat(fl["fin"])).days) <= MAX_DIAS_FLOAT_ACCIONES]
+                pc, _ = cierre_ajustado_antes(px, pd.Timestamp(fl["fin"]), incluido=True)
+                if not cands:
+                    f["float_estimado_motivo_sin_dato"] = "sin acciones XBRL a menos de 120 días de la fecha del float"
+                elif not pc:
+                    f["float_estimado_motivo_sin_dato"] = "sin cierre de Yahoo en la fecha del float"
+                else:
                     y = min(cands, key=lambda y: abs((date.fromisoformat(y["fin"]) - date.fromisoformat(fl["fin"])).days))
-                    pc, _ = cierre_ajustado_antes(px, pd.Timestamp(fl["fin"]), incluido=True)
-                    if pc:
-                        nominal = pc * factor_splits_despues(px, pd.Timestamp(fl["fin"]))
-                        acc_en_fecha_float = y["valor"] * (factor_splits_despues(px, pd.Timestamp(y["fin"])) /
-                                                           factor_splits_despues(px, pd.Timestamp(fl["fin"])))
-                        f["float_pct_estimado_xbrl"] = 100 * fl["valor"] / (nominal * acc_en_fecha_float)
-                        f["dias_entre_float_y_acciones"] = abs((date.fromisoformat(y["fin"]) - date.fromisoformat(fl["fin"])).days)
+                    nominal = pc * factor_splits_despues(px, pd.Timestamp(fl["fin"]))
+                    acc_en_fecha_float = y["valor"] * (factor_splits_despues(px, pd.Timestamp(y["fin"])) /
+                                                       factor_splits_despues(px, pd.Timestamp(fl["fin"])))
+                    f["float_pct_estimado_xbrl"] = 100 * fl["valor"] / (nominal * acc_en_fecha_float)
+                    f["dias_entre_float_y_acciones"] = abs((date.fromisoformat(y["fin"]) - date.fromisoformat(fl["fin"])).days)
+            else:
+                f["float_estimado_motivo_sin_dato"] = "sin float XBRL publicado"
         f["cap_original"] = o.get("market_cap_num") or ""
         m = meta.get(ysym(t), {})
         sy, fuente = shares_yahoo_at(m, d)
@@ -182,6 +206,19 @@ def main(osub, oxb):
     # comparación con los valores usados en el backtest original (sin recalcular la estrategia)
     caps = [(f["cap_original"], f["cap_estimada_xbrl"]) for f in filas if f.get("cap_original") and f.get("cap_estimada_xbrl")]
     rc = [a / b for a, b in caps if b]
+    causa = Counter()
+    for f in filas:
+        a, b = f.get("cap_original"), f.get("cap_estimada_xbrl")
+        if not a or not b or 0.5 <= a / b <= 2:
+            continue
+        ay, ax = f.get("acciones_yahoo_usadas"), f.get("acciones_estimacion")
+        if ay and ax and 0.9 <= ay / ax <= 1.1:
+            causa["mismas acciones: el precio ajustado por splits posteriores no cuadra con las acciones de la fecha"] += 1
+        else:
+            causa["acciones de Yahoo distintas de las publicadas en XBRL"] += 1
+    res["motivos_sin_cap_estimada"] = dict(Counter(f.get("cap_estimada_motivo_sin_dato", "") for f in filas if f.get("cap_estimada_motivo_sin_dato")))
+    res["motivos_sin_float_estimado"] = dict(Counter(f.get("float_estimado_motivo_sin_dato", "") for f in filas if f.get("float_estimado_motivo_sin_dato")))
+    res["cap_fuera_de_x2_por_causa"] = dict(causa)
     res["cap"] = {"comparables": len(caps), "ratio_original_xbrl_mediana": statistics.median(rc) if rc else None,
                   "fuera_de_x2": sum(1 for r in rc if not 0.5 <= r <= 2),
                   "original_mayor_100MM": sum(1 for a, b in caps if a > 1e11),

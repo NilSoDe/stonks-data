@@ -47,6 +47,16 @@
   "presenta informes pero sin ticker en la SEC": 7,
   "sin informes periódicos en EDGAR (fondo, LP o no obligado)": 1
  },
+ "deslistadas_fichas_por_anio_ultima_baja": {
+  "2011": 1,
+  "2020": 1,
+  "2021": 2,
+  "2022": 21,
+  "2023": 84,
+  "2024": 126,
+  "2025": 150,
+  "2026": 127
+ },
  "fichas_sin_precios_por_motivo_yahoo": {
   "Yahoo no devolvió precios": 1697,
   "historia insuficiente antes del mail (<22 sesiones)": 609
