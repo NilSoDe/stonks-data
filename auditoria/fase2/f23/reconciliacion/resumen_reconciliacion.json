@@ -1,0 +1,39 @@
+{
+ "fichas_v3c": 12233,
+ "por_grupo_v3c": {
+  "identidad dudosa": 263,
+  "identidad verificada": 10466,
+  "salida a bolsa reciente": 70,
+  "serie truncada": 203,
+  "sin precio": 1231
+ },
+ "por_estado_v3c": {
+  "cubierta sin poder verificar identidad por precio": 5,
+  "hueco de cotización en la fecha del mail": 1,
+  "identidad dudosa: precios incoherentes": 146,
+  "identidad dudosa: solo coherente en banda amplia": 79,
+  "recuperada con otro símbolo del mismo CIK": 723,
+  "serie de otro emisor (símbolo reutilizado)": 33,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 203,
+  "serie empieza después del mail: salida a bolsa reciente (evidencia SEC)": 70,
+  "sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada": 61,
+  "sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta": 969,
+  "sin datos en Yahoo para ningún símbolo del CIK: quiebra": 194,
+  "sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado": 7,
+  "válida con el símbolo declarado": 9742
+ },
+ "fichas_122": 122,
+ "fichas_122_en_v3c": 114,
+ "fichas_122_fuera_de_v3c": 8,
+ "fichas_122_en_v3c_por_estado": {
+  "identidad dudosa: precios incoherentes": 50,
+  "identidad dudosa: solo coherente en banda amplia": 39,
+  "serie de otro emisor (símbolo reutilizado)": 21,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 4
+ },
+ "fichas_122_fuera_por_motivo": {
+  "caso C: la enmienda no es una compra nueva": 1,
+  "caso G: otra clase o clase incierta": 7
+ },
+ "fichas_122_operadas_E0001": 11
+}

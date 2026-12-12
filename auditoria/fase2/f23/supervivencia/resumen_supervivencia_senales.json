@@ -1,0 +1,105 @@
+{
+ "cortes_cuartiles_importe_usd": [
+  171840.0,
+  320250.0,
+  993010.0
+ ],
+ "total": {
+  "año": "TOTAL",
+  "categoria": "TOTAL",
+  "fichas_ausentes": 1698,
+  "B_senales_principal": 589.8,
+  "B_senales_principal_filtro_on": 218.7,
+  "B_senales_con_analistas": 302.2,
+  "C_senales": 1698,
+  "C_senales_filtro_on": 703,
+  "observadas_senales_principal": 3495,
+  "observadas_senales_principal_filtro_on": 1794,
+  "B_sobre_observadas_filtro_on": "0.122",
+  "C_sobre_observadas_filtro_on": "0.392"
+ },
+ "por_categoria": {
+  "identidad dudosa": {
+   "fichas_ausentes": 263,
+   "B_senales_principal_filtro_on": 59.1,
+   "C_senales_filtro_on": 188
+  },
+  "serie truncada": {
+   "fichas_ausentes": 203,
+   "B_senales_principal_filtro_on": 24.4,
+   "C_senales_filtro_on": 80
+  },
+  "sin precio: baja sin causa estructurada": {
+   "fichas_ausentes": 61,
+   "B_senales_principal_filtro_on": 8.5,
+   "C_senales_filtro_on": 27
+  },
+  "sin precio: fusión, adquisición u oferta": {
+   "fichas_ausentes": 969,
+   "B_senales_principal_filtro_on": 105.9,
+   "C_senales_filtro_on": 344
+  },
+  "sin precio: quiebra": {
+   "fichas_ausentes": 194,
+   "B_senales_principal_filtro_on": 18.4,
+   "C_senales_filtro_on": 57
+  },
+  "sin precio: sin evento SEC": {
+   "fichas_ausentes": 8,
+   "B_senales_principal_filtro_on": 2.4,
+   "C_senales_filtro_on": 7
+  }
+ },
+ "por_anio": {
+  "2021": {
+   "fichas_ausentes": 239,
+   "B_senales_principal_filtro_on": 41.0,
+   "C_senales_filtro_on": 130,
+   "observadas_senales_principal_filtro_on": 91,
+   "B_sobre_observadas_filtro_on": "0.450",
+   "C_sobre_observadas_filtro_on": "1.429"
+  },
+  "2022": {
+   "fichas_ausentes": 654,
+   "B_senales_principal_filtro_on": 15.8,
+   "C_senales_filtro_on": 39,
+   "observadas_senales_principal_filtro_on": 56,
+   "B_sobre_observadas_filtro_on": "0.283",
+   "C_sobre_observadas_filtro_on": "0.696"
+  },
+  "2023": {
+   "fichas_ausentes": 382,
+   "B_senales_principal_filtro_on": 56.9,
+   "C_senales_filtro_on": 176,
+   "observadas_senales_principal_filtro_on": 236,
+   "B_sobre_observadas_filtro_on": "0.241",
+   "C_sobre_observadas_filtro_on": "0.746"
+  },
+  "2024": {
+   "fichas_ausentes": 177,
+   "B_senales_principal_filtro_on": 44.9,
+   "C_senales_filtro_on": 177,
+   "observadas_senales_principal_filtro_on": 427,
+   "B_sobre_observadas_filtro_on": "0.105",
+   "C_sobre_observadas_filtro_on": "0.415"
+  },
+  "2025": {
+   "fichas_ausentes": 131,
+   "B_senales_principal_filtro_on": 22.2,
+   "C_senales_filtro_on": 66,
+   "observadas_senales_principal_filtro_on": 378,
+   "B_sobre_observadas_filtro_on": "0.059",
+   "C_sobre_observadas_filtro_on": "0.175"
+  },
+  "2026": {
+   "fichas_ausentes": 115,
+   "B_senales_principal_filtro_on": 37.9,
+   "C_senales_filtro_on": 115,
+   "observadas_senales_principal_filtro_on": 606,
+   "B_sobre_observadas_filtro_on": "0.063",
+   "C_sobre_observadas_filtro_on": "0.190"
+  }
+ },
+ "senales_observadas_con_evento_corporativo_en_tenencia": 101,
+ "pendiente_para_F2.6": "rentabilidad asignada a las ausentes (B: percentil 25 observado; C: -25 %, -50 %, -100 %) y punto de equilibrio frente al comparador"
+}

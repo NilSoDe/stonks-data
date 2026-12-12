@@ -1,0 +1,15 @@
+grupo,estado_F22,tratamiento_F23,fichas_v1,fichas_v3_F21,fichas_v3c
+identidad verificada,válida con el símbolo declarado,entra en el motor (Reconstruido principal),9557,9651,9742
+identidad verificada,recuperada con otro símbolo del mismo CIK,entra en el motor con el símbolo del mismo CIK,724,723,723
+identidad verificada,hueco de cotización en la fecha del mail,entra en el motor; el hueco decide sus reglas de precio,1,1,1
+salida a bolsa reciente,serie empieza después del mail: salida a bolsa reciente (evidencia SEC),SHORT_HISTORY por la regla original de 22 sesiones; no es sesgo,68,70,70
+serie truncada,serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado),TRUNCATED_PRICE_SERIES; supervivencia (escenarios B y C),203,203,203
+identidad dudosa,identidad dudosa: precios incoherentes,"INVALID_ISSUER_IDENTITY; fuera del principal, Stonks Sensibilidad",146,146,146
+identidad dudosa,identidad dudosa: solo coherente en banda amplia,"INVALID_ISSUER_IDENTITY; fuera del principal, Stonks Sensibilidad",75,69,79
+identidad dudosa,serie de otro emisor (símbolo reutilizado),"INVALID_ISSUER_IDENTITY; fuera del principal, Stonks Sensibilidad",33,33,33
+identidad dudosa,cubierta sin poder verificar identidad por precio,"INVALID_ISSUER_IDENTITY; fuera del principal, Stonks Sensibilidad",35,5,5
+sin precio,"sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta",MISSING_HISTORICAL_PRICE; supervivencia (B y C),836,969,969
+sin precio,sin datos en Yahoo para ningún símbolo del CIK: quiebra,MISSING_HISTORICAL_PRICE; supervivencia (B y C),191,194,194
+sin precio,sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada,MISSING_HISTORICAL_PRICE; supervivencia (B y C),65,61,61
+sin precio,sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado,MISSING_HISTORICAL_PRICE; supervivencia (B y C),7,7,7
+TOTAL,,,11941,12132,12233

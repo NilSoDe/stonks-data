@@ -7,7 +7,7 @@ from collections import defaultdict
 from datetime import timedelta
 
 from . import reglas_originales as R
-from .datos_sec import fecha, num
+from .datos_sec import cik, fecha, num
 
 
 def filas_originales(F):
@@ -43,6 +43,7 @@ def filas_originales(F):
                 "Title": R.titulo(o.get("RPTOWNER_RELATIONSHIP"), o.get("RPTOWNER_TITLE")),
                 "Price": f"${precio:.4f}", "Qty": f"+{qty:.0f}", "Owned": f"{tras or 0:.0f}",
                 "Value": f"+${val:,.0f}", "SEC Link": acc, "_f4": f4, "_owner_cik": o.get("RPTOWNERCIK", "").strip(),
+                "_emisor_cik": cik(s.get("ISSUERCIK") or ""),
             })
     return [r for r in filas if r["Ticker"] and r["Ticker"] not in ("NONE", "N/A")]
 
@@ -124,6 +125,7 @@ def fichas_originales(F, primero=R.PRIMER_MAIL, ultimo=R.ULTIMO_MAIL):
                 continue
             g = por_tk.setdefault(r["Ticker"], {"ticker": r["Ticker"], "company": r["Company Name"], "insiders": []})
             g["insiders"].append({"name": r["Insider Name"], "title": r["Title"], "value": R.importe_entero(r["Value"]),
+                                  "price": R.precio_float(r["Price"]) or 0.0, "emisor_cik": r["_emisor_cik"],
                                   "sec_link": r["SEC Link"], "owner_cik": r["_owner_cik"],
                                   "joint": r.get("_joint", []), "grupo": r.get("_grupo_original", [])})
         for t, g in por_tk.items():

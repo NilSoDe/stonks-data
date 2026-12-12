@@ -1,0 +1,168 @@
+{
+ "modo_original": {
+  "fichas": 11941,
+  "fichas_identicas_a_puntuadas": 11941,
+  "campos_comparados": [
+   "price",
+   "dollar_volume",
+   "market_cap_num",
+   "float_pct",
+   "chase_pct",
+   "importe_nd",
+   "estado",
+   "from_high",
+   "upside",
+   "zona_rebote"
+  ],
+  "senales_zona_original": 1532
+ },
+ "puente": [
+  {
+   "paso": "P1",
+   "cambio": "Stonks Original",
+   "version_fichas": "v1",
+   "variante_senal": "con analistas",
+   "fichas": 11941,
+   "ok": 7333,
+   "descartadas": 2522,
+   "pendientes": 2086,
+   "senales": 1532,
+   "senales_que_entran": 0,
+   "senales_que_salen": 0
+  },
+  {
+   "paso": "P2",
+   "cambio": "precios e identidad de F2.2",
+   "version_fichas": "v1",
+   "variante_senal": "con analistas",
+   "fichas": 11941,
+   "ok": 7207,
+   "descartadas": 3142,
+   "pendientes": 1592,
+   "senales": 1502,
+   "senales_que_entran": 1,
+   "senales_que_salen": 31
+  },
+  {
+   "paso": "P3",
+   "cambio": "capitalización XBRL point-in-time",
+   "version_fichas": "v1",
+   "variante_senal": "con analistas",
+   "fichas": 11941,
+   "ok": 7170,
+   "descartadas": 3179,
+   "pendientes": 1592,
+   "senales": 1498,
+   "senales_que_entran": 1,
+   "senales_que_salen": 5
+  },
+  {
+   "paso": "P4",
+   "cambio": "persecución con precio nominal",
+   "version_fichas": "v1",
+   "variante_senal": "con analistas",
+   "fichas": 11941,
+   "ok": 7173,
+   "descartadas": 3176,
+   "pendientes": 1592,
+   "senales": 1495,
+   "senales_que_entran": 1,
+   "senales_que_salen": 4
+  },
+  {
+   "paso": "P5",
+   "cambio": "sin filtro de float (D9)",
+   "version_fichas": "v1",
+   "variante_senal": "con analistas",
+   "fichas": 11941,
+   "ok": 8649,
+   "descartadas": 1700,
+   "pendientes": 1592,
+   "senales": 1690,
+   "senales_que_entran": 195,
+   "senales_que_salen": 0
+  },
+  {
+   "paso": "P6",
+   "cambio": "fichas v3 con clases resueltas",
+   "version_fichas": "v3c",
+   "variante_senal": "con analistas",
+   "fichas": 12233,
+   "ok": 8813,
+   "descartadas": 1722,
+   "pendientes": 1698,
+   "senales": 1766,
+   "senales_que_entran": 87,
+   "senales_que_salen": 11
+  },
+  {
+   "paso": "P7",
+   "cambio": "sin filtro de analistas (D6): Reconstruido principal",
+   "version_fichas": "v3c",
+   "variante_senal": "sin analistas",
+   "fichas": 12233,
+   "ok": 8813,
+   "descartadas": 1722,
+   "pendientes": 1698,
+   "senales": 3495,
+   "senales_que_entran": 1729,
+   "senales_que_salen": 0
+  }
+ ],
+ "original_frente_a_reconstruido_principal": {
+  "senal en ambos": 1482,
+  "solo en el original": 50,
+  "solo en reconstruido": 2013,
+  "en ninguno": 9048
+ },
+ "explicaciones_senal_original_que_sale": {
+  "P2: INVALID_ISSUER_IDENTITY (identidad dudosa: solo coherente en banda amplia)": 13,
+  "P2: INVALID_ISSUER_IDENTITY (identidad dudosa: precios incoherentes)": 12,
+  "P6: la ficha no pasa en v3c (caso G: otra clase o clase incierta)": 6,
+  "P3: capitalización XBRL (ok -> descartada: MARKET_CAP_BELOW_THRESHOLD)": 5,
+  "P4: persecución nominal (ok -> descartada: PRICE_TOO_FAR_ABOVE_INSIDER)": 4,
+  "P6: la ficha no pasa en v3c (caso C: la enmienda no es una compra nueva)": 4,
+  "P2: TRUNCATED_PRICE_SERIES (serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado))": 3,
+  "P2: INVALID_ISSUER_IDENTITY (serie de otro emisor (símbolo reutilizado))": 2,
+  "P2: INVALID_ISSUER_IDENTITY (cubierta sin poder verificar identidad por precio)": 1
+ },
+ "reconstruido": {
+  "fichas": 12233,
+  "por_estado": {
+   "descartada: INSUFFICIENT_LIQUIDITY": 806,
+   "descartada: MARKET_CAP_BELOW_THRESHOLD": 555,
+   "descartada: PRICE_TOO_FAR_ABOVE_INSIDER": 72,
+   "descartada: SHORT_HISTORY": 289,
+   "ok": 8813,
+   "pendiente: INVALID_ISSUER_IDENTITY": 263,
+   "pendiente: MISSING_HISTORICAL_PRICE": 1232,
+   "pendiente: TRUNCATED_PRICE_SERIES": 203
+  },
+  "senales_principal_sin_analistas": 3495,
+  "senales_con_analistas": 1766,
+  "estado_senal_principal": {
+   "señal: MARKET_FILTER_OFF": 1701,
+   "señal: ejecutable": 1794
+  },
+  "estado_senal_con_analistas": {
+   "señal: MARKET_FILTER_OFF": 862,
+   "señal: ejecutable": 904
+  },
+  "alertas": {
+   "LIQUIDITY_UNAVAILABLE": 1,
+   "LOCAL_CURRENCY_PRICE": 50,
+   "MARKET_CAP_UNAVAILABLE": 1271
+  },
+  "cambios_filtro_iwm_oct2021_sep2026": {
+   "tres_cierres": 12,
+   "sin_confirmacion": 35
+  }
+ },
+ "modo_original_filtro": {
+  "sesiones": 1253,
+  "sesiones_distintas": 0,
+  "ejemplos": [],
+  "primera_sesion_usa_el_mismo_dia": "2021-10-01",
+  "nota": "np"
+ }
+}

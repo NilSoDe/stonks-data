@@ -29,6 +29,11 @@ F22 = REPO / "auditoria" / "fase2" / "f22"
 OUT = F22 / "clases"
 
 
+def _c(v):
+    s = "" if v is None else str(v)
+    return '"' + s.replace('"', '""') + '"' if any(ch in s for ch in ',"\n') else s
+
+
 def leer(p):
     with gzip.open(p, "rt", newline="") as f:
         yield from csv.DictReader(f)
@@ -70,7 +75,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     campos = list(filas[0].keys())
     with open(OUT / "fichas_v3_clases_resueltas.csv.gz", "wb") as raw, gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as g:
-        t = "\n".join([",".join(campos)] + [",".join(str(x[c]) for c in campos) for x in filas]) + "\n"
+        t = "\n".join([",".join(campos)] + [",".join(_c(x[c]) for c in campos) for x in filas]) + "\n"
         g.write(t.encode())
     # reconciliación E0001
     rec = []

@@ -1,0 +1,8 @@
+paso,cambio,version_fichas,variante_senal,fichas,ok,descartadas,pendientes,senales,senales_que_entran,senales_que_salen
+P1,Stonks Original,v1,con analistas,11941,7333,2522,2086,1532,0,0
+P2,precios e identidad de F2.2,v1,con analistas,11941,7207,3142,1592,1502,1,31
+P3,capitalización XBRL point-in-time,v1,con analistas,11941,7170,3179,1592,1498,1,5
+P4,persecución con precio nominal,v1,con analistas,11941,7173,3176,1592,1495,1,4
+P5,sin filtro de float (D9),v1,con analistas,11941,8649,1700,1592,1690,195,0
+P6,fichas v3 con clases resueltas,v3c,con analistas,12233,8813,1722,1698,1766,87,11
+P7,sin filtro de analistas (D6): Reconstruido principal,v3c,sin analistas,12233,8813,1722,1698,3495,1729,0

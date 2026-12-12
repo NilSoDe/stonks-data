@@ -239,8 +239,11 @@ class Constructor:
             tk = aptas[0]["simbolo_declarado"]
             fi = fichas.setdefault((mail, tk), {"mail": mail, "ticker": tk, "total": 0.0, "indiv": defaultdict(float),
                                                 "insiders": set(), "compras": [], "componentes": set(),
-                                                "indiv_por_compra": []})
+                                                "indiv_por_compra": [], "detalle": []})
             fi["total"] += valor
+            fi["detalle"].append({"compra": g, "valor": valor, "precio": ult["precio"] or 0.0, "emisor_cik": ult["emisor_cik"],
+                                  "ultima_presentacion": max(l["fecha_presentacion"] for l in conocidas),
+                                  "max_aceptacion_utc": max((l["aceptacion_utc"] or "") for l in conocidas)})
             fi["indiv_por_compra"].append(valor)
             fi["compras"].append(g)
             conteo[g] = (mail, tk, valor)
@@ -267,5 +270,6 @@ class Constructor:
             n_comp = len({uf.find(o) for o in fi["insiders"]})
             out[k] = {"mail": fi["mail"], "ticker": fi["ticker"], "importe": fi["total"], "pasa": pasa,
                       "insiders": len(fi["insiders"]), "insiders_componentes": n_comp,
-                      "max_individual": max(fi["indiv"].values(), default=0), "compras": fi["compras"]}
+                      "max_individual": max(fi["indiv"].values(), default=0), "compras": fi["compras"],
+                      "detalle": fi["detalle"]}
         return out, conteo

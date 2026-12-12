@@ -1,0 +1,48 @@
+{
+ "operaciones": 557,
+ "por_grupo_identidad": {
+  "identidad dudosa": 10,
+  "identidad verificada": 546,
+  "serie truncada": 1
+ },
+ "dudosas": [
+  "AFIB 2021-11-18",
+  "BRCB 2026-05-20",
+  "CNXU 2026-06-24",
+  "EWTX 2025-11-14",
+  "FIG 2026-02-25",
+  "IPX 2026-04-30",
+  "IPX 2026-07-14",
+  "MBX 2025-02-06",
+  "MBX 2025-10-21",
+  "RZLV 2026-04-24"
+ ],
+ "truncadas": [
+  "OGN 2025-11-14"
+ ],
+ "verificadas_en_v3c": 540,
+ "verificadas_senal_con_analistas": 537,
+ "verificadas_senal_principal": 537,
+ "verificadas_por_tratamiento": {
+  "sigue siendo señal en Reconstruido principal": 537,
+  "la ficha no está en v3c": 6,
+  "no es señal en Reconstruido: MARKET_CAP_BELOW_THRESHOLD": 2,
+  "no es señal en Reconstruido: PRICE_TOO_FAR_ABOVE_INSIDER": 1
+ },
+ "verificadas_que_dejan_de_ser_senal_con_analistas_por_paso": {
+  "P6": 5,
+  "P3": 3,
+  "P4": 1
+ },
+ "estado_senal_principal_verificadas": {
+  "señal: ejecutable": 517,
+  "señal: MARKET_FILTER_OFF": 20
+ },
+ "revision_saltos_y_eventos": {
+  "sin incidencias": 527,
+  "sin serie verificada en F2.2": 11,
+  "evento corporativo durante la tenencia": 9,
+  "señal depende de una caída real verificada": 9,
+  "señal depende de un salto no verificable": 1
+ }
+}

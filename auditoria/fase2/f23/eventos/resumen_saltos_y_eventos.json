@@ -1,0 +1,41 @@
+{
+ "E0001": {
+  "operaciones": 557,
+  "con_salto_sin_split_en_252_sesiones": 25,
+  "senal_depende_de_un_salto": 10,
+  "clasificacion_de_los_saltos_de_las_que_dependen": {
+   "movimiento real de precio": 9,
+   "no concluyente": 1
+  },
+  "serie_termina_antes_de_la_salida": 0,
+  "con_salto_en_tenencia": 0,
+  "con_evento_corporativo_en_tenencia": 9,
+  "por_revision": {
+   "sin incidencias": 527,
+   "sin serie verificada en F2.2": 11,
+   "evento corporativo durante la tenencia": 9,
+   "señal depende de una caída real verificada": 9,
+   "señal depende de un salto no verificable": 1
+  }
+ },
+ "Reconstruido principal": {
+  "operaciones": 3495,
+  "con_salto_sin_split_en_252_sesiones": 123,
+  "senal_depende_de_un_salto": 50,
+  "clasificacion_de_los_saltos_de_las_que_dependen": {
+   "movimiento real de precio": 42,
+   "no concluyente": 9,
+   "sin acciones XBRL a ambos lados": 1
+  },
+  "serie_termina_antes_de_la_salida": 0,
+  "con_salto_en_tenencia": 4,
+  "con_evento_corporativo_en_tenencia": 101,
+  "por_revision": {
+   "sin incidencias": 3342,
+   "evento corporativo durante la tenencia": 100,
+   "señal depende de una caída real verificada": 40,
+   "señal depende de un salto no verificable": 10,
+   "salto sin split durante la tenencia": 3
+  }
+ }
+}

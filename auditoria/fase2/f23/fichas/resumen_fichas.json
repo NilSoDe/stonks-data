@@ -1,0 +1,22 @@
+{
+ "fichas_v1": 11941,
+ "v1_igual_a_candidatas": true,
+ "fichas_v3c_construidas": 35692,
+ "fichas_v3c_que_pasan": 12233,
+ "lineas_P_incluidas_por_el_original": 277897,
+ "lineas_por_estado_y_motivo": {
+  "agrupada | AMENDED_FILING": 954,
+  "agrupada | DUPLICATE_TRANSACTION": 3024,
+  "en ficha | ": 28035,
+  "no entra | FUERA_DEL_PERIODO": 74882,
+  "no entra | INSUFFICIENT_DATA_LINE": 7154,
+  "no entra | INSUFFICIENT_PURCHASE_AMOUNT": 42203,
+  "no entra | INVALID_ISSUER_IDENTITY": 2489,
+  "no entra | IN_LIEU": 1080,
+  "no entra | LATE_FILING": 12085,
+  "no entra | NON_ORDINARY_SECURITY": 5186,
+  "no entra | NON_QUALIFYING_INSIDER": 38811,
+  "no entra | PLAN_10B5_1": 42439,
+  "no entra | SPAC_OR_CLOSED_FUND": 19555
+ }
+}

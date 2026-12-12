@@ -93,3 +93,21 @@ cerrada (`scripts/externos.py`) tiene una tarea, `ecb_eurusd`, sin parámetros, 
 obtenido con `git clone`, carpeta de salida nueva (`auditoria/datos_externos/X####/`) y commit con `[skip ci]`.
 
 Las tareas de la SEC añadidas en F2.2 (`sec_form345_derivados`, `sec_eventos`) usan el workflow de la SEC existente.
+
+## Motor de señales (F2.3)
+
+Orden de ejecución (rama `auditoria`; las series privadas de F2.2 se recuperan de `auditoria/f22/privado_20261212.tar`
+en la carpeta privada del proyecto):
+
+```
+python3 -I auditoria/scripts/fase2/f23_reconciliacion.py
+python3 -I auditoria/scripts/fase2/f23_fichas.py                       # lee S0001 (~1,5 min)
+python3 -I auditoria/scripts/fase2/f23_senales.py <privado F2.2> <privado F2.3 nuevo>
+python3 -I auditoria/scripts/fase2/f23_eventos.py <privado F2.2> <privado F2.3>
+python3 -I auditoria/scripts/fase2/f23_e0001.py
+python3 -I auditoria/scripts/fase2/f23_supervivencia.py
+python3 -I auditoria/scripts/fase2/f23_manifiesto.py
+```
+
+Las salidas públicas (`auditoria/fase2/f23/`) solo llevan estados, motivos, fechas y fuentes. Las métricas derivadas de
+los precios de Yahoo (capitalización, liquidez, persecución, distancia al máximo y potencial) van a la carpeta privada.
