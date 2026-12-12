@@ -289,7 +289,7 @@ reimplementación del motor..
   temporal; corregí el aislamiento del test y el validador resuelve ahora esa carpeta al llamarse, sin cambiar lo que
   acepta o rechaza el workflow.
 - Reproducibilidad: ejecutados dos veces con semillas de hash distintas, los 23 ficheros de salida son idénticos
-  byte a byte. SHA-256 de todos los datos y salidas en `fase1/MANIFEST_FASE1.csv`.
+  byte a byte. SHA-256 de todos los datos y salidas (sin los .md de documentación) en `fase1/MANIFEST_FASE1.csv`.
 - Reproducción: recuperar la copia congelada en `backtest/out` con `auditoria/scripts/recuperar_congelado.py` y
   ejecutar los scripts de `auditoria/scripts/fase1/` en el orden de la sección 1.
 
