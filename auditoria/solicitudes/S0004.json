@@ -1,0 +1,30 @@
+{
+ "id": "S0004",
+ "tarea": "sec_form345_derivados",
+ "parametros": {
+  "trimestres": [
+   "2021q3",
+   "2021q4",
+   "2022q1",
+   "2022q2",
+   "2022q3",
+   "2022q4",
+   "2023q1",
+   "2023q2",
+   "2023q3",
+   "2023q4",
+   "2024q1",
+   "2024q2",
+   "2024q3",
+   "2024q4",
+   "2025q1",
+   "2025q2",
+   "2025q3",
+   "2025q4",
+   "2026q1",
+   "2026q2",
+   "2026q3"
+  ]
+ },
+ "motivo": "F2.2 (F2-11): formularios con compras P solo en derivados, ausentes de S0001; ventana 2021q3-2026q3 (2017-2021 sigue sellado)"
+}
