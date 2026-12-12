@@ -1,0 +1,118 @@
+mail,ticker,cik_ficha,nombre_ficha,cik_dueno_actual,nombre_dueno_actual,estado_original,inicio_precios_yahoo,habia_precios_en_la_fecha
+2021-10-29,ARIS,1865187,"Aris Water Solutions, Inc.",1964504,Aris Mining Corp,descartada,2020-09-01,True
+2021-11-05,XOM,34088,EXXON MOBIL CORP,2115436,ExxonMobil Holdings Corp,ok,2020-09-01,True
+2021-11-11,BHVN,1689813,Biohaven Pharmaceutical Holding Co Ltd.,1935979,Biohaven Ltd.,sin precios,2022-09-23,False
+2021-11-15,OSG,75208,OVERSEAS SHIPHOLDING GROUP INC,874501,OCTAVE SPECIALTY GROUP INC,ok,2020-09-01,True
+2021-11-17,NA,1755755,"VINEBROOK HOMES TRUST, INC.",1872302,Nano Labs Ltd,sin precios,2022-07-12,False
+2021-11-19,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2021-11-22,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2021-11-23,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2021-12-02,HZN,1637655,Horizon Global Corp,1130464,Bright Horizon Energy Corp,ok,2020-09-01,True
+2021-12-09,APO,1411494,"Apollo Asset Management, Inc.",1858681,"Apollo Global Management, Inc.",ok,2020-09-01,True
+2021-12-10,APO,1411494,"Apollo Asset Management, Inc.",1858681,"Apollo Global Management, Inc.",ok,2020-09-01,True
+2021-12-15,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",descartada,2020-09-01,True
+2021-12-16,ATCX,1751143,"ATLAS TECHNICAL CONSULTANTS, INC.",1684688,ATLAS CRITICAL MINERALS Corp,sin precios,2026-01-09,False
+2021-12-21,OSG,75208,OVERSEAS SHIPHOLDING GROUP INC,874501,OCTAVE SPECIALTY GROUP INC,ok,2020-09-01,True
+2022-01-25,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-01-25,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",ok,2020-09-01,True
+2022-02-09,AKTS,1584754,ATECH (PARENT) RESOLUTION CORP.,2035832,"Aktis Oncology, Inc.",sin precios,2026-01-09,False
+2022-02-18,HZN,1637655,Horizon Global Corp,1130464,Bright Horizon Energy Corp,ok,2020-09-01,True
+2022-02-23,HZN,1637655,Horizon Global Corp,1130464,Bright Horizon Energy Corp,ok,2020-09-01,True
+2022-02-28,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2022-02-28,HZN,1637655,Horizon Global Corp,1130464,Bright Horizon Energy Corp,ok,2020-09-01,True
+2022-03-01,VIVO,794172,MERIDIAN BIOSCIENCE INC,1681348,VivoPower PLC,descartada,2020-09-01,True
+2022-03-03,NA,1755755,"VINEBROOK HOMES TRUST, INC.",1872302,Nano Labs Ltd,sin precios,2022-07-12,False
+2022-03-04,DOC,1574540,"DOC DR Holdco, LLC",765880,"HEALTHPEAK PROPERTIES, INC.",descartada,2020-09-01,True
+2022-03-07,DOC,1574540,"DOC DR Holdco, LLC",765880,"HEALTHPEAK PROPERTIES, INC.",descartada,2020-09-01,True
+2022-03-07,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2022-03-11,DMRC,1438231,Old Digimarc CORP,2119322,Digimarc Corp,ok,2020-09-01,True
+2022-03-11,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2022-03-15,SATS,1415404,EchoStar CORP,1920406,"Strive, Inc.",sin precios,2026-10-20,False
+2022-03-17,HZN,1637655,Horizon Global Corp,1130464,Bright Horizon Energy Corp,ok,2020-09-01,True
+2022-03-17,DKNG,1772757,DraftKings Holdings Inc.,1883685,DraftKings Inc.,ok,2020-09-01,True
+2022-04-19,BLK,1364742,"BlackRock Finance, Inc.",2012383,"BlackRock, Inc.",ok,2020-09-01,True
+2022-05-03,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,sin precios,2022-07-12,False
+2022-05-06,CWBC,1051343,COMMUNITY WEST BANCSHARES /,1127371,Community West Bancshares,descartada,2020-09-01,True
+2022-05-18,HZN,1637655,Horizon Global Corp,1130464,Bright Horizon Energy Corp,ok,2020-09-01,True
+2022-05-18,STRC,1826681,Palladyne AI Corp.,1050446,Strategy Inc,sin precios,2025-07-30,False
+2022-05-19,PARA,813828,Paramount Global,1826011,"Parabolic Technologies, Inc.",descartada,2021-02-12,True
+2022-05-24,MEDS,1382574,"Scienture Holdings, Inc.",2030763,"DataMeds AI, Inc.",sin precios,2025-02-21,False
+2022-06-03,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",ok,2020-09-01,True
+2022-06-08,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",ok,2020-09-01,True
+2022-06-17,STRC,1826681,Palladyne AI Corp.,1050446,Strategy Inc,sin precios,2025-07-30,False
+2022-06-23,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",ok,2020-09-01,True
+2022-06-27,OSG,75208,OVERSEAS SHIPHOLDING GROUP INC,874501,OCTAVE SPECIALTY GROUP INC,ok,2020-09-01,True
+2022-07-01,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-07-04,NA,1156174;1371451,LAKE AREA CORN PROCESSORS LLC; HIGHWATER ETHANOL LLC,1872302,Nano Labs Ltd,sin precios,2022-07-12,False
+2022-07-06,NA,1156174,LAKE AREA CORN PROCESSORS LLC,1872302,Nano Labs Ltd,sin precios,2022-07-12,False
+2022-07-06,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-07-14,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-07-18,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-08-09,XOM,34088,EXXON MOBIL CORP,2115436,ExxonMobil Holdings Corp,ok,2020-09-01,True
+2022-08-11,CLMT,1340122,"Calumet Specialty Products Partners, L.P.",2013745,"Calumet, Inc. /DE",ok,2020-09-01,True
+2022-08-15,CLMT,1340122,"Calumet Specialty Products Partners, L.P.",2013745,"Calumet, Inc. /DE",ok,2020-09-01,True
+2022-08-23,BHVN,1689813,Biohaven Pharmaceutical Holding Co Ltd.,1935979,Biohaven Ltd.,sin precios,2022-09-23,False
+2022-08-31,CLMT,1340122,"Calumet Specialty Products Partners, L.P.",2013745,"Calumet, Inc. /DE",ok,2020-09-01,True
+2022-09-22,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2022-09-30,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-10-03,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-10-05,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-10-12,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-10-14,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-10-18,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-11-02,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2022-11-04,B,9984,BARNES GROUP INC,756894,BARRICK MINING CORP,ok,2020-09-01,True
+2022-11-09,RAIN,1724979,Rain Oncology Inc.,2028293,"Rain Enhancement Technologies Holdco, Inc.",sin precios,2025-01-02,False
+2022-11-09,B,9984,BARNES GROUP INC,756894,BARRICK MINING CORP,ok,2020-09-01,True
+2022-11-11,RAIN,1724979,Rain Oncology Inc.,2028293,"Rain Enhancement Technologies Holdco, Inc.",sin precios,2025-01-02,False
+2022-11-15,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-11-15,RAIN,1724979,Rain Oncology Inc.,2028293,"Rain Enhancement Technologies Holdco, Inc.",sin precios,2025-01-02,False
+2022-11-24,RAIN,1724979,Rain Oncology Inc.,2028293,"Rain Enhancement Technologies Holdco, Inc.",sin precios,2025-01-02,False
+2022-12-01,GLG,1556266,"BAIYU Holdings, Inc.",2119287,GLGHK Ltd,sin precios,,False
+2022-12-06,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2022-12-16,DOC,1574540,"DOC DR Holdco, LLC",765880,"HEALTHPEAK PROPERTIES, INC.",descartada,2020-09-01,True
+2022-12-19,OSG,75208,OVERSEAS SHIPHOLDING GROUP INC,874501,OCTAVE SPECIALTY GROUP INC,ok,2020-09-01,True
+2022-12-29,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2022-12-30,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2023-01-04,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2023-01-04,NA,1371451,HIGHWATER ETHANOL LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2023-02-01,CAMP,730255,CalAmp Corp.,1736730,Camp4 Therapeutics Corp,sin precios,2024-10-11,False
+2023-02-06,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2023-03-10,UNIT,1620280,Uniti Group LLC,2020795,Uniti Group Inc.,descartada,2020-09-01,True
+2023-03-16,AESI,1910950,AESI Holdings Inc.,1984060,Atlas Energy Solutions Inc.,sin precios,2023-03-09,True
+2023-03-17,VNOM,1602065,"VNOM Sub, Inc.",2074176,"Viper Energy, Inc.",ok,2020-09-01,True
+2023-05-04,B,9984,BARNES GROUP INC,756894,BARRICK MINING CORP,ok,2020-09-01,True
+2023-05-11,CWBC,1051343,COMMUNITY WEST BANCSHARES /,1127371,Community West Bancshares,ok,2020-09-01,True
+2023-05-12,LIFE,1339970,aTYR PHARMA INC,1788451,Ethos Technologies Inc.,sin precios,2026-01-29,False
+2023-06-01,AESI,1910950,AESI Holdings Inc.,1984060,Atlas Energy Solutions Inc.,ok,2023-03-09,True
+2023-06-07,AESI,1910950,AESI Holdings Inc.,1984060,Atlas Energy Solutions Inc.,ok,2023-03-09,True
+2023-06-12,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",descartada,2020-09-01,True
+2023-08-02,NA,1755755,"VINEBROOK HOMES TRUST, INC.",1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2023-08-03,XOM,34088,EXXON MOBIL CORP,2115436,ExxonMobil Holdings Corp,ok,2020-09-01,True
+2023-08-04,XOM,34088,EXXON MOBIL CORP,2115436,ExxonMobil Holdings Corp,ok,2020-09-01,True
+2023-08-08,USAC,1463913,US Alliance Corp,1522727,"USA Compression Partners, LP",ok,2020-09-01,True
+2023-08-18,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",descartada,2020-09-01,True
+2023-08-23,STRR,707388,"STAR OPERATING COMPANIES, INC.",1210708,"Star Equity Holdings, Inc.",descartada,2020-09-01,True
+2023-11-03,B,9984,BARNES GROUP INC,756894,BARRICK MINING CORP,ok,2020-09-01,True
+2023-11-08,B,9984,BARNES GROUP INC,756894,BARRICK MINING CORP,ok,2020-09-01,True
+2023-11-09,XOM,34088,EXXON MOBIL CORP,2115436,ExxonMobil Holdings Corp,ok,2020-09-01,True
+2023-11-10,B,9984,BARNES GROUP INC,756894,BARRICK MINING CORP,ok,2020-09-01,True
+2023-11-22,CLMT,1340122,"Calumet Specialty Products Partners, L.P.",2013745,"Calumet, Inc. /DE",ok,2020-09-01,True
+2023-12-18,OSG,75208,OVERSEAS SHIPHOLDING GROUP INC,874501,OCTAVE SPECIALTY GROUP INC,descartada,2020-09-01,True
+2024-02-01,AKTS,1584754,ATECH (PARENT) RESOLUTION CORP.,2035832,"Aktis Oncology, Inc.",sin precios,2026-01-09,False
+2024-02-13,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2024-03-11,SATS,1415404,EchoStar CORP,1920406,"Strive, Inc.",sin precios,2026-10-20,False
+2024-03-13,SATS,1415404,EchoStar CORP,1920406,"Strive, Inc.",sin precios,2026-10-20,False
+2024-04-02,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2024-05-07,NVRI,45876,ENVIRI LLC,2104052,Enviri Corp,ok,2020-09-01,True
+2024-06-07,NA,1156174,LAKE AREA CORN PROCESSORS LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2024-06-10,LSBK,1341318,"LAKE SHORE BANCORP, INC.",2059653,"Lake Shore Bancorp, Inc. /MD/",descartada,2020-09-01,True
+2024-06-21,XOM,34088,EXXON MOBIL CORP,2115436,ExxonMobil Holdings Corp,ok,2020-09-01,True
+2024-10-02,NA,1352081,Cardinal Ethanol LLC,1872302,Nano Labs Ltd,descartada,2022-07-12,True
+2024-11-14,NVRI,45876,ENVIRI LLC,2104052,Enviri Corp,ok,2020-09-01,True
+2024-11-15,SATS,1415404,EchoStar CORP,1920406,"Strive, Inc.",sin precios,2026-10-20,False
+2024-12-18,XPRO,1575828,EXPRO GROUP HOLDINGS N.V.,2126198,Expro Ltd,ok,2020-09-01,True
+2025-03-19,NVRI,45876,ENVIRI LLC,2104052,Enviri Corp,ok,2020-09-01,True
+2025-08-05,PNFP,1115055,PINNACLE FINANCIAL PARTNERS INC,2082866,"Pinnacle Financial Partners, Inc.",ok,2020-09-01,True
+2025-08-11,PNFP,1115055,PINNACLE FINANCIAL PARTNERS INC,2082866,"Pinnacle Financial Partners, Inc.",ok,2020-09-01,True
+2025-10-22,PNFP,1115055,PINNACLE FINANCIAL PARTNERS INC,2082866,"Pinnacle Financial Partners, Inc.",ok,2020-09-01,True

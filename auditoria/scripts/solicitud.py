@@ -38,7 +38,8 @@ class SolicitudInvalida(Exception):
     pass
 
 
-def comprobar_contenido(ruta_rel, texto, datos=DATOS):
+def comprobar_contenido(ruta_rel, texto, datos=None):
+    datos = DATOS if datos is None else datos  # se resuelve al llamar (los tests sustituyen DATOS)
     m = RE_RUTA.fullmatch(ruta_rel)
     if not m:
         raise SolicitudInvalida("ruta no permitida")

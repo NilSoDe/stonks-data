@@ -1,0 +1,1639 @@
+ticker_fichas,ciks,tickers_sec_actuales,motivos,sin_precios_en_backtest,fichas_sin_precios
+(CALX),1406666,CALX,símbolo mal formado; ticker distinto del actual en la SEC,True,2
+(NYSE:FBC),1033012,,símbolo mal formado; CIK sin ticker actual en la SEC; emisor con baja,True,3
+(SIRI),908937,SIRI,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,1
+--,1642985,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+9QGNC@RY,350852,CTBI,símbolo mal formado; ticker distinto del actual en la SEC,True,1
+AAIC,1209028,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AAN,1821393,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+AATC,943034,AATC,emisor con baja,False,0
+ABCB,351569,ABCB,emisor con baja,False,0
+ABL,1814287,ABX;ABXL,ticker distinto del actual en la SEC; emisor con baja,True,3
+ABM,771497,ABM,emisor con baja,False,0
+ABR,1253986,ABR;ABR-PD;ABR-PE;ABR-PF,emisor con baja,False,0
+ABTC,1755953,ABTC,emisor con baja,False,0
+ACA,1739445,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+ACC,1283630,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ACCD,1481646,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ACCO,712034,ACCO,emisor con baja,False,0
+ACDC,1881487,ACDC,emisor con baja,False,0
+ACEL,1698991,ACEL,emisor con baja,False,0
+ACER,1069308,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ACGL,947484,ACGL;ACGLN;ACGLO,emisor con baja,False,0
+ACHR,1824502,ACHR,emisor con baja,False,0
+ACIC,1401521,ACIC,emisor con baja,False,0
+ACRG.A.U,1762359,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ACST,1444192,GRCE,ticker distinto del actual en la SEC,True,1
+ACVA,1637873,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+ADBE,796343,ADBE,emisor con baja,False,0
+ADES,1515156,ARQ,ticker distinto del actual en la SEC; emisor con baja,True,3
+ADI,6281,ADI,emisor con baja,False,0
+ADM,7084,ADM,emisor con baja,False,0
+ADMA,1368514,ADMA,emisor con baja,False,0
+ADTN,926282,ADTN,emisor con baja,False,0
+ADV,1776661,ADV,emisor con baja,False,0
+ADVM,1501756,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+AEL,1039828,ANG-PD,ticker distinto del actual en la SEC; emisor con baja,True,1
+AENT,1823584,AENT;AENTW,emisor con baja,False,0
+AEO,919012,AEO,emisor con baja,False,0
+AES,874761,AES,emisor con baja,True,4
+AESI,1910950;1984060,AESI,ticker con varios CIK; emisor con baja,True,1
+AFBI,1823406,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AFG,1042046,AFG;AFGB;AFGC;AFGD;AFGE,emisor con baja,False,0
+AFIB,1522860,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+AFL,4977,AFL,emisor con baja,False,0
+AGFY,1800637,RYM,ticker distinto del actual en la SEC,True,5
+AGLE,1636282,SYRE,ticker distinto del actual en la SEC,True,3
+AGM,845877,AGM;AGM-A;AGM-PD;AGM-PE;AGM-PF;AGM-PG;AGM-PH;AGM-PI,emisor con baja,False,0
+AGX,100591,AGX,emisor con baja,False,0
+AHCO,1725255,AHCO,emisor con baja,False,0
+AHH,1569187,AHRT;AHRT-PA,ticker distinto del actual en la SEC,True,4
+AIG,5272,AIG,emisor con baja,False,0
+AIKI,12239,DOMH,ticker distinto del actual en la SEC,True,2
+AIN,819793,AIN,emisor con baja,False,0
+AINC,1604738,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+AINV,1278752,MFIC;MFICL,ticker distinto del actual en la SEC; emisor con baja,True,1
+AIRC,1820877,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+AIRJ,1855474,AIRJ;AIRJW,emisor con baja,False,0
+AISP,1842566,AISP;AISPW,emisor con baja,False,0
+AIV,922864,AIV,emisor con baja,False,0
+AKRO,1744659,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+AKTS,1584754;2035832,AKTS,ticker con varios CIK; emisor con baja,True,4
+AKYA,1711933,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+AL,1487712,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ALIM,1267602,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ALIT,1809104,ALIT,emisor con baja,False,0
+ALLE,1579241,ALLE,emisor con baja,False,0
+ALLK,1564824,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ALLY,40729,ALLY,emisor con baja,False,0
+ALOT,8146,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+ALR,1159281,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ALTG,1759824,ALTG;ALTG-PA,emisor con baja,False,0
+ALTI,1838615,ALTI,emisor con baja,False,0
+AM,1623925,AM,emisor con baja,False,0
+AMAT,6951,AMAT,emisor con baja,False,0
+AMBC,874501,OSG,ticker distinto del actual en la SEC; emisor con baja,True,9
+AMC,1411579,AMC,emisor con baja,False,0
+AMD,2488,AMD,emisor con baja,False,0
+AME,1037868,AME,emisor con baja,False,0
+AMED,896262,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AMG,1004434,AMG;MGR;MGRB;MGRD;MGRE,emisor con baja,False,0
+AMH,1562401,AMH;AMH-PG;AMH-PH,emisor con baja,False,0
+AMPS,1828723,,CIK sin ticker actual en la SEC; emisor con baja,True,6
+AMPY,1533924,AMPY,emisor con baja,False,0
+AMRK,1591588,GOLD,ticker distinto del actual en la SEC; emisor con baja,True,1
+AMRX,1723128,AMRX,emisor con baja,False,0
+AMS,744825,AMS,emisor con baja,False,0
+AMSWA,713425,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AMT,1053507,AMT,emisor con baja,False,0
+AMTB,1734342,AMTB,emisor con baja,False,0
+AMTI,1801777,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+AMWD,794619,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+AMZE,1880343,AMZE;AMZED,emisor con baja,True,1
+ANGN,1601485,ELTX,ticker distinto del actual en la SEC,True,4
+ANGX,1865200,ANGX,emisor con baja,False,0
+ANVS,1477845,ANVS,emisor con baja,False,0
+AON,315293,AON,emisor con baja,False,0
+AP,6176,AP,emisor con baja,False,0
+APCX,1070050,APCX;APCXW,emisor con baja,False,0
+APD,2969,APD,emisor con baja,False,0
+APEN,1251769,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+APGE,1974640,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+APLD,1144879,APLD,emisor con baja,False,0
+APLT,1697532,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+APO,1411494;1858681,APO;APOS,ticker con varios CIK; emisor con baja,False,0
+APTO,882361,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+APTV,1521332,APTV,emisor con baja,False,0
+APTX,1674365,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+ARCC,1287750,ARCC,emisor con baja,False,0
+ARCH,1037676,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ARE,1035443,ARE,emisor con baja,False,0
+AREN,894871,PAAI,ticker distinto del actual en la SEC,True,1
+ARES,1176948,ARES;ARES-PB,emisor con baja,False,0
+ARI,1467760,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ARIS,1865187,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+ARKO,1823794,ARKO,emisor con baja,False,0
+ARMP,921114,ARMP,emisor con baja,False,0
+ARNC,1790982,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ARQ,1515156,ARQ,emisor con baja,False,0
+ARR,1428205,ARR;ARR-PC,emisor con baja,False,0
+ASB,7789,ASB;ASB-PE;ASB-PF;ASBA,emisor con baja,False,0
+ASLE,1754170,ASLE,emisor con baja,False,0
+ASTI,1350102,ASTI,emisor con baja,False,0
+ASTR,1814329;1828723,,ticker con varios CIK; CIK sin ticker actual en la SEC; emisor con baja,True,4
+ASTS,1780312,ASTS,emisor con baja,False,0
+ASXC,876378,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ATAX,1059142,GHI,ticker distinto del actual en la SEC; emisor con baja,True,2
+ATCX,1751143,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ATGE,730464,CVSA,ticker distinto del actual en la SEC,True,4
+ATH,1527469,ATH-PA;ATH-PB;ATH-PD;ATH-PE;ATHS,ticker distinto del actual en la SEC; emisor con baja,True,1
+ATHA,1620463,LONA,ticker distinto del actual en la SEC,True,5
+ATHX,1368148,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ATLC,1464343,ATLC;ATLCL;ATLCP;ATLCZ,emisor con baja,False,0
+ATLN,1605888,CIRC,ticker distinto del actual en la SEC; emisor con baja,True,1
+ATNF,1690080,FRMM,ticker distinto del actual en la SEC; emisor con baja,True,2
+ATRI,701288,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ATSG,894081,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ATUS,1702780,OPTU,ticker distinto del actual en la SEC,True,4
+ATVI,718877,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ATXI,1644963,ATXI,emisor con baja,False,0
+ATXS,1454789,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+AUB,883948,AUB;AUB-PA,emisor con baja,False,0
+AUD,1067837,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+AUGG,1448597,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AUGX,1769804,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+AULT,896493,GPUS;GPUS-PD,ticker distinto del actual en la SEC,True,1
+AUR,1828108,AUR,emisor con baja,False,0
+AVA,104918,AVA,emisor con baja,False,0
+AVCT,1704760,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+AVDL,1012477,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+AVDX,1858257,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AVGO,1730168,AVGO,emisor con baja,False,0
+AVNS,1606498,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+AVPT,1777921,AVPT,emisor con baja,False,0
+AVTE,1798749,JBIO,ticker distinto del actual en la SEC,True,1
+AVTR,1722482,AVTR,emisor con baja,False,0
+AVTX,1534120,AVTX,emisor con baja,False,0
+AX,1299709,AX,emisor con baja,False,0
+AXDX,727207,,CIK sin ticker actual en la SEC; emisor con baja,True,12
+AXIA3,1439124,AXIAY;AXICY,ticker distinto del actual en la SEC; emisor con baja,True,11
+AXS,1214816,AXS;AXS-PE,emisor con baja,False,0
+AYI,1144215,AYI,emisor con baja,False,0
+AYX,1689923,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+AZEK,1782754,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+AZO,866787,AZO,emisor con baja,False,0
+AZYO,1708527,ELUT,ticker distinto del actual en la SEC,True,1
+AZZ,8947,AZZ,emisor con baja,False,0
+B,9984,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+BA,12927,BA;BA-PA,emisor con baja,False,0
+BAC,70858,BAC;BAC-PB;BAC-PE;BAC-PK;BAC-PL;BAC-PM;BAC-PN;BAC-PO;BAC-PP;BAC-PQ;BAC-PS;BACRP;BML-PG;BML-PH;BML-PJ;BML-PL;MER-PK,emisor con baja,False,0
+BALL,9389,BALL,emisor con baja,False,0
+BANC,1169770,BANC;BANC-PF,emisor con baja,False,0
+BANX,1578987,BANX,emisor con baja,False,0
+BARK,1819574,BARK,emisor con baja,False,0
+BASE,1845022,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BBAI,1836981,BBAI,emisor con baja,False,0
+BBBY,886158;1130713,NXH,ticker con varios CIK; ticker distinto del actual en la SEC; emisor con baja,True,7
+BBCP,1703956,BBCP,emisor con baja,False,0
+BBDC,1379785,BBDC,emisor con baja,False,0
+BBWI,701985,BBWI,emisor con baja,False,0
+BBXIA/B,1814974,BBXIA;BBXIB,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,2
+BCAB,1826892,BCAB,emisor con baja,False,0
+BCDA,925741,BCDA,emisor con baja,False,0
+BCIC,1372807,BCIC,emisor con baja,False,0
+BCOR,1068875,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+BCOV,1313275,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+BCPL,1726548,,CIK sin ticker actual en la SEC,True,1
+BCTX,1610820,BCTX;BCTXL;BCTXZ,emisor con baja,False,0
+BDC,913142,BDC,emisor con baja,False,0
+BDCO,793306,BDCO,emisor con baja,False,0
+BDN,790816,BDN,emisor con baja,False,0
+BDSI,1103021,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+BDX,10795,BDX,emisor con baja,False,0
+BEAT,1779372,BEAT,emisor con baja,False,0
+BECN,1124941,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+BEEP,1847874,BEEP,emisor con baja,False,0
+BERY,1378992,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BETR,1835856,BETR;BETRW,emisor con baja,False,0
+BFI,1723580,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BFLY,1804176,BFLY,emisor con baja,False,0
+BFS,907254,BFS;BFS-PD;BFS-PE,emisor con baja,False,0
+BGC,1094831,BGC,emisor con baja,False,0
+BGS,1278027,BGS,emisor con baja,False,0
+BGSF,1474903,BGSF,emisor con baja,False,0
+BHG,1671284,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+BHIL,1830210,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+BHLB,1108134,BBT,ticker distinto del actual en la SEC,True,4
+BHVN,1689813;1935979,BHVN,ticker con varios CIK; emisor con baja,True,4
+BIG,768835,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BIGC,1626450,CMRC,ticker distinto del actual en la SEC,True,2
+BIGZ,1836057,BTX,ticker distinto del actual en la SEC,True,1
+BKD,1332349,BKD,emisor con baja,False,0
+BKGM,1527383,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+BKI,1627014,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BKKT,1820302,BKKT,emisor con baja,False,0
+BKNG,1075531,BKNG,emisor con baja,False,0
+BKR,1701605,BKR,emisor con baja,False,0
+BKSC,1007273,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+BKTI,2186,BKTI,emisor con baja,False,0
+BLBX,1567900,ALOY,ticker distinto del actual en la SEC,True,3
+BLDE,1779128,SRTA,ticker distinto del actual en la SEC; emisor con baja,True,1
+BLDR,1316835,BLDR,emisor con baja,False,0
+BLFY,1846017,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BLI,1689657,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+BLK,1364742,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+BLL,9389,BALL,ticker distinto del actual en la SEC; emisor con baja,True,6
+BLNE,1534708,BLNE,emisor con baja,False,0
+BLNK,1429764,BLNK,emisor con baja,False,0
+BMNM,1275477,BMNM,emisor con baja,False,0
+BMNR,1829311,BMNP;BMNR,emisor con baja,False,0
+BMY,14272,BMY;CELG-RI,emisor con baja,False,0
+BNED,1634117,BNED,emisor con baja,False,0
+BOC,1494582,BOC,emisor con baja,False,0
+BODY,1826889,BODI;BODYW,ticker distinto del actual en la SEC; emisor con baja,True,8
+BOKF,875357,BOKF,emisor con baja,False,0
+BOW,2002473,BOW,emisor con baja,True,1
+BOWL,1840572,LUCK,ticker distinto del actual en la SEC; emisor con baja,True,1
+BOXD,1828672,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+BPMC,1597264,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BRBR,1772016,BRBR,emisor con baja,False,0
+BRC,746598,BRC,emisor con baja,False,0
+BRCC,1891101,BRCC,emisor con baja,False,0
+BRDS,1861449,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+BRK.A,1067983,BRK-A;BRK-B,ticker distinto del actual en la SEC; emisor con baja,False,0
+BRKL,1049782,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+BRMK,1784797,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BRP,1781755,BWIN,ticker distinto del actual en la SEC,True,7
+BRR,2076163,SVIA;SVIAW,ticker distinto del actual en la SEC,True,1
+BRT,14846,BRT,emisor con baja,False,0
+BRY,1705873,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BSTG,1563665,HRGN,ticker distinto del actual en la SEC; emisor con baja,True,2
+BSX,885725,BSX,emisor con baja,False,0
+BTBD,1718224,BTBD,emisor con baja,False,0
+BTMD,1819253,BTMD,emisor con baja,False,0
+BTN,946454,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+BTRS,1774155,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+BTTR,1471727,SRXH,ticker distinto del actual en la SEC,True,1
+BTTX,1832415,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+BTU,1064728,BTU,emisor con baja,False,0
+BVFL,1302387,BVFL,emisor con baja,False,0
+BVH,315858,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+BW,1630805,BW;BW-PA,emisor con baja,False,0
+BWA,908255,BWA,emisor con baja,False,0
+BWEN,1120370,BWEN,emisor con baja,False,0
+BWMX,1788257,BWMX,emisor con baja,False,0
+BX,1393818,BX,emisor con baja,False,0
+BXP,1037540,BXP,emisor con baja,False,0
+BYON,1130713,NXH,ticker distinto del actual en la SEC; emisor con baja,True,5
+BZFD,1828972,BZFD;BZFDW,emisor con baja,False,0
+BZH,915840,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+CAKE,887596,CAKE,emisor con baja,False,0
+CALA,1496671,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+CAMP,730255;1736730,CAMP,ticker con varios CIK; emisor con baja,True,16
+CANO,1800682,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+CARR,1783180,CARR,emisor con baja,False,0
+CARV,1016178,CARV,emisor con baja,False,0
+CASA,1333835,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CASI,895051,,CIK sin ticker actual en la SEC; emisor con baja,True,6
+CAT,18230,CAT,emisor con baja,False,0
+CATY,861842,CATY,emisor con baja,False,0
+CAUD,1854583,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CB,896159,CB,emisor con baja,False,0
+CBAN,711669,CBAN,emisor con baja,False,0
+CBAY,1042074,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CBL,910612,CBL,emisor con baja,True,1
+CBRE,1138118,CBRE,emisor con baja,False,0
+CBSH,22356,CBSH,emisor con baja,False,0
+CBTX,1473844,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CBZ,944148,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CCAP,1633336,CCAP,emisor con baja,False,0
+CCB,1437958,CCB,emisor con baja,False,0
+CCCS,1818201,CCC,ticker distinto del actual en la SEC; emisor con baja,True,2
+CCEL,862692,CCEL,emisor con baja,False,0
+CCI,1051470,CCI,emisor con baja,False,0
+CCL,815097,CCL,emisor con baja,False,0
+CCLD,1582982,CCLD,emisor con baja,False,0
+CCLP,1449488,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CCO,1334978,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CCRN,1141103,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CDMO,704562,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CDTX,1610618,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CDXC,1386570,NAGE,ticker distinto del actual en la SEC,True,1
+CE,1306830,CE,emisor con baja,False,0
+CECE,3197,CECO,ticker distinto del actual en la SEC; emisor con baja,True,4
+CECO,3197,CECO,emisor con baja,False,0
+CELU,1752828,CELU,emisor con baja,False,0
+CENQU,1841425,VGAS;VGASW,ticker distinto del actual en la SEC; emisor con baja,True,1
+CENX,949157,CENX,emisor con baja,False,0
+CERE,1805387,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CFB,1458412,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CFNB,803016,CFNB,emisor con baja,False,0
+CFR,39263,CFR;CFR-PB,emisor con baja,False,0
+CGBD,1544206,CGBD,emisor con baja,False,0
+CGEH,1009759,CEPL,ticker distinto del actual en la SEC; emisor con baja,True,1
+CHK,895126,EXE,ticker distinto del actual en la SEC; emisor con baja,True,3
+CHPT,1777393,CHPT,emisor con baja,False,0
+CHRD,1486159,CHRD,emisor con baja,False,0
+CHRO,1919246,PTHS,ticker distinto del actual en la SEC,True,1
+CHTR,1091667,CHTR;CHTRP,emisor con baja,False,0
+CHUC,1134765,CHUC,emisor con baja,False,0
+CINC,1868734,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CING,1862150,CING;CINGW,emisor con baja,False,0
+CIO,1593222,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CIVB,944745,CIVB,emisor con baja,False,0
+CIVI,1509589,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+CIZN,1075706,CIZN,emisor con baja,False,0
+CLDI,1855485,CLDI;CLDWW,emisor con baja,False,0
+CLF,764065,CLF,emisor con baja,False,0
+CLH,822818,CLH,emisor con baja,False,0
+CLMT,1340122,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+CLNN,1822791,CLNN,emisor con baja,False,0
+CLOV,1801170,CLOV,emisor con baja,False,0
+CLR,732834,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+CLRD,895665,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+CLS,1030894,CLS,emisor con baja,False,0
+CLSD,1539029,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CLVT,1764046,CLVT,emisor con baja,False,0
+CMCT,908311,CMCT,emisor con baja,False,0
+CME,1156375,CME,emisor con baja,False,0
+CMI,26172,CMI,emisor con baja,False,0
+CMP,1227654,CMP,emisor con baja,False,0
+CMPO,1823144,GPGI,ticker distinto del actual en la SEC; emisor con baja,True,6
+CMPR,1262976,CMPR,emisor con baja,False,0
+CMRA,1907685,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+CMXC,1493712,STME,ticker distinto del actual en la SEC,True,1
+CNA,21175,CNA,emisor con baja,False,0
+CNCE,1367920,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CNDT,1677703,CNDT,emisor con baja,False,0
+CNFR,1502292,PRHI;PRHIZ,ticker distinto del actual en la SEC; emisor con baja,True,3
+CNH,1567094,CNH,emisor con baja,False,0
+CNMD,816956,CNMD,emisor con baja,False,0
+CNP,1130310,CNP,emisor con baja,False,0
+CNTA,1847903,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+CNTM,1895249,CNTM,emisor con baja,False,0
+COCH,1840877,COCH;COCHW,emisor con baja,False,0
+COHR,820318,COHR,emisor con baja,False,0
+COLD,1455863,COLD,emisor con baja,False,0
+COMM,1517228,VISN,ticker distinto del actual en la SEC,True,16
+COO,711404,COO,emisor con baja,False,0
+COOP,933136,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+COR,1140859,COR,emisor con baja,False,0
+CORZ,1839341,CORZ;CORZR;CORZW;CORZZ,emisor con baja,False,0
+COST,909832,COST,emisor con baja,False,0
+COWN,1466538,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CPE,928022,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CPF,701347,CPF,emisor con baja,False,0
+CRAWA,47307,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CRC,1609253,CRC,emisor con baja,False,0
+CRDA CRDB,25475,CRD-A;CRD-B,símbolo mal formado; ticker distinto del actual en la SEC,True,3
+CRDF,1213037,CRDF,emisor con baja,False,0
+CRESY,1034957,CRESY,emisor con baja,False,0
+CREX,1356093,CREX,emisor con baja,False,0
+CRGE,1277250,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CRH,849395,CRH,emisor con baja,False,0
+CRKR,1162896,PROP,ticker distinto del actual en la SEC; emisor con baja,True,1
+CRMD,1410098,CRMD,emisor con baja,False,0
+CRNX,1658247,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CRTD,1357671,CRTD,emisor con baja,False,0
+CRY,784199,AORT,ticker distinto del actual en la SEC; emisor con baja,True,1
+CRYM,1533030,,CIK sin ticker actual en la SEC,False,0
+CSAN,1402902,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CSSE,1679063,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CSTR,1676479,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CSWC,17313,CSWC,emisor con baja,False,0
+CSX,277948,CSX,emisor con baja,False,0
+CTEV,1793229,CTEV,emisor con baja,False,0
+CTGO,1502377,CTGO,emisor con baja,False,0
+CTHR,1015155,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CTLP,896429,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+CTLT,1596783,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CTO,23795,CTO;CTO-PA,emisor con baja,False,0
+CTOS,1709682,CTOS,emisor con baja,False,0
+CTRA,858470,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CTV,1835378,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CUBI,1488813,CUBB;CUBI,emisor con baja,False,0
+CUK,1125259,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CULP,723603,CULP,emisor con baja,False,0
+CURI,1776909,CURI,emisor con baja,False,0
+CURO,1711291,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+CUTR,1162461,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CVCY,1127371,CWBC,ticker distinto del actual en la SEC,True,1
+CVGW,1133470,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+CVM,725363,CVM,emisor con baja,False,0
+CVNA,1690820,CVNA,emisor con baja,False,0
+CVT,1827075,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+CWAN,1866368,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+CWBC,1051343;1127371,CWBC,ticker con varios CIK; emisor con baja,False,0
+CWEN,1567683,CWEN,emisor con baja,False,0
+CXNU,2066836,CNXU,ticker distinto del actual en la SEC,True,1
+CXT,25445,CXT,emisor con baja,False,0
+CYAN,768408,CYAN,emisor con baja,False,0
+CYBN,1833141,HELP,ticker distinto del actual en la SEC; emisor con baja,True,4
+CYH,1108109,CYH,emisor con baja,False,0
+CYTH,922247,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+D,715957,D,emisor con baja,False,0
+DAL,27904,DAL,emisor con baja,False,0
+DASH,1792789,DASH,emisor con baja,False,0
+DAVE,1841408,DAVE;DAVEW,emisor con baja,False,0
+DBD,28823,DBD,emisor con baja,True,2
+DBGI,1668010,DBGI,emisor con baja,False,0
+DBRG,1679688,DBRHP;DBRIP;DBRJP,ticker distinto del actual en la SEC; emisor con baja,True,2
+DC,1852353,DC,emisor con baja,False,0
+DCOM,846617,DCBG;DCOM;DCOM-P,emisor con baja,False,0
+DCPH,1654151,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+DCTH,872912,DCTH,emisor con baja,False,0
+DDS,28917,DDS;DDT,emisor con baja,False,0
+DE,315189,DE,emisor con baja,False,0
+DECK,910521,DECK,emisor con baja,False,0
+DFH,1825088,DFH,emisor con baja,False,0
+DHHC,1830188,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+DHIL,909108,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+DICE,1645569,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+DISH,1001082,,CIK sin ticker actual en la SEC; emisor con baja,True,11
+DK,1694426,DK,emisor con baja,False,0
+DKNG,1772757;1883685,DKNG,ticker con varios CIK; emisor con baja,False,0
+DLR,1297996,DLR;DLR-PJ;DLR-PK;DLR-PL,emisor con baja,False,0
+DM,1754820,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+DMRC,1438231,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+DMTK,1651944,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+DNA,1830214,DNA,emisor con baja,False,0
+DNAY,1850079,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+DNB,1799208,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+DOC,765880;1574540,DOC,ticker con varios CIK; emisor con baja,False,0
+DOMA,1722438,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+DOMO,1505952,HUCK,ticker distinto del actual en la SEC,True,9
+DPW,896493,GPUS;GPUS-PD,ticker distinto del actual en la SEC,True,7
+DPZ,1286681,DPZ,emisor con baja,False,0
+DRI,940944,DRI,emisor con baja,False,0
+DRIO,1533998,DRIO,emisor con baja,False,0
+DRRX,1082038,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+DRTT,1340476,DRTTF,ticker distinto del actual en la SEC; emisor con baja,True,3
+DRTTF,1340476,DRTTF,emisor con baja,False,0
+DS,1175483,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+DSEY,1831617,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+DSGR,703604,DSGR,emisor con baja,True,3
+DTC,1870600,SBDS,ticker distinto del actual en la SEC; emisor con baja,True,8
+DTI,1884516,DTI,emisor con baja,False,0
+DV,1819928,DV,emisor con baja,True,1
+DVN,1090012,DVN,emisor con baja,False,0
+DX,826675,DX;DX-PC;DX-PD,emisor con baja,False,0
+DXC,1688568,DXC,emisor con baja,False,0
+DXLG,813298,DXLG,emisor con baja,False,0
+DZSI,1101680,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+EAF,931148,EAF,emisor con baja,False,0
+EAST,1534708,BLNE,ticker distinto del actual en la SEC; emisor con baja,True,1
+EBIX,814549,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+EBZT,1730869,EBZT,emisor con baja,False,0
+ECC,1604174,ECC;ECC-PD;ECCC;ECCU;ECCV,emisor con baja,False,0
+ECIA,930775,ECIA,emisor con baja,False,0
+ECL,31462,ECL,emisor con baja,False,0
+ECOR,1560258,ECOR,emisor con baja,False,0
+EEFT,1029199,EEFT,emisor con baja,False,0
+EEX,1579214,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+EFOI,924168,EFOI,emisor con baja,False,0
+EGY,894627,EGY,emisor con baja,False,0
+EHAB,1803737,,CIK sin ticker actual en la SEC; emisor con baja,True,6
+EHC,785161,EHC,emisor con baja,False,0
+EIGR,1305253,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ELAN,1739104,ELAN,emisor con baja,False,0
+ELIQ,1827871,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ELMD,1488917,ELMD,emisor con baja,False,0
+ELV,1156039,ELV,emisor con baja,False,0
+ELY,837465,CALY,ticker distinto del actual en la SEC; emisor con baja,True,2
+ELYM,1768446,CLYM,ticker distinto del actual en la SEC,True,1
+ELYS,1080319,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+EML,31107,EML,emisor con baja,False,0
+EMMA,822370,EMMA,emisor con baja,False,0
+EMN,915389,EMN,emisor con baja,False,0
+EMR,32604,EMR,emisor con baja,False,0
+ENDI,1908984,ENDI,emisor con baja,False,0
+ENFN,1868912,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ENHA,1956439,ENHA,emisor con baja,False,0
+ENOB,1527728,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ENOV,1420800,ENOV,emisor con baja,False,0
+ENR,1632790,ENR,emisor con baja,False,0
+ENV,1337619,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ENVX,1828318,ENVX;ENVXW,emisor con baja,False,0
+ENZ,316253,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+EOG,821189,EOG,emisor con baja,False,0
+EONR,1842556,EONR;EONR-WT,emisor con baja,False,0
+EOSE,1805077,EOSE;EOSEW,emisor con baja,False,0
+EPIX,1633932,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+EQBK,1227500,EQBK,emisor con baja,False,0
+ERNA,748592,ERNA;ERNAW,emisor con baja,False,0
+ESGR,1363829,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ESI,1590714,ESI,emisor con baja,False,0
+ESOA,1357971,ESOA,emisor con baja,False,0
+ESS,920522,ESS,emisor con baja,False,0
+ESTE,10254,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ET,1276187,ET;ET-PI,emisor con baja,False,0
+ETNB,1785173,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+ETR,65984,ETR,emisor con baja,False,0
+ETST,1538495,ETST,emisor con baja,False,0
+ETWO,1800347,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+EU,1500881,EU,emisor con baja,False,0
+EVA,1592057,,CIK sin ticker actual en la SEC; emisor con baja,True,15
+EVBG,1437352,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+EVBN,842518,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+EVGN,1574565,EVGN,emisor con baja,False,0
+EVGO,1821159,EVGO,emisor con baja,False,0
+EVLO,1694665,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+EVLV,1805385,EVLV,emisor con baja,False,0
+EVOP,1704596,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+EVRG,1711269,EVRG,emisor con baja,False,0
+EVTV,1563568,AZIO,ticker distinto del actual en la SEC; emisor con baja,True,1
+EXAS,1124140,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+EXC,1109357,EXC,emisor con baja,False,0
+EXE,895126,EXE,emisor con baja,False,0
+EXPE,1324424,EXPE,emisor con baja,False,0
+EXPR,1483510,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+EYEN,1682639,HYPD,ticker distinto del actual en la SEC,True,1
+EYES,1266806,VANI,ticker distinto del actual en la SEC; emisor con baja,True,3
+EZFL,1817004,NXXT,ticker distinto del actual en la SEC,True,1
+F,37996,F;F-PB;F-PC;F-PD,emisor con baja,False,0
+FA,1210677,FA,emisor con baja,False,0
+FAF,1472787,FAF,emisor con baja,False,0
+FARM,34563,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+FARO,917491,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+FBNC,811589,FBNC,emisor con baja,False,0
+FBRT,1562528,FBRT;FBRT-PE,emisor con baja,False,0
+FBRX,1419041,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+FCFS,840489,FCFS,emisor con baja,False,0
+FCRD,1464963,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+FDP,1047340,DMC,ticker distinto del actual en la SEC,True,3
+FDX,1048911,FDX,emisor con baja,False,0
+FENC,1211583,FENC,emisor con baja,False,0
+FFBC,708955,FFBC,emisor con baja,False,0
+FGEN,921299,KYNB,ticker distinto del actual en la SEC,True,2
+FGF,1591890,FGC;FGCPP,ticker distinto del actual en la SEC,True,3
+FHB,36377,FHB,emisor con baja,False,0
+FHN,36966,FHN;FHN-PE;FHN-PF;FHN-PH,emisor con baja,False,0
+FI,798354,FISV,ticker distinto del actual en la SEC; emisor con baja,True,1
+FIBK,860413,FIBK,emisor con baja,False,0
+FIS,1136893,FIS,emisor con baja,False,0
+FISV,798354,FISV,emisor con baja,False,0
+FITB,35527,FITB;FITB-PA;FITB-PI;FITB-PK;FITB-PM,emisor con baja,False,0
+FL,850209,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+FLGC,1790169,ZSTK,ticker distinto del actual en la SEC,True,1
+FLIC,740663,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+FLL,891482,FLL,emisor con baja,False,0
+FLNT,1460329,FLNT,emisor con baja,False,0
+FLR,1124198,FLR,emisor con baja,False,0
+FLS,30625,FLS,emisor con baja,False,0
+FLUT,1635327,FLUT,emisor con baja,False,0
+FLYX,1843973,FLYX;FLYX-WT,emisor con baja,False,0
+FMAO,792966,FMAO,emisor con baja,False,0
+FMBH,700565,FMBH,emisor con baja,False,0
+FMC,37785,FMC,emisor con baja,False,0
+FMX,1061736,FMX,emisor con baja,False,0
+FNA,1531978,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+FNCH,1733257,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+FOA,1828937,FOA,emisor con baja,False,0
+FOR,1406587,FOR,emisor con baja,False,0
+FORA,1829280,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+FOSL,883569,FOSL,emisor con baja,False,0
+FPAY,1397047,,CIK sin ticker actual en la SEC; emisor con baja,True,11
+FPI,1591670,FPI,emisor con baja,False,0
+FRD,39092,FRD,emisor con baja,False,0
+FREE,1753706,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+FREY,1992243,TE,ticker distinto del actual en la SEC; emisor con baja,True,2
+FRG,1528930,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+FRPH,844059,FRPH,emisor con baja,False,0
+FRT,34903,FRT;FRT-PC,emisor con baja,False,0
+FSFG,1435508,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+FSR,1720990,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+FTAI,1590364,FTAI;FTAIM,emisor con baja,False,0
+FTV,1659166,FTV,emisor con baja,False,0
+FUL,39368,FUL,emisor con baja,False,0
+FUND,825202,FUND,emisor con baja,False,0
+FXLV,1788717,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+FYBR,20520,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GAB.M,794685,GAB;GAB-PG;GAB-PH;GAB-PK,ticker distinto del actual en la SEC; emisor con baja,True,1
+GAB.N,794685,GAB;GAB-PG;GAB-PH;GAB-PK,ticker distinto del actual en la SEC; emisor con baja,True,2
+GAB.Q,794685,GAB;GAB-PG;GAB-PH;GAB-PK,ticker distinto del actual en la SEC; emisor con baja,True,1
+GABC,714395,GABC,emisor con baja,False,0
+GAN,1799332,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+GATO,1517006,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+GBCI,868671,GBCI,emisor con baja,False,0
+GBDC,1476765,GBDC,emisor con baja,False,0
+GBIO,1733294,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+GBLI,1494904,GBLI,emisor con baja,False,0
+GBTG,1820872,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GCI,1579684,TDAY,ticker distinto del actual en la SEC; emisor con baja,True,8
+GCO,18498,GCO,emisor con baja,False,0
+GCTS,1851961,GCTS;GCTS-WT,emisor con baja,False,0
+GDYN,1743725,GDYN,emisor con baja,False,0
+GE,40545,GE,emisor con baja,False,0
+GECC,1675033,GECC;GECCG;GECCH;GECCI,emisor con baja,False,0
+"GEF, GEF-B",43920,GEF;GEF-B,símbolo mal formado; ticker distinto del actual en la SEC,True,10
+"GEF,GEF.B",43920,GEF;GEF-B,símbolo mal formado; ticker distinto del actual en la SEC,True,13
+GETR,1839608,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GGT,921671,GGT;GGT-PE;GGT-PG,emisor con baja,False,0
+GGZ,1585855,GGZ,emisor con baja,False,0
+GGZ.B,1585855,GGZ,ticker distinto del actual en la SEC; emisor con baja,True,2
+GGZ.E,1585855,GGZ,ticker distinto del actual en la SEC; emisor con baja,True,1
+GHL,1282977,,CIK sin ticker actual en la SEC; emisor con baja,True,10
+GL,320335,GL;GL-PD,emisor con baja,False,0
+GLBL,1838615,ALTI,ticker distinto del actual en la SEC; emisor con baja,True,1
+GLDD,1372020,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+GLG,1556266,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GLIBK,2057463,GLIBA;GLIBB;GLIBK,emisor con baja,False,0
+GLS,1805087,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GLT,41719,MAGN,ticker distinto del actual en la SEC; emisor con baja,True,8
+GLYC,1253689,CBIO,ticker distinto del actual en la SEC,True,2
+GM,1467858,GM,emisor con baja,False,0
+GME,1326380,GME,emisor con baja,False,0
+GMRE,1533615,XRN;XRN-PA;XRN-PB,ticker distinto del actual en la SEC,True,3
+GMS,1600438,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GNTY,1058867,,CIK sin ticker actual en la SEC; emisor con baja,True,14
+GOCO,1808220,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+GOED,1810140,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+GOEV,1750153,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+GPGI,1823144,GPGI,emisor con baja,False,0
+GPOR,874499,GPOR,emisor con baja,False,0
+GRAB,1855612,GRAB;GRABW,emisor con baja,False,0
+GRBK,1373670,GRBK;GRBK-PA,emisor con baja,False,0
+GRC,42682,GRC,emisor con baja,False,0
+GREE,1844971,VIP,ticker distinto del actual en la SEC; emisor con baja,True,4
+GRML,1907223,GRML;GRMLW,emisor con baja,False,0
+GRNA,1822691,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+GRND,1820144,GRND,emisor con baja,False,0
+GRNT,1928446,GRNT,emisor con baja,False,0
+GROV,1841761,GROV;GROVW,emisor con baja,False,0
+GRTX,1563577,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+GRVI,1775194,UPXI,ticker distinto del actual en la SEC,True,1
+GRX.C,1391437,GRX,ticker distinto del actual en la SEC; emisor con baja,True,1
+GRX.E,1391437,GRX,ticker distinto del actual en la SEC; emisor con baja,True,3
+GRX.G,1391437,GRX,ticker distinto del actual en la SEC; emisor con baja,True,4
+GSAT,1366868,GSAT,emisor con baja,False,0
+GT,42582,GT,emisor con baja,False,0
+GTEC,1735041,GTEC,emisor con baja,False,0
+GTES,1718512,GTES,emisor con baja,False,0
+GTLS,892553,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+GTYH,1682325,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+GWH,1819438,GWHTQ,ticker distinto del actual en la SEC; emisor con baja,True,2
+HAL,45012,HAL,emisor con baja,False,0
+HALL,819913,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HARP,1708493,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HAS,46080,HAS,emisor con baja,False,0
+HASI,1561894,HASI,emisor con baja,False,0
+HBAN,49196,HBAN;HBANL;HBANM;HBANP;HBANZ,emisor con baja,False,0
+HBI,1359841,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+HCA,860730,HCA,emisor con baja,False,0
+HCCI,1403431,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HCI,1400810,HCI;HCIIP,emisor con baja,False,0
+HCP,1720671,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+HCWC,1948864,HOST,ticker distinto del actual en la SEC,True,1
+HEAR,1493761,TBCH,ticker distinto del actual en la SEC; emisor con baja,True,3
+HEES,1339605,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+"HEI, HEI.A",46619,HEI;HEI-A,símbolo mal formado; ticker distinto del actual en la SEC,True,7
+HEPA,1583771,CTRVP;HEPA,emisor con baja,False,0
+HFC,48039,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HFFG,1680873,HFFG,emisor con baja,False,0
+HGTY,1840776,HGTY,emisor con baja,False,0
+HHC,1498828,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+HHS,45919,HHS,emisor con baja,False,0
+HI,1417398,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+HIBB,1017480,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+HILS,1861657,CNTN,ticker distinto del actual en la SEC,True,1
+HIMS,1773751,HIMS,emisor con baja,False,0
+HIPO,1828105,HIPO,emisor con baja,False,0
+HIW,921082,HIW,emisor con baja,False,0
+HLBZ HLBZW,1788841,,símbolo mal formado; CIK sin ticker actual en la SEC; emisor con baja,True,1
+"HLBZ,HLBZW",1788841,,símbolo mal formado; CIK sin ticker actual en la SEC; emisor con baja,True,9
+HLLY,1822928,HLLY,emisor con baja,False,0
+HLMN,1822492,HLMN,emisor con baja,False,0
+HLT,1585689,HLT,emisor con baja,False,0
+HMN,850141,HMN,emisor con baja,False,0
+HMST,1518715,MCHB,ticker distinto del actual en la SEC,True,4
+HOFV,1708176,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HOG,793952,HOG,emisor con baja,False,0
+HOLX,859737,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HOMB,1331520,HOMB,emisor con baja,False,0
+HPK,1792849,HPK,emisor con baja,False,0
+HPP,1482512,HPP;HPP-PC,emisor con baja,False,0
+HR,1360604,HR,emisor con baja,False,0
+HRB,12659,HRB,emisor con baja,False,0
+HRGN,1563665,HRGN,emisor con baja,False,0
+HRI,1364479,HRI,emisor con baja,False,0
+HROW,1360214,HROW,emisor con baja,False,0
+HRT,1859285,,CIK sin ticker actual en la SEC; emisor con baja,True,12
+HRZN,1487428,HRZN;HTFC,emisor con baja,False,0
+HSC,45876,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HSII,1066605,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+HSKA,1038133,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+HSY,47111,HSY,emisor con baja,False,0
+HT,1063344,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HTBK,1053352,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+HTGC,1280784,HCXY;HTGC,emisor con baja,False,0
+HTH,1265131,HTH,emisor con baja,False,0
+HTLF,920112,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+HTZ,1657853,HTZ;HTZWW,emisor con baja,False,0
+HUBB,48898,HUBB,emisor con baja,False,0
+HUMA,1818382,HUMA,emisor con baja,False,0
+HWC,750577,HWC;HWCPZ,emisor con baja,False,0
+HXL,717605,HXL,emisor con baja,False,0
+HYBT,1086303,,CIK sin ticker actual en la SEC,True,1
+HYLN,1759631,HYLN,emisor con baja,False,0
+HYZN,1716583,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+HZN,1637655,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+IAA,1745041,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+IAC,1800227,PPLI,ticker distinto del actual en la SEC,True,1
+IBIO,1420720,IBIO,emisor con baja,False,0
+IBM,51143,IBM,emisor con baja,False,0
+IBTX,1564618,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ICCH,1681903,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ICVX,1786255,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ID,1698113,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IDEX,837852,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IDN,1040896,IDN,emisor con baja,False,0
+IESC,1048268,IESC,emisor con baja,False,0
+IEX,832101,IEX,emisor con baja,False,0
+IFF,51253,IFF,emisor con baja,False,0
+IGC,1326205,IGC,emisor con baja,False,0
+IGMS,1496323,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+IHRT,1400891,IHETW;IHRT;IHRTB,emisor con baja,False,0
+III,1371489,III,emisor con baja,False,0
+ILMN,1110803,ILMN,emisor con baja,False,0
+IMBI,870826,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IMCI,884650,,CIK sin ticker actual en la SEC,False,0
+IMPL,1445499,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IMRA,1672619,ELVN,ticker distinto del actual en la SEC,True,1
+IMTX,1809196,IMTX,emisor con baja,False,0
+IMVT,1764013,IMVT,emisor con baja,False,0
+IMXI,1683695,IMXI,emisor con baja,False,0
+INBK,1562463,INBK;INBKZ,emisor con baja,False,0
+INDB,776901,INDB,emisor con baja,False,0
+INFN,1138639,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+INFQ,2007825,INFQ;INFQ-WT,emisor con baja,False,0
+INGR,1046257,INGR,emisor con baja,False,0
+INN,1497645,INN;INN-PE;INN-PF,emisor con baja,False,0
+INR,2029118,INR,emisor con baja,True,1
+INSE,1615063,INSE,emisor con baja,False,0
+INST,1841804,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+INTG,69422,INTG,emisor con baja,False,0
+INTZ,736012,INTZ,emisor con baja,False,0
+INZY,1693011,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+IOBT,1865494,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IONM,1798270,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+IONQ,1824920,IONQ,emisor con baja,False,0
+IOSP,1054905,IOSP,emisor con baja,False,0
+IPG,51644,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IRD,1228627,IRD,emisor con baja,False,0
+IRDM,1418819,IRDM,emisor con baja,False,0
+IRNT,1777946,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+IRON,1816736,IRON,emisor con baja,False,0
+IRTC,1388658,IRTC,emisor con baja,False,0
+ISDR,843006,ACCS,ticker distinto del actual en la SEC,True,2
+ISEE,1410939,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ISPO,1820566,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+ITGR,1114483,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+ITOS,1808865,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ITW,49826,ITW,emisor con baja,False,0
+IVFH,312257,IVFH,emisor con baja,False,0
+J,52988,J,emisor con baja,False,0
+JAZZ,1232524,JAZZ,emisor con baja,False,0
+JBT,1433660,JBTM,ticker distinto del actual en la SEC; emisor con baja,True,1
+JCI,833444,JCI,emisor con baja,False,0
+JEF,96223,JEF,emisor con baja,False,0
+JEWL,1884072,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+JNJ,200406,JNJ,emisor con baja,False,0
+JOAN,1834585,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+JOBY,1819848,JOBY,emisor con baja,False,0
+JPM,19617,AMJB;JPM;JPM-PC;JPM-PD;JPM-PJ;JPM-PK;JPM-PL;JPM-PM;VYLD,emisor con baja,False,0
+JRVS,1556801,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+JSPR,1788028,JSPR,emisor con baja,False,0
+JUPW,1760903,BNKK,ticker distinto del actual en la SEC; emisor con baja,True,1
+JWN,72333,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+KAR,1395942,OPLN,ticker distinto del actual en la SEC,True,2
+KDNY,1435049,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+KDP,1418135,KDP,emisor con baja,False,0
+KERN,1755953,ABTC,ticker distinto del actual en la SEC; emisor con baja,True,2
+KEY,91576,KEY;KEY-PI;KEY-PJ;KEY-PK;KEY-PL,emisor con baja,False,0
+KFRC,930420,KFRC,emisor con baja,False,0
+KFS,1072627,KWY,ticker distinto del actual en la SEC; emisor con baja,True,5
+KHC,1637459,KHC,emisor con baja,False,0
+KIND,1846069,NXDR,ticker distinto del actual en la SEC; emisor con baja,True,7
+KIRK,1056285,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+KKR,1404912,KKR;KKR-PD;KKRS;KKRT,emisor con baja,False,0
+KLG,1959348,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+KMB,55785,KMB,emisor con baja,False,0
+KMI,1506307,EP-PC;KMI,emisor con baja,False,0
+KMPR,860748,KMPB;KMPR,emisor con baja,False,0
+KNSL,1669162,KNSL,emisor con baja,False,0
+KNTE,1797768,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+KNTK,1692787,KNTK,emisor con baja,False,0
+KNX,1492691,KNX,emisor con baja,False,0
+KO,21344,KO,emisor con baja,False,0
+KODK,31235,KODK,emisor con baja,False,0
+KPLT,1785424,KPLT,emisor con baja,False,0
+KRON,1741830,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+KRTX,1771917,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+KTTA,1841330,KTTA,emisor con baja,False,0
+KVUE,1944048,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+KW,1408100,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+KZR,1645666,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+L,60086,L,emisor con baja,False,0
+LAB,1162194,LAB,emisor con baja,False,0
+LANC,57515,MZTI,ticker distinto del actual en la SEC,True,2
+LASK,1041514,LSAK,ticker distinto del actual en la SEC,True,2
+LAWS,703604,DSGR,ticker distinto del actual en la SEC; emisor con baja,True,4
+LAZR,1758057,,CIK sin ticker actual en la SEC; emisor con baja,True,11
+LAZY,1721741,,CIK sin ticker actual en la SEC; emisor con baja,True,12
+LB,1995807,LB,emisor con baja,True,1
+LBRDA,1611983,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+LC,1409970,HAPN,ticker distinto del actual en la SEC; emisor con baja,True,6
+LCGMF,1339688,LCU,ticker distinto del actual en la SEC; emisor con baja,True,3
+LCID,1811210,LCID,emisor con baja,False,0
+LCLC,1493137,LCTC,ticker distinto del actual en la SEC,True,1
+LCTX,876343,LCTX,emisor con baja,False,0
+LDOS,1336920,LDOS,emisor con baja,False,0
+LDWY,875355,TULP,ticker distinto del actual en la SEC,True,1
+LEE,58361,LEE,emisor con baja,False,0
+LEG,58492,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+"LEN, LEN.B",920760,LEN;LEN-B,símbolo mal formado; ticker distinto del actual en la SEC,True,4
+LESL,1821806,LESLQ,ticker distinto del actual en la SEC; emisor con baja,True,4
+LEXX,1348362,LEXX,emisor con baja,False,0
+LFTO,1850351,LFTO,emisor con baja,True,1
+LGF,929351,STRZ,ticker distinto del actual en la SEC; emisor con baja,True,1
+LGF.A,929351,STRZ,ticker distinto del actual en la SEC; emisor con baja,True,1
+LGF.B,929351,STRZ,ticker distinto del actual en la SEC; emisor con baja,True,13
+LGTO,1883814,SLND;SLND-WT,ticker distinto del actual en la SEC; emisor con baja,True,2
+LGVN,1721484,LGVN,emisor con baja,False,0
+LH,920148,LH,emisor con baja,False,0
+LHCG,1303313,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+LIAN,1831283,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+LIFE,1339970;1788451,ATYR;LIFE,ticker con varios CIK,True,3
+LIFW,1802450,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+LILA,1712184,LILA;LILAB;LILAK;LILAP,emisor con baja,False,0
+LIN,1707925,LIN,emisor con baja,False,0
+LIND,1512499,LIND,emisor con baja,False,0
+LIQT,1307579,LIQT,emisor con baja,False,0
+LIVE,1045742,LIVE,emisor con baja,False,0
+LLNW,1391127,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+LLY,59478,LLY,emisor con baja,False,0
+LMB,1606163,LMB,emisor con baja,False,0
+LMND,1691421,LMND,emisor con baja,False,0
+LMPX,1731727,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+LMT,936468,LMT,emisor con baja,False,0
+LNC,59558,LNC;LNC-PD,emisor con baja,False,0
+LNDC,1005286,LFCR,ticker distinto del actual en la SEC,True,1
+LNG,3570,LNG,emisor con baja,False,0
+LNKB,1756701,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+LNW,750004,LAWIL;LNWO,ticker distinto del actual en la SEC; emisor con baja,True,5
+LOB,1462120,LOB;LOB-PA;LOB-PB,emisor con baja,False,0
+LOCL,1840780,LOCL,emisor con baja,False,0
+LPG,1596993,LPG,emisor con baja,False,0
+LPLA,1397911,LPLA,emisor con baja,False,0
+LPTV,1643988,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+LQR,1843165,YHC,ticker distinto del actual en la SEC,True,3
+LRHC,1879403,SRTM,ticker distinto del actual en la SEC,True,1
+LSBK,1341318,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+LSEA,1721386,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+LSXMA,1560385,FWONA;FWONB;FWONK,ticker distinto del actual en la SEC; emisor con baja,True,2
+LSYN,1667489,,CIK sin ticker actual en la SEC,True,2
+LTC,887905,LTC,emisor con baja,False,0
+LUCK,1840572,LUCK,emisor con baja,False,0
+LUMN,18926,LUMN,emisor con baja,False,0
+LUNR,1844452,LUNR,emisor con baja,False,0
+LUV,92380,LUV,emisor con baja,False,0
+LUXH,1893311,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+LXP,910108,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+LYB,1489393,LYB,emisor con baja,False,0
+LYLT,1870997,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+LYRA,1327273,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+MA,1141391,MA,emisor con baja,False,0
+MAA,912595,MAA,emisor con baja,False,0
+MAC,912242,MAC,emisor con baja,False,0
+MACQ,1838672,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+MAGN,41719,MAGN,emisor con baja,False,0
+MAIN,1396440,MAIN,emisor con baja,False,0
+MASI,937556,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+MATX,3453,MATX,emisor con baja,False,0
+MBCN,836147,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MBIN,1629019,MBIN;MBINL;MBINM;MBINN,emisor con baja,False,0
+MCD,63908,MCD,emisor con baja,False,0
+MCG,1846510,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+MDRR,1654595,MDRR,emisor con baja,False,0
+MDT,1613103,MDT,emisor con baja,False,0
+MDU,67716,MDU,emisor con baja,False,0
+MDV,1645873,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+MDWT,355379,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MDXG,1376339,MDXG,emisor con baja,False,0
+MDXH,1872529,MDXH,emisor con baja,False,0
+MEDE,1918694,,CIK sin ticker actual en la SEC,False,0
+MEDS,1382574,SCNX,ticker distinto del actual en la SEC; emisor con baja,True,1
+MEG,1643615,ONT,ticker distinto del actual en la SEC,True,6
+MEI,65270,MEI,emisor con baja,False,0
+MERC,1333274,MERCQ,ticker distinto del actual en la SEC,True,1
+MFIC,1278752,MFIC;MFICL,emisor con baja,False,0
+MGI,1273931,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+MGPI,835011,CASK,ticker distinto del actual en la SEC,True,4
+MGY,1698990,MGY,emisor con baja,False,0
+MHK,851968,MHK,emisor con baja,False,0
+MICS,923601,RIME,ticker distinto del actual en la SEC; emisor con baja,True,1
+MIMI,1998560,AXNX,ticker distinto del actual en la SEC,True,1
+MIMO,1823882,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+MINM,1467761,FIEE,ticker distinto del actual en la SEC; emisor con baja,True,2
+MIR,1809987,MIR,emisor con baja,False,0
+MIRO,1527096,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MITK,807863,MITK,emisor con baja,False,0
+MIXT,1576914,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+MJNE,1456857,,CIK sin ticker actual en la SEC,True,1
+MKC,63754,MKC;MKC-V,emisor con baja,False,0
+MKL,1096343,MKL,emisor con baja,False,0
+MKTW,1805651,MKTW,emisor con baja,False,0
+ML,1807846,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+MLP,63330,MLP,emisor con baja,False,0
+MMC,62709,MRSH,ticker distinto del actual en la SEC; emisor con baja,True,2
+MNDT,1370880,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MNK,1567892,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MO,764180,MO,emisor con baja,False,0
+MOD,67347,MOD,emisor con baja,False,0
+MODG,837465,CALY,ticker distinto del actual en la SEC; emisor con baja,True,13
+MODV,1220754,,CIK sin ticker actual en la SEC; emisor con baja,True,10
+MOFG,1412665,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+MOND,1828852,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MORF,1679363,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MP,1801368,MP,emisor con baja,False,0
+MPB,879635,MPB,emisor con baja,False,0
+MPLN,1793229,CTEV,ticker distinto del actual en la SEC; emisor con baja,True,4
+MPLX,1552000,MPLX,emisor con baja,False,0
+MRAI,1844392,MRAI,emisor con baja,False,0
+MRC,1439095,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MRK,310158,MRK,emisor con baja,False,0
+MRSN,1442836,,CIK sin ticker actual en la SEC; emisor con baja,True,9
+MRTX,1576263,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MS,895421,MS;MS-PA;MS-PE;MS-PF;MS-PI;MS-PK;MS-PL;MS-PO;MS-PP;MS-PQ,emisor con baja,False,0
+MSFT,789019,MSFT,emisor con baja,False,0
+MSGS,1636519,MSGK,ticker distinto del actual en la SEC,True,1
+MSP,1724570,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MSPR,1802450,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+MSTR,1050446,MSTR;STRC;STRD;STRF;STRK,emisor con baja,False,0
+MTB,36270,MTB;MTB-PH;MTB-PJ;MTB-PK;MTB-PL,emisor con baja,False,0
+MTCH,891103,MTCH,emisor con baja,False,0
+MTSR,2040807,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+MTTR,1819394,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+MTW,61986,MTW,emisor con baja,False,0
+MU,723125,MU,emisor con baja,False,0
+MVLA,1839132,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+MVST,1760689,MVST,emisor con baja,False,0
+MX,1325702,MX,emisor con baja,False,0
+MXL,1288469,MXL,emisor con baja,False,0
+MYCB,1556801,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+MYMD,1321834,QCLS,ticker distinto del actual en la SEC,True,2
+MYPS,1823878,MYPS,emisor con baja,False,0
+N O G,1104485,NOG,símbolo mal formado; emisor con baja,True,4
+N.A.,1163609,SDSYA,ticker distinto del actual en la SEC,True,2
+NA,1156174;1352081;1371451;1755755,,ticker con varios CIK; CIK sin ticker actual en la SEC; emisor con baja,True,5
+NAKA,1946573,NAKA;NAKAW,emisor con baja,False,0
+NARI,1531048,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NASDAQ:ALR,1159281,,símbolo mal formado; CIK sin ticker actual en la SEC; emisor con baja,True,1
+NASDAQ:DHC,1075415,DHC;DHCNI;DHCNL,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,4
+NASDAQ:SVC,945394,SVC,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,2
+NBEV,1579823,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NBR,1163739,NBR,emisor con baja,False,0
+NBY,1389545,SDEV,ticker distinto del actual en la SEC,True,1
+NCBS,1174850,NIC,ticker distinto del actual en la SEC; emisor con baja,True,3
+NCEL,1783036,NCEL,emisor con baja,False,0
+NCLH,1513761,NCLH,emisor con baja,False,0
+NCLH],1513761,NCLH,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,1
+NCR,70866,NCRRP;VYX,ticker distinto del actual en la SEC,True,2
+NDAQ,1120193,NDAQ,emisor con baja,False,0
+NDRA,1681682,NDRA,emisor con baja,False,0
+NEE,753308,NEE;NEE-PN;NEE-PS;NEE-PT;NEE-PU;NEE-PV;NEE-PW,emisor con baja,False,0
+NEM,1164727,NEM;NEMCL,emisor con baja,False,0
+NEPH,1196298,NEPH,emisor con baja,False,0
+NEWT,1587987,NEWT;NEWTG;NEWTH;NEWTI;NEWTO;NEWTP,emisor con baja,False,0
+NEXI,1538210,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+NEXT,1612720,NEXT,emisor con baja,False,0
+NFBK,1493225,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+NFE,1749723,NFE;NFEGP,emisor con baja,False,0
+NG,1173420,NG,emisor con baja,False,0
+NGM,1426332,,CIK sin ticker actual en la SEC; emisor con baja,True,9
+NHC,1047335,NHC,emisor con baja,False,0
+NI,1111711,NI,emisor con baja,False,0
+NIC,1174850,NIC,emisor con baja,False,0
+NICK,1000045,OMCC,ticker distinto del actual en la SEC; emisor con baja,True,1
+NIHK,1084475,NIHK,emisor con baja,False,0
+NILE,896493,GPUS;GPUS-PD,ticker distinto del actual en la SEC,True,10
+NKGN,1845459,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+NKLA,1731289,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NLOK,849399,GEN;GENVR,ticker distinto del actual en la SEC,True,2
+NLST,1282631,NLST,emisor con baja,False,0
+NLTX,1404644,NGNE,ticker distinto del actual en la SEC,True,1
+NLY,1043219,NLY;NLY-PF;NLY-PG;NLY-PJ,emisor con baja,False,0
+NMFC,1496099,NMFC;NMFCZ,emisor con baja,False,0
+NMFC],1496099,NMFC;NMFCZ,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,1
+NN,1865631,NN;NXNVW,emisor con baja,False,0
+NOGN,1841800,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NOTE,1823466,NOTE;NOTEW,emisor con baja,False,0
+NOTV,720154,,CIK sin ticker actual en la SEC; emisor con baja,True,8
+NOVA,1772695,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+NR,71829,NPKI,ticker distinto del actual en la SEC,True,3
+NRDE,1759546,SNFI,ticker distinto del actual en la SEC; emisor con baja,True,3
+NRDY,1819404,NRDY,emisor con baja,False,0
+NRG,1013871,NRG,emisor con baja,False,0
+NRGV,1828536,NRGV,emisor con baja,False,0
+NRP,1171486,NRP,emisor con baja,False,0
+NRXP,1719406,NRXP,emisor con baja,False,0
+NRZ,1556593,RITM;RITM-PA;RITM-PB;RITM-PC;RITM-PD;RITM-PE;RITM-PF,ticker distinto del actual en la SEC,True,1
+NS,1110805,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NSA,1618563,,CIK sin ticker actual en la SEC; emisor con baja,True,8
+NSC,702165,NSC,emisor con baja,False,0
+NSP,1000753,NSP,emisor con baja,False,0
+NSPR,1433607,NSPR,emisor con baja,False,0
+NSTG,1401708,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+NSTS,1881592,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NTRP,788611,NTRP,emisor con baja,False,0
+NTRS,73124,NTRS;NTRSO,emisor con baja,False,0
+NUVB,1811063,NUVB,emisor con baja,False,0
+NUVL,1861560,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+NVNO,1661053,NVNO,emisor con baja,False,0
+NVR,906163,NVR,emisor con baja,False,0
+NVRI,45876;2104052,NVRI,ticker con varios CIK; emisor con baja,False,0
+NVRO,1444380,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+NVST,1757073,NVST,emisor con baja,False,0
+NVTS,1821769,NVTS,emisor con baja,True,1
+NVVE,1836875,NVVE,emisor con baja,False,0
+NWL,814453,NWL,emisor con baja,False,0
+NWLI,1635984,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+NXGN,708818,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NXL,1527352,NXL,emisor con baja,True,2
+NXPL,1058307,NXPL,emisor con baja,False,0
+NYCB,910073,FLG;FLG-PA;FLG-PU,ticker distinto del actual en la SEC; emisor con baja,True,1
+NYMX,1018735,NYMXF,ticker distinto del actual en la SEC; emisor con baja,True,1
+NYSE,910108,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+NYSE:EVC,1109116,EVC,símbolo mal formado; ticker distinto del actual en la SEC,True,3
+NYSE:NYCB,910073,FLG;FLG-PA;FLG-PU,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,2
+OABI,1846253,OABI;OABIW,emisor con baja,False,0
+OAK,1403528,OAK-PA;OAK-PB,ticker distinto del actual en la SEC; emisor con baja,True,1
+OBDE,1807427,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+OBK,1516912,OBK;OBNK,emisor con baja,False,0
+OBNK,1516912,OBK;OBNK,emisor con baja,True,1
+OBSV,1685316,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+OBTX,1730869,EBZT,ticker distinto del actual en la SEC; emisor con baja,True,1
+OCFC,1004702,OCFC,emisor con baja,False,0
+OCSL,1414932,OCSL,emisor con baja,False,0
+OCTO,1892492,ORBS,ticker distinto del actual en la SEC,True,2
+OCX,1642380,IMDX,ticker distinto del actual en la SEC; emisor con baja,True,3
+OEG,1108967,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+OESX,1409375,OESX,emisor con baja,False,0
+OFC,860546,CDP,ticker distinto del actual en la SEC; emisor con baja,True,1
+OFG,1030469,OFG,emisor con baja,False,0
+OFLX,1317945,OFLX,emisor con baja,False,0
+OGEN,1174940,OGEN,emisor con baja,False,0
+OGN,1821825,OGN,emisor con baja,False,0
+OI,812074,OI,emisor con baja,False,0
+OKE,1039684,OKE,emisor con baja,False,0
+OLO,1431695,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+OLPX,1868726,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+OMCC,1000045,OMCC,emisor con baja,False,0
+OMEX,798528,OMEX,emisor con baja,True,1
+OMIC,1850906,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+ONB,707179,ONB;ONBPO;ONBPP,emisor con baja,False,0
+ONCR,1671818,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ONCY,1129928,ONCY,emisor con baja,False,0
+ONMD,1849380,ONMD;ONMDW,emisor con baja,False,0
+ONTF,1110611,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+OPAD,1825024,OPAD,emisor con baja,False,0
+OPAL,1842279,OPAL,emisor con baja,False,0
+OPEN,1801169,OPEN,emisor con baja,False,0
+OPFI,1818502,OPFI,emisor con baja,False,0
+OPNT,1385508,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ORC,1518621,ORC,emisor con baja,False,0
+ORCC,1655888,OBDC,ticker distinto del actual en la SEC,True,6
+ORCL,1341439,ORCL;ORCL-PD,emisor con baja,False,0
+ORGN,1802457,,CIK sin ticker actual en la SEC; emisor con baja,True,6
+ORGO,1661181,ORGO,emisor con baja,False,0
+ORLY,898173,ORLY,emisor con baja,False,0
+ORN,1402829,ORN,emisor con baja,False,0
+OSAT,1058307,NXPL,ticker distinto del actual en la SEC; emisor con baja,True,1
+OSBC,357173,OSBC,emisor con baja,False,0
+OSG,75208,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+OSMT,1739426,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+OSTK,1130713,NXH,ticker distinto del actual en la SEC; emisor con baja,True,6
+OTH,2067767,NXB,ticker distinto del actual en la SEC,True,2
+OTLK,1649989,OTLK,emisor con baja,False,0
+OUST,1816581,OUST,emisor con baja,False,0
+OWL,1823945,OWL,emisor con baja,False,0
+OXLC,1495222,OXLC;OXLCG;OXLCI;OXLCL;OXLCM;OXLCN;OXLCO;OXLCZ,emisor con baja,False,0
+OXSQ,1259429,OXSQ;OXSQG;OXSQH,emisor con baja,False,0
+OXY,797468,OXY;OXY-WT,emisor con baja,False,0
+PAA,1070423,PAA;PAAPU,emisor con baja,False,0
+PACK,1712463,PACK,emisor con baja,False,0
+PACW,1102112,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+PAGP,1581990,PAGP,emisor con baja,False,0
+PAHC,1069899,PAHC,emisor con baja,False,0
+PALI,1357459,PALI,emisor con baja,False,0
+PANW,1327567,PANW,emisor con baja,False,0
+PARA,813828,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+"PARAA,PARA",813828,,símbolo mal formado; CIK sin ticker actual en la SEC; emisor con baja,True,2
+PARR,821483,PARR,emisor con baja,False,0
+PAVM,1624326,PAVM,emisor con baja,False,0
+PBBK,1849670,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PBI,78814,PBI;PBI-PB,emisor con baja,False,0
+PCG,1004980,PCG;PCG-PX,emisor con baja,False,0
+PDYN,1826681,PDYN,emisor con baja,False,0
+PEAK,765880,DOC,ticker distinto del actual en la SEC; emisor con baja,True,1
+PEB,1474098,PEB;PEB-PE;PEB-PF;PEB-PG;PEB-PH,emisor con baja,False,0
+PEI,77281,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PET,1842356,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PETQ,1668673,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+PETS,1040130,PETS,emisor con baja,False,0
+PFBX,770460,PFBX,emisor con baja,False,0
+PFE,78003,PFE,emisor con baja,False,0
+PFHC,1881487,ACDC,ticker distinto del actual en la SEC; emisor con baja,True,1
+PFIS,1056943,PFIS,emisor con baja,False,0
+PFLT,1504619,PFLA;PFLT,emisor con baja,False,0
+PFSW,1095315,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PFX,1490349,PFX;PFXNZ,emisor con baja,False,0
+PGEN,1356090,PGEN,emisor con baja,False,0
+PGRE,1605607,,CIK sin ticker actual en la SEC; emisor con baja,True,12
+PGTI,1354327,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+PH,76334,PH,emisor con baja,False,0
+PHXE.P,1818643,PHXE-P,ticker distinto del actual en la SEC,True,1
+PIII,1832511,PIII;PIIIW,emisor con baja,False,0
+PKTX,1128189,,CIK sin ticker actual en la SEC,False,0
+PL,1836833,PL,emisor con baja,False,0
+PLAY,1525769,PLAY,emisor con baja,False,0
+PLBY,1803914,PLBY,emisor con baja,False,0
+PLCE,1041859,PLCEQ,ticker distinto del actual en la SEC,True,3
+PLD,1045609,PLD,emisor con baja,False,0
+PLES,1625101,PLSE,ticker distinto del actual en la SEC,True,1
+PLL,1728205,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+PLUG,1093691,PLUG,emisor con baja,False,0
+PLYA,1692412,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PMD,806517,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PMNT,1849221,PMNT,emisor con baja,True,1
+PMTS,1641614,PMTS,emisor con baja,False,0
+PNC,713676,PNC,emisor con baja,False,0
+PNFP,1115055;2082866,PNFP;PNFP-PA;PNFP-PB;PNFP-PC,ticker con varios CIK; emisor con baja,False,0
+PNNT,1383414,PNNT,emisor con baja,False,0
+PNST,1852633,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PNT,1811764,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+POST,1530950,POST,emisor con baja,False,0
+POWW,1015383,POWW;POWWP,emisor con baja,False,0
+PPG,79879,PPG,emisor con baja,False,0
+PR,1658566,PR,emisor con baja,False,0
+PRCH,1784535,PRCH,emisor con baja,False,0
+PRDEX,1568905,,CIK sin ticker actual en la SEC,True,1
+PRGO,1585364,PRGO,emisor con baja,False,0
+PRIM,1361538,PRIM,emisor con baja,False,0
+PRKR,914139,PRKR,emisor con baja,False,0
+PRMW,884713,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+PRO,1392972,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+PROP,1162896,PROP,emisor con baja,False,0
+PRPL,1643953,PRPL,emisor con baja,False,0
+PRTH,1653558,PRTH;PRTHU,emisor con baja,False,0
+PRU,1137774,PFH;PRH;PRS;PRU,emisor con baja,False,0
+PSA,1393311,PSA;PSA-PF;PSA-PG;PSA-PH;PSA-PI;PSA-PJ;PSA-PK;PSA-PL;PSA-PM;PSA-PN;PSA-PO;PSA-PP;PSA-PQ;PSA-PR;PSA-PS;PSA-PT;PSA-PU,emisor con baja,False,0
+PSEC,1287032,PSEC;PSEC-PA,emisor con baja,False,0
+PSQH,1847064,PSQH;PSQHW,emisor con baja,False,0
+PSTI,1158780,PLUR,ticker distinto del actual en la SEC,True,1
+PTEN,889900,PTEN,emisor con baja,False,0
+PTN,911216,PTN,emisor con baja,False,0
+PTSI,798287,PAMT,ticker distinto del actual en la SEC,True,1
+PTVE,1527508,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PVBC,1778784,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PWFL,1774170,AIOT,ticker distinto del actual en la SEC,True,1
+PX,1841968,RPC,ticker distinto del actual en la SEC,True,2
+PXD,1038357,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+PYCR,1839439,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+PYYX,939930,PYYX,emisor con baja,False,0
+PZN,1399249,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+QNCX,1662774,IRLA,ticker distinto del actual en la SEC,True,4
+QNRX,1671502,QNRX,emisor con baja,False,0
+QRVO,1604778,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+QSI,1816431,QSI,emisor con baja,False,0
+QTEX,1837493,QTEX,emisor con baja,False,0
+QTI,1844505,QTI;QTIWW,emisor con baja,False,0
+QTIH,1844505,QTI;QTIWW,ticker distinto del actual en la SEC; emisor con baja,True,1
+QTNT,1596946,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+QUOT,1115128,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+RAD,84129,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+RAIN,1724979;2028293,RAIN;RAINW,ticker con varios CIK; emisor con baja,True,4
+RAMP,733269,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+RBOT,1812173,,CIK sin ticker actual en la SEC; emisor con baja,True,8
+RBT,1862068,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+RC,1527590,RC;RC-PC;RC-PE;RCD,emisor con baja,False,0
+RCEL,1762303,AVHHL;RCEL,emisor con baja,False,0
+RCII,933036,UPBD,ticker distinto del actual en la SEC,True,2
+RCKT,1281895,RCKT,emisor con baja,False,0
+RCL,884887,RCL,emisor con baja,False,0
+RCM,1910851,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+RDFN,1382821,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+RDN,890926,RDN,emisor con baja,False,0
+RDW,1819810,RDW,emisor con baja,False,0
+RELI,1812727,XGPU,ticker distinto del actual en la SEC; emisor con baja,True,2
+RETA,1358762,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+REVB,1810560,REVB;REVBW,emisor con baja,False,0
+REXR,1571283,REXR;REXR-PB;REXR-PC,emisor con baja,False,0
+RF,1281761,RF;RF-PC;RF-PE;RF-PF,emisor con baja,False,0
+RFL,1713863,RFL,emisor con baja,False,0
+RFP,1393066,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+RGF,1871149,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+RGTI,1838359,RGTI;RGTIW,emisor con baja,False,0
+RHLD,2039497,RHLD,emisor con baja,False,0
+RHP,1040829,RHP,emisor con baja,False,0
+RIG,1451505,RIG,emisor con baja,False,0
+RILY,1464790,RILY;RILYG;RILYL;RILYP;RILYT;RILYZ,emisor con baja,False,0
+RKLY,1852117,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+RLYB,1739410,AVZO,ticker distinto del actual en la SEC,True,1
+RMBL,1596961,RDNW,ticker distinto del actual en la SEC,True,4
+RNR,913144,RNR;RNR-PF;RNR-PG,emisor con baja,False,0
+RNST,715072,RNST,emisor con baja,False,0
+ROG,84748,ROG,emisor con baja,False,0
+ROK,1024478,ROK,emisor con baja,False,0
+ROKU,1428439,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ROP,882835,ROP,emisor con baja,False,0
+RPAY,1720592,RPAY,emisor con baja,False,0
+RPHM,1637715,OKUR,ticker distinto del actual en la SEC,True,1
+RPLRT,2081628,,CIK sin ticker actual en la SEC,True,2
+RPTX,1808158,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+RRBI,1071236,RRBI,emisor con baja,False,0
+RRX,82811,RRX,emisor con baja,False,0
+RSG,1060391,RSG,emisor con baja,False,0
+RSI,1793659,RSI,emisor con baja,False,0
+RSVR,1824403,RSVR,emisor con baja,False,0
+RTL,1568162,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+RVLP,1739426,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+RVNC,1479290,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+RWAY,1653384,RWAY;RWAYI;RWAYL;RWAYM,emisor con baja,False,0
+RYAM,1597672,RYAM,emisor con baja,False,0
+RYI,1481582,RYZ,ticker distinto del actual en la SEC; emisor con baja,True,3
+RYZB,1825367,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SABR,1597033,SABR,emisor con baja,False,0
+SACH,1682220,SACH;SACH-PA;SCCD;SCCE;SCCF;SCCG,emisor con baja,False,0
+SAFE,1095651,SAFE,emisor con baja,False,0
+SAGE,1597553,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SAIC,1571123,SAIC,emisor con baja,False,0
+SASR,824410,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SATS,1415404,ECHO,ticker distinto del actual en la SEC,True,4
+SAVA,1069530,FLNA,ticker distinto del actual en la SEC; emisor con baja,True,8
+SBIG,1801602,SBIG;SBIGW,emisor con baja,False,0
+SBLK,1386716,SBLK,emisor con baja,False,0
+SBOW,351817,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SBRA,1492298,SBRA,emisor con baja,False,0
+SBSI,705432,SBSI,emisor con baja,False,0
+SCHW,316709,SCHW;SCHW-PD;SCHW-PJ,emisor con baja,False,0
+SCLX,1820190,SCLX;SCLXW,emisor con baja,False,0
+SCM,1551901,SCM,emisor con baja,False,0
+SCOR,1158172,SCOR,emisor con baja,False,0
+SCTL,1588972,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SCVL,895447,SHOE,ticker distinto del actual en la SEC,True,4
+SD,1349436,SD,emisor con baja,False,0
+SDIG,1856028,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SEAC,1019671,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+SEAS,1564902,PRKS,ticker distinto del actual en la SEC,True,4
+SEAT,1856031,SEAT,emisor con baja,False,0
+SEE,1012100,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SEEL,1017491,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SELB,1453687,RNAC,ticker distinto del actual en la SEC,True,3
+SELF,1031235,SELF,emisor con baja,False,0
+SEM,1320414,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SENS,1616543,SENS,emisor con baja,False,0
+SES,1819142,SES;SESCW,emisor con baja,False,0
+SEVN,1452477,SEVN,emisor con baja,False,0
+SF,720672,SF;SF-PB;SF-PC;SF-PD;SFB,emisor con baja,False,0
+SFBS,1430723,SFBS,emisor con baja,False,0
+SFD,91388,SFD,emisor con baja,True,1
+SGC,95574,SGC,emisor con baja,False,0
+SGFY,1828182,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SGH,1616533,PENG,ticker distinto del actual en la SEC; emisor con baja,True,2
+SGI,1206264,SGI,emisor con baja,False,0
+SGMS,750004,LAWIL;LNWO,ticker distinto del actual en la SEC; emisor con baja,True,2
+SGN,1898474,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SGU,1002590,SGU,emisor con baja,False,0
+SHCO,1846510,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SHO,1295810,SHO;SHO-PH;SHO-PI,emisor con baja,False,0
+SHOO,913241,SHOO,emisor con baja,False,0
+SHWZ,1622879,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+SHYF,743238,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SIG,832988,SIG,emisor con baja,False,0
+SIGI,230557,SIGI;SIGIP,emisor con baja,False,0
+SILK,1397702,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SING,1443611,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+SIVB,719739,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SIX,701374,,CIK sin ticker actual en la SEC; emisor con baja,True,18
+SJM,91419,SJM,emisor con baja,False,0
+SKIL,1774675,SKIL,emisor con baja,False,0
+SKIN,1818093,SKIN,emisor con baja,False,0
+SKLZ,1801661,FIRY,ticker distinto del actual en la SEC; emisor con baja,True,10
+SKX,1065837,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SKYH,1823587,SKYH;SKYH-WT,emisor con baja,False,0
+SKYX,1598981,SKYX,emisor con baja,True,2
+SLAI,1517496,SLAIY,ticker distinto del actual en la SEC; emisor con baja,True,1
+SLDP,1844862,SLDP;SLDPW,emisor con baja,False,0
+SLG,1040971,SLG;SLG-PI,emisor con baja,False,0
+SLGG,1621672,SLE;SUPA,ticker distinto del actual en la SEC,True,1
+SLGN,849869,SLGN,emisor con baja,False,0
+SLM,1032033,SLM;SLMBP,emisor con baja,False,0
+SLND,1883814,SLND;SLND-WT,emisor con baja,False,0
+SLNG,1043186,SLNG,emisor con baja,False,0
+SLNH,64463,SLNH;SLNHP,emisor con baja,False,0
+SLRC,1418076,SLRC,emisor con baja,False,0
+SLRN,1962918,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SMAR,1366561,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+SMBK,1038773,SMBK,emisor con baja,False,0
+SMCI,1375365,SMCI;SMCIP,emisor con baja,False,0
+SMFR,1818331,WGS,ticker distinto del actual en la SEC; emisor con baja,True,3
+SMLR,1554859,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SMMF,811808,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+SMMT,1599298,SMMT,emisor con baja,False,0
+SMPL,1702744,SMPL,emisor con baja,False,0
+SMRT,1837014,SMRT,emisor con baja,False,0
+SNAX,1691936,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+SNBR,827187,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+SNCR,1131554,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+SNCY,1743907,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SNEX,913760,SNEX,emisor con baja,False,0
+SNPO,1856430,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SNSE,1829802,FTH,ticker distinto del actual en la SEC,True,6
+SNV,18349,,CIK sin ticker actual en la SEC; emisor con baja,True,8
+SNYR,1562733,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SOBR,1425627,SOBR,emisor con baja,False,0
+SOC,1831481,SOC,emisor con baja,False,0
+SOFI,1818874,SOFI,emisor con baja,False,0
+SOI,1697500,SEI,ticker distinto del actual en la SEC,True,2
+SOL,1417892,,CIK sin ticker actual en la SEC; emisor con baja,True,21
+SOND,1819395,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SONX,1407973,SONX,emisor con baja,True,1
+SOPA,1817511,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SOUN,1840856,SOUN;SOUNW,emisor con baja,False,0
+SPGI,64040,SPGI,emisor con baja,False,0
+SPNT,1576018,SPNT,emisor con baja,False,0
+SQ,1512673,BSQKZ;XYZ,ticker distinto del actual en la SEC,True,2
+SR,1126956,SR;SRJN,emisor con baja,False,0
+SRC,1308606,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SRCL,861878,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SRE,1032208,SRE;SREA,emisor con baja,False,0
+SRGA,1760173,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SRLP,1525287,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+SRNE,850261,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+SRRA,1290149,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+SRTS,1494891,SRTS,emisor con baja,False,0
+SRZN,1824893,SRZN,emisor con baja,False,0
+SSB,764038,SSB,emisor con baja,False,0
+SSIC,1843162,LIEN,ticker distinto del actual en la SEC,True,1
+SSOK,1559157,,CIK sin ticker actual en la SEC,False,0
+SSP,832428,SSP,emisor con baja,False,0
+SSSS,1509470,NSLR;NSLRL,ticker distinto del actual en la SEC,True,8
+SSTI,1351636,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+ST,1477294,ST,emisor con baja,False,0
+STCN,914712,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+STEL,1473844,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+STEM,1758766,STEM,emisor con baja,False,0
+STER,1645070,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+STKL,351834,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+STR,1949543,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+STRC,1826681,PDYN,ticker distinto del actual en la SEC; emisor con baja,True,2
+STRL,874238,STRL,emisor con baja,False,0
+STRM,1008586,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+STRR,707388;1210708,STRR;STRRP,ticker con varios CIK; emisor con baja,False,0
+STRZ,929351,STRZ,emisor con baja,True,1
+STSA,1692830,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+STSS,1737995,SKYA;SKYAW,ticker distinto del actual en la SEC,True,3
+STT,93751,STT;STT-PG,emisor con baja,False,0
+STXB,1499453,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+STXS,1289340,STXS,emisor con baja,False,0
+STZ,16918,STZ,emisor con baja,False,0
+SUI,912593,SUI,emisor con baja,False,0
+SUN,1552275,SUN,emisor con baja,False,0
+SUNC,2089661,SUNC,emisor con baja,True,2
+SURG,1392694,SURG,emisor con baja,False,0
+SVRA,1160308,SVRA,emisor con baja,False,0
+SWK,93556,SWK,emisor con baja,False,0
+SWM,1000623,MATV,ticker distinto del actual en la SEC,True,9
+SWPR,1838987,SPWR;SPWRW,ticker distinto del actual en la SEC; emisor con baja,True,2
+SYBT,835324,SYBT,emisor con baja,False,0
+SYNL,95953,ACNT,ticker distinto del actual en la SEC,True,2
+SYRS,1556263,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+SYY,96021,SYY,emisor con baja,False,0
+SZL.AX,1662991,SEZL,ticker distinto del actual en la SEC,True,5
+T,732717,T;T-PA;T-PC;TBB,emisor con baja,False,0
+TALK,1803901,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+TALO,1724965,TALO,emisor con baja,False,0
+TALS,1827506,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+TAP,24545,TAP;TAP-A,emisor con baja,False,0
+TBCH,1493761,TBCH,emisor con baja,False,0
+TBI,768899,TBI,emisor con baja,False,0
+TBK,1539638,TFIN;TFIN-P,ticker distinto del actual en la SEC; emisor con baja,True,2
+TBLA,1840502,TBLA,emisor con baja,False,0
+TBLT,1668370,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TBRG,1169445,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TCBI,1077428,TXCP;TXCP-PB,ticker distinto del actual en la SEC; emisor con baja,True,74
+TCBX,1781730,TCBX,emisor con baja,True,1
+TCS,1411688,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+TCX,909494,TCX,emisor con baja,False,0
+TDW,98222,TDDWW;TDGMW;TDW,emisor con baja,False,0
+TECH,842023,TECH,emisor con baja,True,1
+TECTP,1766526,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TELL,61398,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+TEN,1166663,TEN;TEN-PE;TEN-PF,emisor con baja,False,0
+TERN,1831363,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+TFC,92230,TFC;TFC-PI;TFC-PO;TFC-PR,emisor con baja,False,0
+TFFP,1733413,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+TFIN,1539638,TFIN;TFIN-P,emisor con baja,False,0
+TGI,1021162;1905956,TGL;TSGB,ticker con varios CIK; ticker distinto del actual en la SEC; emisor con baja,True,7
+TGTX,1001316,TGTX,emisor con baja,False,0
+TH,1712189,TH,emisor con baja,False,0
+THAR,1861657,CNTN,ticker distinto del actual en la SEC,True,1
+THG,944695,THG,emisor con baja,False,0
+THR,1489096,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+THRD,1923840,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+THRM,903129,THRM,emisor con baja,False,0
+THRX,1745020,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+THRY,1556739,THRY,emisor con baja,False,0
+THS,1320695,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+TIG,1801754,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TISI,318833,TISI,emisor con baja,False,0
+TLIS,1584751,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TLN,1622536,TLN,emisor con baja,False,0
+TLSA,1723069,TLSA,emisor con baja,False,0
+TLSI,1826667,TLSI;TLSIW,emisor con baja,False,0
+TMC,1798562,TMC,emisor con baja,True,1
+TMHC,1562476,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TMP,1005817,TMP,emisor con baja,False,0
+TMST,1598428,MTUS,ticker distinto del actual en la SEC,True,2
+TMUS,1283699,TMUS;TMUSI;TMUSL;TMUSZ,emisor con baja,False,0
+TOI,1799191,DFPH;STLN,ticker distinto del actual en la SEC; emisor con baja,True,2
+TONX,1566610,TONX,emisor con baja,False,0
+TPB,1290677,TPB,emisor con baja,False,0
+TPHS,724742,TPHS,emisor con baja,False,0
+TPIC,1455684,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TPL,1811074,TPL,emisor con baja,False,0
+TPR,1116132,TPR,emisor con baja,False,0
+TPVG,1580345,TPVG,emisor con baja,False,0
+TRHC,1651561,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+TRIN,1786108,TRIN;TRNI;TRNZ,emisor con baja,False,0
+TRML,1827506,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+TRNO,1476150,TRNO,emisor con baja,False,0
+TROX,1530804,TROX,emisor con baja,False,0
+TRSSF,1778129,TSNDF,ticker distinto del actual en la SEC,True,4
+TRUL,1754195,TRLV,ticker distinto del actual en la SEC,False,0
+TRUP,1371285,TRUP,emisor con baja,False,0
+TSBX,1764974,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+TSE,1519061,TSEOQ,ticker distinto del actual en la SEC; emisor con baja,True,8
+TSN,100493,TSN,emisor con baja,False,0
+TSP,1823593,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TSRI,98338,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TSVT,1860782,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+TUP,1008654,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+TURN,893739,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+TWKS,1866550,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+TWLO,1447669,TWLO,emisor con baja,False,0
+TWOU,1459417,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+TWTR,1418091,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+TXMD,25743,TXMD,emisor con baja,False,0
+TYG,1268533,TYG,emisor con baja,False,0
+UA,1336917,UA;UAA,emisor con baja,False,0
+UAL,100517,UAL,emisor con baja,False,0
+UAMY,101538,UAMY,emisor con baja,False,0
+UBA,1029800,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+UBFO,1137547,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+UBI,1279695,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+UDMY,1607939,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+UEPS,1041514,LSAK,ticker distinto del actual en la SEC,True,9
+UGI,884614,UGI,emisor con baja,False,0
+UHAL,4457,UHAL;UHAL-B,emisor con baja,False,0
+"UHAL,UHALB",4457,UHAL;UHAL-B,símbolo mal formado; ticker distinto del actual en la SEC; emisor con baja,True,3
+UHG,1830188,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+UIHC,1401521,ACIC,ticker distinto del actual en la SEC; emisor con baja,True,2
+UIS,746838,UIS,emisor con baja,False,0
+ULTA,1403568,ULTA,emisor con baja,False,0
+UMBF,101382,UMBF;UMBFO,emisor con baja,False,0
+UMH,752642,UMH;UMH-PD,emisor con baja,False,0
+UMPQ,1077771,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+UNFI,1020859,UNFI,emisor con baja,False,0
+UNIT,1620280,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+UNVR,1494319,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+UP,1819516,UP,emisor con baja,False,0
+UPH,1770141,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+UPLD,1505155,UPLD,emisor con baja,False,0
+UPS,1090727,UPS,emisor con baja,False,0
+USAC,1463913;1522727,USAC,ticker con varios CIK; emisor con baja,False,0
+USAR,1970622,USAR,emisor con baja,False,0
+USB,36104,USB;USB-PA;USB-PH;USB-PP;USB-PQ;USB-PR;USB-PS,emisor con baja,False,0
+USX,923571,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+UTI,1261654,UTI,emisor con baja,False,0
+UTRS,1452965,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+UTZ,1739566,,CIK sin ticker actual en la SEC; emisor con baja,True,6
+UUU,102109,DCM,ticker distinto del actual en la SEC,True,16
+UUUU,1385849,UUUU,emisor con baja,False,0
+UVE,891166,UVE,emisor con baja,False,0
+UWMC,1783398,UWMC,emisor con baja,False,0
+VAC,1524358,VAC,emisor con baja,False,0
+VAL,314808,VAL,emisor con baja,True,1
+VALE,917851,VALE,emisor con baja,False,0
+VANI,1266806,VANI,emisor con baja,False,0
+VAPO,1253176,,CIK sin ticker actual en la SEC; emisor con baja,True,8
+VATE,1006837,VATE,emisor con baja,False,0
+VAXX,1851657,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+VBIV,764195,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+VBIX,797542,QXL,ticker distinto del actual en la SEC,True,1
+VBTX,1501570,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+VCNX,1205922,VCNX,emisor con baja,False,0
+VCSA,1874944,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+VEON,1468091,VEON,emisor con baja,False,0
+VERO,1409269,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+VERV,1840574,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+VFC,103379,VFC,emisor con baja,False,0
+VGAS,1841425,VGAS;VGASW,emisor con baja,False,0
+VGR,59440,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+"VIACA,VIAC",813828,,símbolo mal formado; CIK sin ticker actual en la SEC; emisor con baja,True,1
+VIEW,1811856,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+VIGL,1827087,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+VINE,1880343,AMZE;AMZED,ticker distinto del actual en la SEC; emisor con baja,True,1
+VIRT,1592386,VIRT,emisor con baja,False,0
+VISL,1565228,VISL,emisor con baja,False,0
+VIVK,1450704,VIVK,emisor con baja,False,0
+VIVO,794172,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+VKTX,1607678,VKTX,emisor con baja,False,0
+VLCN,1829794,EMPD,ticker distinto del actual en la SEC,True,7
+VLDR,1745317,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+VLY,714310,VLY;VLYPN;VLYPO;VLYPP,emisor con baja,False,0
+VMEO,1837686,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+VNO,899689,VNO;VNO-PL;VNO-PM;VNO-PN;VNO-PO;VNORP,emisor con baja,False,0
+VNOM,1602065,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+VOXX,807707,,CIK sin ticker actual en la SEC; emisor con baja,True,6
+VRAR,1854445,BTLN,ticker distinto del actual en la SEC,True,1
+VRAY,1597313,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+VRE,924901,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+VRNA,1657312,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+VRNT,1166388,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+VRPX,1708331,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+VRT,1674101,VRT,emisor con baja,False,0
+VRTS,883237,VRTS,emisor con baja,False,0
+VRTV,1599489,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+VSCO,1856437,VSXY,ticker distinto del actual en la SEC,True,2
+VST,1692819,VST,emisor con baja,False,0
+VSTO,1616318,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+VTR,740260,VTR,emisor con baja,False,0
+VTYX,1851194,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+VWE,1834045,,CIK sin ticker actual en la SEC; emisor con baja,True,7
+VWFB,1913838,VWFB,emisor con baja,False,0
+VZ,732712,VZ,emisor con baja,False,0
+WAB,943452,WAB,emisor con baja,False,0
+WAFD,936528,WAFD;WAFDP,emisor con baja,False,0
+WAL,1212545,WAL;WAL-PA,emisor con baja,False,0
+WALD,1840199,MLKMF;MLKWF,ticker distinto del actual en la SEC; emisor con baja,True,1
+WAVD,803578,AIFF,ticker distinto del actual en la SEC,True,1
+WBD,1437107,,CIK sin ticker actual en la SEC; emisor con baja,True,13
+WBS,801337,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+WBX,1866501,WBX,emisor con baja,False,0
+WCC,929008,WCC,emisor con baja,False,0
+WE,1813756,,CIK sin ticker actual en la SEC; emisor con baja,True,3
+WEAV,1609151,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+WEBR,1857951,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+WEC,783325,WEC,emisor con baja,False,0
+WELL,766704,WELL,emisor con baja,False,0
+WEST,1806347,WEST,emisor con baja,False,0
+WFC,72971,WFC;WFC-PA;WFC-PC;WFC-PD;WFC-PL;WFC-PY;WFC-PZ;WFCNP,emisor con baja,False,0
+WFRD,1603923,WFRD,emisor con baja,False,0
+WGO,107687,WGO,emisor con baja,False,0
+WGS,1818331,WGS,emisor con baja,False,0
+WHF,1552198,WHF;WHFCL,emisor con baja,False,0
+WHG,1165002,WHG,emisor con baja,False,0
+WHR,106640,WHR;WHR-PA,emisor con baja,False,0
+WLL,1255474,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+WLMS,1136294,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+"WLY, WLYB",107140,WLY;WLYB,símbolo mal formado; ticker distinto del actual en la SEC,True,1
+WMB,107263,WMB,emisor con baja,False,0
+WMC,1465885,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+WMG,1319161,WMG,emisor con baja,False,0
+WMPN,1828376,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+WMT,104169,WMT,emisor con baja,False,0
+WNS,1356570,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+WOLF,895419,WOLF,emisor con baja,True,11
+WOR,108516,WOR,emisor con baja,False,0
+WPC,1025378,WPC,emisor con baja,False,0
+WRB,11544,WRB;WRB-PE;WRB-PF;WRB-PG;WRB-PH,emisor con baja,False,0
+WSBC,203596,WSBC;WSBCO,emisor con baja,False,0
+WSC,1647088,WSC,emisor con baja,False,0
+WSR,1175535,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+WSTG,945983,CLMB,ticker distinto del actual en la SEC,True,2
+WT,880631,WT,emisor con baja,False,0
+WTER,1532390,WTER,emisor con baja,False,0
+WTFC,1015328,WTFC;WTFCN,emisor con baja,False,0
+WTRG,78128,WTRG,emisor con baja,False,0
+WTW,1140536,WTW,emisor con baja,False,0
+WVE,1631574,WVE,emisor con baja,False,0
+WW,105319,WW,emisor con baja,True,4
+WWD,108312,WWD,emisor con baja,False,0
+WWR,839470,WWR,emisor con baja,False,0
+WWW,110471,WWW,emisor con baja,False,0
+WY,106535,WY,emisor con baja,False,0
+XAGE,1842939,XAGE;XAGEW,emisor con baja,False,0
+XBP,1839530,XBP;XBPEW,emisor con baja,False,0
+XEL,72903,XEL;XELLL,emisor con baja,False,0
+XELA,1620179,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+XM,1747748,,CIK sin ticker actual en la SEC; emisor con baja,True,9
+XOM,34088,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+XOMA,791908,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+XOS,1819493,XOS,emisor con baja,False,0
+XPRO,1575828,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+XRX,1770450,XRX;XRXDW,emisor con baja,False,0
+XTNT,1453593,XTNT,emisor con baja,False,0
+XYL,1524472,XYL,emisor con baja,False,0
+Y,775368,,CIK sin ticker actual en la SEC; emisor con baja,True,2
+YAYO,1691077,,CIK sin ticker actual en la SEC; emisor con baja,False,0
+YELL,716006,,CIK sin ticker actual en la SEC; emisor con baja,True,5
+YMAB,1722964,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+YUMC,1673358,YUMC,emisor con baja,False,0
+ZBH,1136869,ZBH,emisor con baja,False,0
+ZCAR,1854275,ZCAR;ZCARW,emisor con baja,False,0
+ZEST,1437491,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ZEUS,917470,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ZI,1794515,GTM,ticker distinto del actual en la SEC; emisor con baja,True,2
+ZIMV,1876588,,CIK sin ticker actual en la SEC; emisor con baja,True,4
+ZION,109380,ZION;ZIONP,emisor con baja,False,0
+ZIOP,1107421,TCRT,ticker distinto del actual en la SEC,True,1
+ZIVO,1101026,ZIVO,emisor con baja,False,0
+ZOM,1684144,ZOMDF,ticker distinto del actual en la SEC; emisor con baja,True,3
+ZURA,1855644,ZURA,emisor con baja,False,0
+ZVRA,1434647,ZVRA,emisor con baja,False,0
+ZWS,1439288,ZWS,emisor con baja,False,0
+ZY,1645842,,CIK sin ticker actual en la SEC; emisor con baja,True,1
+ZYME,1937653,ZYME,emisor con baja,False,0
+[ NONE ],1950572,,símbolo mal formado; CIK sin ticker actual en la SEC,True,1

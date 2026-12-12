@@ -1,0 +1,79 @@
+{
+ "origen": "S0001",
+ "trimestres": 37,
+ "formularios_zip": 1852112,
+ "formularios_con_P": 147155,
+ "filas_mal_formadas": 0,
+ "campos_que_empiezan_por_comilla_total": 617765,
+ "campos_comilla_nonderiv_trans": 3496,
+ "campos_comilla_submission": 12385,
+ "primer_trimestre_con_AFF10B5ONE": "2023q1",
+ "formularios_P_guardados": 147155,
+ "tipos_formulario_P": {
+  "4": 142587,
+  "4/A": 3374,
+  "5": 1153,
+  "5/A": 41
+ },
+ "declarantes_por_formulario_P": {
+  "1": 131358,
+  "2": 6685,
+  "3": 3053,
+  "4": 1867,
+  "5": 1281,
+  "6": 1010,
+  "7": 533,
+  "8": 588,
+  "9": 260,
+  "10": 520
+ },
+ "formularios_P_conjuntos": 15797,
+ "lineas_nonderiv_trans_guardadas": 304364,
+ "lineas_P": 284677,
+ "lineas_P_por_AD": {
+  "A": 283904,
+  "D": 773
+ },
+ "lineas_P_por_directa_indirecta": {
+  "D": 161876,
+  "I": 122801
+ },
+ "lineas_P_por_clase": {
+  "ordinaria": 269747,
+  "otra": 8332,
+  "sin clasificar": 2597,
+  "ordinaria de otra clase": 4001
+ },
+ "lineas_P_sin_precio_o_cero": 7268,
+ "lineas_P_sin_acciones_o_cero": 1323,
+ "lineas_P_con_equity_swap": 32,
+ "formularios_P_mezcla_directa_indirecta": 5789,
+ "formularios_P_varias_clases": 1296,
+ "formularios_P_con_lineas_no_P": 8548,
+ "AFF10B5ONE_en_formularios_P": {
+  "(sin dato)": 99615,
+  "0": 37638,
+  "false": 8282,
+  "1": 1359,
+  "true": 261
+ },
+ "lineas_repetidas_en_el_mismo_formulario": 2624,
+ "enmiendas_P": 3415,
+ "enmiendas_P_sin_fecha_original": 0,
+ "enmiendas_P_original_encontrado": 2994,
+ "enmiendas_P_varios_originales_posibles": 139,
+ "enmiendas_P_original_no_encontrado": 282,
+ "enmiendas_P_cuyo_original_tambien_tiene_P": 2580,
+ "grupos_compra_repetida_entre_formularios": 13375,
+ "grupos_por_tipo_duplicidad": {
+  "mismos declarantes": 521,
+  "enmienda": 2861,
+  "declarantes distintos": 9356,
+  "declarantes que se solapan": 637
+ },
+ "emisores_cik": 11440,
+ "pares_cik_simbolo": 15024,
+ "cik_con_varios_simbolos": 2697,
+ "simbolos_con_varios_cik": 596,
+ "formularios_simbolo_vacio_o_none": 22966
+}

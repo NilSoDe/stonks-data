@@ -1,0 +1,28 @@
+{
+ "compras": 16380,
+ "publicacion": {
+  "antes del envío del mail (víspera tras el cierre, de madrugada en UTC)": 1518,
+  "antes del envío del mail": 14862
+ },
+ "precio": {
+  "coherente": 12918,
+  "sin precio de Yahoo": 2336,
+  "incoherente": 540,
+  "Yahoo empieza después de la compra": 586
+ },
+ "fichas": 11941,
+ "fichas_comparables": 9837,
+ "fichas_todas_incoherentes": 324,
+ "fichas_todas_incoherentes_por_estado": {
+  "ok": 88,
+  "descartada": 209,
+  "sin precios": 27
+ },
+ "fichas_todas_incoherentes_razon_mayor_que_1": 137,
+ "fichas_con_compra_publicada_despues_del_mail": 0,
+ "hora_aceptacion_utc_mas_tardia_en_el_dia_del_mail": "02:59:48",
+ "banda_coherencia": [
+  0.6666666666666666,
+  1.5
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "operaciones": 557,
+ "pnl_total_registrado": 4568.63,
+ "operaciones_con_alguna_alerta": 23,
+ "pnl_operaciones_con_alerta": 303.53,
+ "pnl_operaciones_sin_alerta": 4265.1,
+ "por_alerta": {
+  "compra contada dos veces en la ficha": {
+   "operaciones": 6,
+   "pnl": -34.65
+  },
+  "compra de una clase no ordinaria": {
+   "operaciones": 5,
+   "pnl": 284.87
+  },
+  "incluye una enmienda (4/A)": {
+   "operaciones": 6,
+   "pnl": 35.04
+  },
+  "precio del Form 4 incoherente con Yahoo": {
+   "operaciones": 5,
+   "pnl": 316.77
+  },
+  "ticker de otro CIK hoy": {
+   "operaciones": 2,
+   "pnl": -5.31
+  }
+ },
+ "nota": "El P&L es el registrado por el motor original con los datos originales (incluida la caché de Yahoo). Si la serie de precios es de otra empresa, ese P&L tampoco es real; no se recalcula aquí."
+}

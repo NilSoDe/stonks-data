@@ -1,0 +1,64 @@
+{
+ "ciks_pedidos_edgar": 5842,
+ "ciks_edgar_ok": 5842,
+ "ciks_en_fichas": 3174,
+ "ciks_en_fichas_sin_edgar": 0,
+ "tickers_fichas": 3272,
+ "tickers_fichas_sin_cik": 0,
+ "tickers_con_varios_cik": 18,
+ "tickers_sin_correspondencia_por_motivo": {
+  "símbolo mal formado": 25,
+  "ticker distinto del actual en la SEC": 232,
+  "CIK sin ticker actual en la SEC": 522,
+  "emisor con baja": 1508,
+  "ticker con varios CIK": 18
+ },
+ "ciks_fichas_sin_ticker_actual_sec": 527,
+ "eventos_por_tipo": {
+  "nuevo símbolo en Form 4": 2927,
+  "cambio de nombre": 5513,
+  "baja de cotización": 4176,
+  "baja de registro": 1767
+ },
+ "ciks_con_baja_cotizacion": 2328,
+ "ciks_con_baja_registro": 1381,
+ "ciks_fichas_con_alguna_baja": 1448,
+ "tickers_sin_precios_backtest": 896,
+ "fichas_sin_precios_backtest": 2306,
+ "tickers_sin_precios_por_explicacion": {
+  "con baja SEC + sin ticker actual": 461,
+  "sin explicación en la SEC": 160,
+  "ticker cambiado": 107,
+  "con baja SEC + ticker cambiado": 106,
+  "con baja SEC": 31,
+  "símbolo mal formado + ticker cambiado": 9,
+  "símbolo mal formado + con baja SEC + ticker cambiado": 8,
+  "sin ticker actual": 6,
+  "símbolo mal formado + con baja SEC + sin ticker actual": 6,
+  "símbolo mal formado + con baja SEC": 1,
+  "símbolo mal formado + sin ticker actual": 1
+ },
+ "estado_probable_ciks_fichas": {
+  "cotiza y presenta informes": 1686,
+  "cotiza y presenta informes (con algún Form 25/15: otra clase o cambio de bolsa)": 909,
+  "deslistada o dada de baja": 512,
+  "tiene ticker pero sin informes periódicos recientes": 52,
+  "sin ticker y sin informes recientes (probable baja sin formulario 25/15 en EDGAR)": 7,
+  "presenta informes pero sin ticker en la SEC": 7,
+  "sin informes periódicos en EDGAR (fondo, LP o no obligado)": 1
+ },
+ "fichas_sin_precios_por_motivo_yahoo": {
+  "Yahoo no devolvió precios": 1697,
+  "historia insuficiente antes del mail (<22 sesiones)": 609
+ },
+ "fichas_ticker_de_otro_cik_hoy": 117,
+ "fichas_ticker_de_otro_cik_hoy_por_estado": {
+  "descartada": 24,
+  "ok": 53,
+  "sin precios": 40
+ },
+ "fichas_ticker_de_otro_cik_hoy_con_precios_en_fecha": 78,
+ "fichas_ticker_de_otro_cik_hoy_ok_con_precios": 53,
+ "claves_precio_yahoo": 3277,
+ "claves_precio_sin_ticker_en_fichas": 0
+}

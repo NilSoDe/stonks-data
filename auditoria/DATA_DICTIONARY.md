@@ -61,3 +61,47 @@ origen de cada entrada original.
 `id`, `utc`, `commit_auditoria`, `arbol_sucio`, `commit_codigo_evaluado`, `script`, `script_sha256`, `hash_datos`
 (SHA-256 de las líneas `sha256  ruta` ordenadas del manifiesto de entradas), `manifiesto_datos`, `parametros`,
 `universo`, `periodo`, `benchmark`, `costes`, `metricas`, `ruta_resultados`, `estado`, `notas`.
+
+## Datasets reconstruidos en la Fase 1 (`auditoria/datos_fase1/S####/`)
+
+Cada carpeta es la salida de una solicitud del workflow `auditoria.yml` y no se modifica después. Todos los CSV van en
+gzip determinista (sin nombre ni fecha en la cabecera) y conservan el texto tal cual lo publica la SEC.
+
+### S0001 — Form 3/4/5 (`form345/<trimestre>/`)
+
+- `SUBMISSION`, `REPORTINGOWNER`, `NONDERIV_TRANS`, `NONDERIV_HOLDING`, `DERIV_TRANS`, `DERIV_HOLDING`, `FOOTNOTES`,
+  `OWNER_SIGNATURE` (`.csv.gz`): **todas las columnas y todas las filas** de cada formulario que tiene al menos una línea
+  `NONDERIV_TRANS` con `TRANS_CODE = P`. Una fila por línea, declarante, nota o firma: no se agrega nada. Las líneas no P
+  de esos formularios también se guardan, para poder ver mezclas de compras con otras operaciones.
+- Lectura: con `csv.QUOTE_NONE`, de modo que el texto queda literal. Los campos que la SEC publica entre comillas
+  porque llevan comas (por ejemplo `"Common Stock, par value $0.001 per share"`) conservan esas comillas; quien los use
+  debe quitarlas. Ninguna fila quedó mal formada con este lector.
+- `indice_formularios.csv.gz`: **todos** los formularios del zip (también los que no tienen compras), con accession,
+  fechas, tipo de documento, CIK, nombre y símbolo del emisor, `N_LINEAS_NONDERIV` y `N_LINEAS_P`.
+- `indice_declarantes.csv.gz`: accession, CIK del declarante y relación, para todos los formularios del zip.
+- `zip.json`: URL usada, intentos, bytes y SHA-256 del zip, columnas y recuentos por tabla y datos del lector.
+- `resumen.json` (en la raíz de la solicitud): trimestres, trimestres que faltan, peticiones HTTP, inicio y fin.
+
+### S0002 — EDGAR submissions (`edgar/`)
+
+- `entidades.csv.gz`: una fila por CIK: nombre actual, tipo de entidad, SIC y su descripción, categoría de
+  presentador, cierre fiscal, estado de constitución, tickers y bolsas actuales y organización.
+- `nombres_anteriores.csv.gz`: CIK, nombre anterior y fechas desde y hasta.
+- `presentaciones.csv.gz`: CIK, accession, formulario, `filingDate`, `reportDate`, `acceptanceDateTime` (hora exacta de
+  aceptación en EDGAR), ley, número de expediente, items, tamaño, marcas XBRL e iXBRL y documento principal. Se guardan los Form 3/4/5 cuyas compras están en S0001, todos los formularios de baja (25,
+  25-NSE, 15-12B/G, 15-15D, 15F y sus enmiendas) y los informes periódicos (10-K, 10-Q, 20-F, 40-F y enmiendas).
+- `registro_descargas.csv.gz`: una fila por petición: URL, estado HTTP, bytes, SHA-256 del JSON recibido.
+- `company_tickers.json` y `company_tickers_exchange.json`: tabla ticker-CIK actual de la SEC el día de la descarga.
+
+### S0003 — XBRL companyfacts (`xbrl/`)
+
+- `hechos.csv.gz`: una fila por hecho XBRL de `dei:EntityCommonStockSharesOutstanding`, `dei:EntityPublicFloat` y
+  `us-gaap:CommonStockSharesOutstanding`: CIK, taxonomía, concepto, unidad, valor, inicio, **fin (fecha de
+  referencia)**, año y periodo fiscal, formulario, **filed (fecha de presentación)**, accession y frame.
+- `registro_descargas.csv.gz`: como en S0002.
+
+## Análisis de la Fase 1 (`auditoria/fase1/`)
+
+Derivados reproducibles con `auditoria/scripts/fase1/*.py` a partir de las carpetas anteriores y de la copia congelada
+de `backtest/out` (solo lectura). Las columnas que acaban en `_estimada` o `_estimado` son cálculos de comparación, no
+datos publicados.
