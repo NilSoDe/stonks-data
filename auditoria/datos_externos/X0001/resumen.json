@@ -1,0 +1,27 @@
+{
+ "ficheros": {
+  "ecb_api_EXR_D.USD.EUR.SP00.A.csv": {
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata",
+   "estado": 200,
+   "bytes": 1495640,
+   "sha256": "0d1902bb955e1317fcfe4345b4fa56b1a56166c120a70be95865b8f7d647ed01",
+   "last_modified": "Fri, 11 Dec 2026 14:56:59 GMT"
+  },
+  "eurofxref-hist.zip": {
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+   "estado": 200,
+   "bytes": 644970,
+   "sha256": "088d71d10bcc39214ff4639021061e378b80c562e96a27af96fcf076e67791a1",
+   "last_modified": "Fri, 11 Dec 2026 14:56:28 GMT"
+  }
+ },
+ "observaciones": 7156,
+ "primera": "1999-01-04",
+ "ultima": "2026-12-11",
+ "discrepancias_api_vs_historico": 0,
+ "id": "X0001",
+ "tarea": "ecb_eurusd",
+ "parametros": {},
+ "inicio_utc": "2026-12-12T21:22:05+00:00",
+ "fin_utc": "2026-12-12T21:22:08+00:00"
+}
