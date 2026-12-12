@@ -1,0 +1,1115 @@
+{
+ "trimestres": {
+  "2017q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2017q3_form345.zip",
+     "estado": 200,
+     "bytes": 7972500,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 7972500,
+   "sha256": "ca64bbc6a5a728c80e9532d91028b5a19bd8f8f8d179344e30e9eb361bb1bd18",
+   "formularios_zip": 37451,
+   "formularios_con_P": 3869,
+   "tipos_zip": {
+    "4/A": 684,
+    "4": 33276,
+    "3": 3184,
+    "3/A": 131,
+    "5": 171,
+    "5/A": 5
+   },
+   "tipos_con_P": {
+    "4": 3749,
+    "4/A": 105,
+    "5": 15
+   }
+  },
+  "2017q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2017q4_form345.zip",
+     "estado": 200,
+     "bytes": 9036107,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 9036107,
+   "sha256": "d529e3ebe7d1f4f022580eabb703b25ef66b42199dbb8adfe06e988d99bca06d",
+   "formularios_zip": 40873,
+   "formularios_con_P": 3876,
+   "tipos_zip": {
+    "4": 36485,
+    "4/A": 741,
+    "3": 3371,
+    "5": 131,
+    "3/A": 142,
+    "5/A": 3
+   },
+   "tipos_con_P": {
+    "4": 3776,
+    "4/A": 90,
+    "5": 10
+   }
+  },
+  "2018q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q1_form345.zip",
+     "estado": 200,
+     "bytes": 13941852,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 13941852,
+   "sha256": "8541f5c8a975ec99bf21964a77593775e02f55200a7fdf4c0711a7c858a9e2fb",
+   "formularios_zip": 68559,
+   "formularios_con_P": 3921,
+   "tipos_zip": {
+    "3": 3755,
+    "4": 60501,
+    "5": 2650,
+    "4/A": 1360,
+    "3/A": 242,
+    "5/A": 51
+   },
+   "tipos_con_P": {
+    "4": 3672,
+    "5": 149,
+    "4/A": 92,
+    "5/A": 8
+   }
+  },
+  "2018q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q2_form345.zip",
+     "estado": 200,
+     "bytes": 10757463,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10757463,
+   "sha256": "3e0942f34eae067a676b4482e927297216d8adc7449ac27ea8860f643724d05b",
+   "formularios_zip": 53913,
+   "formularios_con_P": 3885,
+   "tipos_zip": {
+    "4": 48520,
+    "3": 4128,
+    "3/A": 163,
+    "4/A": 947,
+    "5": 143,
+    "5/A": 12
+   },
+   "tipos_con_P": {
+    "4": 3771,
+    "4/A": 86,
+    "5": 28
+   }
+  },
+  "2018q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q3_form345.zip",
+     "estado": 200,
+     "bytes": 8493817,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8493817,
+   "sha256": "c5c7e1f946b80dd2419356974a717d1e92b875436f7dad4b6b8e2094f867682e",
+   "formularios_zip": 38571,
+   "formularios_con_P": 4109,
+   "tipos_zip": {
+    "4": 34377,
+    "3": 3302,
+    "3/A": 102,
+    "5": 111,
+    "4/A": 668,
+    "5/A": 11
+   },
+   "tipos_con_P": {
+    "4": 4013,
+    "4/A": 87,
+    "5": 8,
+    "5/A": 1
+   }
+  },
+  "2018q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2018q4_form345.zip",
+     "estado": 200,
+     "bytes": 9225725,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 9225725,
+   "sha256": "03dd59b0da4e10e98425a0961d04126707b127b8b8f33e13092b80deed087a9f",
+   "formularios_zip": 41008,
+   "formularios_con_P": 7735,
+   "tipos_zip": {
+    "4": 37062,
+    "3": 3011,
+    "4/A": 698,
+    "5": 136,
+    "3/A": 94,
+    "5/A": 7
+   },
+   "tipos_con_P": {
+    "4": 7602,
+    "5": 17,
+    "4/A": 116
+   }
+  },
+  "2019q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q1_form345.zip",
+     "estado": 200,
+     "bytes": 13745081,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 13745081,
+   "sha256": "3206a941a818d1210857277b8dff86900df8aa00e10902bfa2fa8879b1011a5d",
+   "formularios_zip": 67537,
+   "formularios_con_P": 4525,
+   "tipos_zip": {
+    "4": 59924,
+    "5": 2220,
+    "3": 3672,
+    "3/A": 164,
+    "4/A": 1520,
+    "5/A": 37
+   },
+   "tipos_con_P": {
+    "4": 4247,
+    "4/A": 156,
+    "5": 115,
+    "5/A": 7
+   }
+  },
+  "2019q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q2_form345.zip",
+     "estado": 200,
+     "bytes": 10594521,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10594521,
+   "sha256": "0d6d5fb5cc922dee8ca7451156a44ba76c5e1db65b02bb6473fe16354087c308",
+   "formularios_zip": 53007,
+   "formularios_con_P": 5101,
+   "tipos_zip": {
+    "4": 47698,
+    "4/A": 985,
+    "3": 4016,
+    "3/A": 151,
+    "5": 155,
+    "5/A": 2
+   },
+   "tipos_con_P": {
+    "4": 4989,
+    "4/A": 98,
+    "5": 14
+   }
+  },
+  "2019q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q3_form345.zip",
+     "estado": 200,
+     "bytes": 8188905,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8188905,
+   "sha256": "d3ae11e56f9ec064e95b074e808bd08c19a7a1320fcfd146708bc80543a963bd",
+   "formularios_zip": 37647,
+   "formularios_con_P": 4614,
+   "tipos_zip": {
+    "4": 33497,
+    "4/A": 682,
+    "5": 113,
+    "3": 3266,
+    "3/A": 86,
+    "5/A": 3
+   },
+   "tipos_con_P": {
+    "4": 4518,
+    "4/A": 85,
+    "5": 11
+   }
+  },
+  "2019q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2019q4_form345.zip",
+     "estado": 200,
+     "bytes": 8416016,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8416016,
+   "sha256": "df28aa75bf703f0c202c59d94046e84e8e082a97a49965a4b66149d3184e540c",
+   "formularios_zip": 38145,
+   "formularios_con_P": 3564,
+   "tipos_zip": {
+    "3": 3082,
+    "4": 34311,
+    "4/A": 561,
+    "5": 103,
+    "3/A": 86,
+    "5/A": 2
+   },
+   "tipos_con_P": {
+    "4": 3455,
+    "4/A": 95,
+    "5": 14
+   }
+  },
+  "2020q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q1_form345.zip",
+     "estado": 200,
+     "bytes": 13886112,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 13886112,
+   "sha256": "3c3bc3fefa4dbe32cb68f052ac4ea32cae16099bb2b104a0bd8d242465e004a8",
+   "formularios_zip": 69408,
+   "formularios_con_P": 7294,
+   "tipos_zip": {
+    "4": 62017,
+    "3/A": 181,
+    "4/A": 1316,
+    "3": 3609,
+    "5": 2239,
+    "5/A": 46
+   },
+   "tipos_con_P": {
+    "4": 7021,
+    "4/A": 157,
+    "5": 112,
+    "5/A": 4
+   }
+  },
+  "2020q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q2_form345.zip",
+     "estado": 200,
+     "bytes": 10237249,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10237249,
+   "sha256": "665be773d41b30fae10f4dea03096a0e33a7557b0acbb3fab9f1cd5796ee2b22",
+   "formularios_zip": 51459,
+   "formularios_con_P": 4339,
+   "tipos_zip": {
+    "4": 46840,
+    "3": 3426,
+    "5": 129,
+    "4/A": 928,
+    "3/A": 129,
+    "5/A": 7
+   },
+   "tipos_con_P": {
+    "4": 4197,
+    "4/A": 125,
+    "5": 16,
+    "5/A": 1
+   }
+  },
+  "2020q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q3_form345.zip",
+     "estado": 200,
+     "bytes": 8765495,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8765495,
+   "sha256": "5b89d93d94b70a649355bd47ec5a68a0450e40cc12f082b2817079589aa541b1",
+   "formularios_zip": 39096,
+   "formularios_con_P": 4021,
+   "tipos_zip": {
+    "4": 34024,
+    "5": 122,
+    "4/A": 694,
+    "3": 4138,
+    "3/A": 115,
+    "5/A": 3
+   },
+   "tipos_con_P": {
+    "4": 3891,
+    "4/A": 117,
+    "5": 13
+   }
+  },
+  "2020q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2020q4_form345.zip",
+     "estado": 200,
+     "bytes": 10162651,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10162651,
+   "sha256": "0abb3ec65cb2ef4ef15d0e3f4c7ba782a2801b9998d32b5b36c3f44cc4130af3",
+   "formularios_zip": 43607,
+   "formularios_con_P": 3420,
+   "tipos_zip": {
+    "4": 37745,
+    "3": 4849,
+    "5": 100,
+    "4/A": 757,
+    "3/A": 156
+   },
+   "tipos_con_P": {
+    "4": 3326,
+    "4/A": 88,
+    "5": 6
+   }
+  },
+  "2021q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q1_form345.zip",
+     "estado": 200,
+     "bytes": 15891333,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 15891333,
+   "sha256": "3ea90731d424e9b0324f00a6bab1ad603cc9419d9366025f7d7120fffc2a73c5",
+   "formularios_zip": 74944,
+   "formularios_con_P": 3221,
+   "tipos_zip": {
+    "4": 64665,
+    "3": 6663,
+    "4/A": 1350,
+    "5": 2001,
+    "5/A": 30,
+    "3/A": 235
+   },
+   "tipos_con_P": {
+    "4": 3018,
+    "4/A": 90,
+    "5": 107,
+    "5/A": 6
+   }
+  },
+  "2021q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q2_form345.zip",
+     "estado": 200,
+     "bytes": 12494758,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 12494758,
+   "sha256": "7277d43d94cda0fdb83d7e6f4d9021a3baa2d886a963c0cd97b65e6875aec3b6",
+   "formularios_zip": 58798,
+   "formularios_con_P": 3300,
+   "tipos_zip": {
+    "4": 52394,
+    "3": 5204,
+    "4/A": 876,
+    "3/A": 195,
+    "5": 121,
+    "5/A": 8
+   },
+   "tipos_con_P": {
+    "4": 3220,
+    "4/A": 64,
+    "5": 15,
+    "5/A": 1
+   }
+  },
+  "2021q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q3_form345.zip",
+     "estado": 200,
+     "bytes": 10198876,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10198876,
+   "sha256": "8323d1ceb62ebbdc27da242533501f8abea7ef9703bc374dc28cef7379aa0070",
+   "formularios_zip": 44057,
+   "formularios_con_P": 3965,
+   "tipos_zip": {
+    "4": 37416,
+    "3": 5650,
+    "4/A": 693,
+    "3/A": 192,
+    "5": 103,
+    "5/A": 3
+   },
+   "tipos_con_P": {
+    "4": 3843,
+    "4/A": 117,
+    "5": 5
+   }
+  },
+  "2021q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2021q4_form345.zip",
+     "estado": 200,
+     "bytes": 10818822,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10818822,
+   "sha256": "cd630b3ba9402d578b9ec88d637f022248f1452476de9066b4813823200e3fca",
+   "formularios_zip": 46675,
+   "formularios_con_P": 4430,
+   "tipos_zip": {
+    "4": 39978,
+    "3": 5611,
+    "4/A": 753,
+    "3/A": 166,
+    "5": 165,
+    "5/A": 2
+   },
+   "tipos_con_P": {
+    "4": 4335,
+    "4/A": 91,
+    "5": 4
+   }
+  },
+  "2022q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q1_form345.zip",
+     "estado": 200,
+     "bytes": 14253893,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 14253893,
+   "sha256": "bc733530b3360ec59b624041043a4b50619feba4cd8a13aea441d171d6d2c2c5",
+   "formularios_zip": 71395,
+   "formularios_con_P": 4217,
+   "tipos_zip": {
+    "4": 63194,
+    "3": 4476,
+    "4/A": 1291,
+    "3/A": 172,
+    "5": 2192,
+    "5/A": 70
+   },
+   "tipos_con_P": {
+    "4": 4007,
+    "4/A": 97,
+    "5": 111,
+    "5/A": 2
+   }
+  },
+  "2022q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q2_form345.zip",
+     "estado": 200,
+     "bytes": 10603723,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10603723,
+   "sha256": "fc091183d24d25283826e7e11e0318a8027995a9d77ea8bc4667589eb2b4d8f5",
+   "formularios_zip": 55261,
+   "formularios_con_P": 5232,
+   "tipos_zip": {
+    "4": 50481,
+    "3": 3665,
+    "4/A": 877,
+    "3/A": 161,
+    "5": 73,
+    "5/A": 4
+   },
+   "tipos_con_P": {
+    "4": 5112,
+    "4/A": 110,
+    "5": 9,
+    "5/A": 1
+   }
+  },
+  "2022q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q3_form345.zip",
+     "estado": 200,
+     "bytes": 8024500,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8024500,
+   "sha256": "846c1115906b1c45dd8761da076a32ea0cb9f8995dae76f81d0cd93b7e05b032",
+   "formularios_zip": 37955,
+   "formularios_con_P": 3908,
+   "tipos_zip": {
+    "4": 33681,
+    "3": 3348,
+    "4/A": 695,
+    "5": 108,
+    "3/A": 121,
+    "5/A": 2
+   },
+   "tipos_con_P": {
+    "4": 3842,
+    "4/A": 58,
+    "5": 8
+   }
+  },
+  "2022q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2022q4_form345.zip",
+     "estado": 200,
+     "bytes": 8400983,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8400983,
+   "sha256": "6c6a909bd2eaaa0a24ccf5f0071b404670c115845d2939bc592bf3ce420dcdb9",
+   "formularios_zip": 38307,
+   "formularios_con_P": 4103,
+   "tipos_zip": {
+    "4": 34958,
+    "3": 2530,
+    "4/A": 592,
+    "5": 109,
+    "3/A": 114,
+    "5/A": 4
+   },
+   "tipos_con_P": {
+    "4": 4021,
+    "4/A": 79,
+    "5": 3
+   }
+  },
+  "2023q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q1_form345.zip",
+     "estado": 200,
+     "bytes": 13882049,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 13882049,
+   "sha256": "0b476188f52a0862e71886eb31a81f6345fc6616403b52188484aef0438cfcfb",
+   "formularios_zip": 69457,
+   "formularios_con_P": 3616,
+   "tipos_zip": {
+    "4": 62557,
+    "4/A": 1287,
+    "3/A": 154,
+    "3": 3526,
+    "5": 1901,
+    "5/A": 32
+   },
+   "tipos_con_P": {
+    "4": 3437,
+    "4/A": 104,
+    "5": 74,
+    "5/A": 1
+   }
+  },
+  "2023q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q2_form345.zip",
+     "estado": 200,
+     "bytes": 10742628,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10742628,
+   "sha256": "7e636787231ae0f00accf5c3627298402dedd1aefffd7c50fb48292e5d3a8fbb",
+   "formularios_zip": 55207,
+   "formularios_con_P": 4739,
+   "tipos_zip": {
+    "4": 50854,
+    "3": 3227,
+    "4/A": 937,
+    "3/A": 122,
+    "5": 62,
+    "5/A": 5
+   },
+   "tipos_con_P": {
+    "4": 4619,
+    "4/A": 114,
+    "5": 5,
+    "5/A": 1
+   }
+  },
+  "2023q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q3_form345.zip",
+     "estado": 200,
+     "bytes": 8202487,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8202487,
+   "sha256": "26947559fbd710ca4fb007e2ff0481b13ebc3ca47153e77a9b0bc84db250a48e",
+   "formularios_zip": 37036,
+   "formularios_con_P": 3507,
+   "tipos_zip": {
+    "4": 33190,
+    "3": 3026,
+    "4/A": 623,
+    "3/A": 116,
+    "5": 76,
+    "5/A": 5
+   },
+   "tipos_con_P": {
+    "4": 3438,
+    "4/A": 67,
+    "5": 2
+   }
+  },
+  "2023q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2023q4_form345.zip",
+     "estado": 200,
+     "bytes": 8497639,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8497639,
+   "sha256": "be19822ad9116ea6c1a55303b1f2e23864f21101e42d2da0455a6ff2b33e1a9e",
+   "formularios_zip": 38108,
+   "formularios_con_P": 3869,
+   "tipos_zip": {
+    "3": 2631,
+    "4": 34786,
+    "4/A": 507,
+    "3/A": 87,
+    "5": 79,
+    "5/A": 18
+   },
+   "tipos_con_P": {
+    "4": 3792,
+    "4/A": 70,
+    "5": 6,
+    "5/A": 1
+   }
+  },
+  "2024q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q1_form345.zip",
+     "estado": 200,
+     "bytes": 13874620,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 13874620,
+   "sha256": "8e9bb34335416829a88e4ca7d09bb8aaceca689da9718fef22c298d6f18c9b04",
+   "formularios_zip": 67671,
+   "formularios_con_P": 3092,
+   "tipos_zip": {
+    "4": 61366,
+    "5": 1139,
+    "4/A": 1122,
+    "3": 3884,
+    "3/A": 145,
+    "5/A": 15
+   },
+   "tipos_con_P": {
+    "4": 2943,
+    "4/A": 81,
+    "5": 67,
+    "5/A": 1
+   }
+  },
+  "2024q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q2_form345.zip",
+     "estado": 200,
+     "bytes": 10286787,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 10286787,
+   "sha256": "782abee663e466b243f953625ae319da93c3e896816007d5a375e558c94dc7c1",
+   "formularios_zip": 52802,
+   "formularios_con_P": 3364,
+   "tipos_zip": {
+    "4": 48887,
+    "3": 3013,
+    "4/A": 760,
+    "3/A": 78,
+    "5/A": 6,
+    "5": 58
+   },
+   "tipos_con_P": {
+    "4": 3266,
+    "4/A": 92,
+    "5": 6
+   }
+  },
+  "2024q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q3_form345.zip",
+     "estado": 200,
+     "bytes": 8163472,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8163472,
+   "sha256": "8b55b4ffd91e56770fc0e71f9b73e6886f3c60fac8b7266e4b3e5586d2857910",
+   "formularios_zip": 36075,
+   "formularios_con_P": 3020,
+   "tipos_zip": {
+    "4": 32530,
+    "4/A": 520,
+    "3": 2866,
+    "3/A": 87,
+    "5": 62,
+    "5/A": 10
+   },
+   "tipos_con_P": {
+    "4/A": 79,
+    "4": 2934,
+    "5": 7
+   }
+  },
+  "2024q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2024q4_form345.zip",
+     "estado": 200,
+     "bytes": 8954329,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8954329,
+   "sha256": "44763a00aa8a2077747bc015f12c6a4c09ba7cae4a2d031bf24398f9db9e52f3",
+   "formularios_zip": 38547,
+   "formularios_con_P": 3071,
+   "tipos_zip": {
+    "4": 35197,
+    "3": 2784,
+    "4/A": 461,
+    "3/A": 70,
+    "5": 34,
+    "5/A": 1
+   },
+   "tipos_con_P": {
+    "4": 2998,
+    "4/A": 65,
+    "5": 8
+   }
+  },
+  "2025q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q1_form345.zip",
+     "estado": 200,
+     "bytes": 12804783,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 12804783,
+   "sha256": "37f6b4287df129b88acf0782498540640d055b1c893320877e329945b534a8c2",
+   "formularios_zip": 63284,
+   "formularios_con_P": 3106,
+   "tipos_zip": {
+    "4": 57797,
+    "3": 3276,
+    "4/A": 996,
+    "5": 1050,
+    "3/A": 144,
+    "5/A": 21
+   },
+   "tipos_con_P": {
+    "4": 2947,
+    "5": 66,
+    "4/A": 92,
+    "5/A": 1
+   }
+  },
+  "2025q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q2_form345.zip",
+     "estado": 200,
+     "bytes": 9860984,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 9860984,
+   "sha256": "64e7f81328933b1281bd8737961048d76d2ab3d5d1d2d7149a32ec061b0e3ff2",
+   "formularios_zip": 50861,
+   "formularios_con_P": 3418,
+   "tipos_zip": {
+    "3": 3151,
+    "4": 46845,
+    "4/A": 702,
+    "3/A": 95,
+    "5": 63,
+    "5/A": 5
+   },
+   "tipos_con_P": {
+    "4": 3331,
+    "4/A": 78,
+    "5": 7,
+    "5/A": 2
+   }
+  },
+  "2025q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q3_form345.zip",
+     "estado": 200,
+     "bytes": 7956025,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 7956025,
+   "sha256": "9c57f272b7230500771f661bc1fe181527ed6b76a6f45d23a910c7fc7e9fcfa4",
+   "formularios_zip": 35457,
+   "formularios_con_P": 2820,
+   "tipos_zip": {
+    "4": 31672,
+    "3": 3183,
+    "4/A": 455,
+    "3/A": 83,
+    "5": 63,
+    "5/A": 1
+   },
+   "tipos_con_P": {
+    "4": 2756,
+    "4/A": 57,
+    "5": 7
+   }
+  },
+  "2025q4": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2025q4_form345.zip",
+     "estado": 200,
+     "bytes": 8309708,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8309708,
+   "sha256": "6af26a68f5834eab96dff2c568530d9213638d3e6c9d1256e4f6c9f8af1d2d28",
+   "formularios_zip": 36421,
+   "formularios_con_P": 3202,
+   "tipos_zip": {
+    "4": 33223,
+    "3": 2649,
+    "3/A": 84,
+    "4/A": 402,
+    "5": 61,
+    "5/A": 2
+   },
+   "tipos_con_P": {
+    "4": 3153,
+    "4/A": 45,
+    "5": 4
+   }
+  },
+  "2026q1": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q1_form345.zip",
+     "estado": 200,
+     "bytes": 13874904,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 13874904,
+   "sha256": "3dcb680593f5829bc951cb0969e858b60fc21a6835b094838218093a849592d6",
+   "formularios_zip": 69259,
+   "formularios_con_P": 3117,
+   "tipos_zip": {
+    "4": 56853,
+    "3": 10272,
+    "3/A": 245,
+    "4/A": 904,
+    "5": 972,
+    "5/A": 13
+   },
+   "tipos_con_P": {
+    "4": 2954,
+    "4/A": 67,
+    "5": 93,
+    "5/A": 3
+   }
+  },
+  "2026q2": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q2_form345.zip",
+     "estado": 404,
+     "bytes": 0,
+     "intentos": 1,
+     "zip_valido": false
+    },
+    {
+     "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q2_form345.zip",
+     "estado": 200,
+     "bytes": 11498860,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 11498860,
+   "sha256": "11f1b2bbbdcbe6347a34437c02d04202fda0eca1dbb023726e4b56504b802e27",
+   "formularios_zip": 56102,
+   "formularios_con_P": 3353,
+   "tipos_zip": {
+    "4": 49832,
+    "3": 5284,
+    "3/A": 212,
+    "4/A": 713,
+    "5": 58,
+    "5/A": 3
+   },
+   "tipos_con_P": {
+    "4": 3276,
+    "4/A": 67,
+    "5": 10
+   }
+  },
+  "2026q3": {
+   "intentos": [
+    {
+     "url": "https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/2026q3_form345.zip",
+     "estado": 404,
+     "bytes": 0,
+     "intentos": 1,
+     "zip_valido": false
+    },
+    {
+     "url": "https://www.sec.gov/files/datastandardsinnovation/data/insider-transactions-data-sets/2026q3_form345.zip",
+     "estado": 200,
+     "bytes": 8660776,
+     "intentos": 1,
+     "zip_valido": true
+    }
+   ],
+   "bytes": 8660776,
+   "sha256": "a4e6a681cfcfa43a3d9e4ca9cfec1fd26a59d0a01eac7e9f7b5a0122092c90f3",
+   "formularios_zip": 38152,
+   "formularios_con_P": 3212,
+   "tipos_zip": {
+    "4": 33521,
+    "3": 3869,
+    "4/A": 627,
+    "5": 35,
+    "3/A": 100
+   },
+   "tipos_con_P": {
+    "4": 3118,
+    "4/A": 93,
+    "5": 1
+   }
+  }
+ },
+ "faltan": [],
+ "peticiones_http": 39,
+ "id": "S0001",
+ "tarea": "sec_form345",
+ "parametros": {
+  "trimestres": [
+   "2017q3",
+   "2017q4",
+   "2018q1",
+   "2018q2",
+   "2018q3",
+   "2018q4",
+   "2019q1",
+   "2019q2",
+   "2019q3",
+   "2019q4",
+   "2020q1",
+   "2020q2",
+   "2020q3",
+   "2020q4",
+   "2021q1",
+   "2021q2",
+   "2021q3",
+   "2021q4",
+   "2022q1",
+   "2022q2",
+   "2022q3",
+   "2022q4",
+   "2023q1",
+   "2023q2",
+   "2023q3",
+   "2023q4",
+   "2024q1",
+   "2024q2",
+   "2024q3",
+   "2024q4",
+   "2025q1",
+   "2025q2",
+   "2025q3",
+   "2025q4",
+   "2026q1",
+   "2026q2",
+   "2026q3"
+  ]
+ },
+ "inicio_utc": "2026-12-12T17:10:07+00:00",
+ "fin_utc": "2026-12-12T17:11:36+00:00"
+}
