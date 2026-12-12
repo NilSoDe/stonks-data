@@ -59,9 +59,9 @@ def verificar_congelado(dir_cong):
 
 def extraer_codigo(dir_cong, src):
     with tarfile.open(Path(dir_cong) / "codigo" / "stonks-data_1ccd517.tar.gz") as t:
-        miembros = [m for m in t.getmembers() if not m.name.startswith("backtest/out/")]
+        miembros = [m for m in t.getmembers() if not (m.name == "backtest/out" or m.name.startswith("backtest/out/"))]
         t.extractall(src, members=miembros, filter="data")
-    (src / "backtest" / "out").mkdir()
+    (src / "backtest" / "out").mkdir()  # vacía: los datos se copian después, verificados uno a uno
     comp = {}
     for ruta in CODIGO_CLAVE:
         a, b = sha(src / ruta), git_blob_sha256(ruta)
