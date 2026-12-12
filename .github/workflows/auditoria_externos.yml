@@ -1,0 +1,69 @@
+# Workflow de la auditoría para fuentes externas públicas que no son la SEC (decisión D12).
+# Separado del workflow de la SEC: no usa ningún secreto. Solo existe en la rama "auditoria" y solo se ejecuta allí.
+# Se dispara cuando un push a "auditoria" añade una solicitud nueva en auditoria/solicitudes_externas/X####.json.
+name: Auditoría (fuentes externas públicas)
+
+on:
+  push:
+    branches: [auditoria]
+    paths: ['auditoria/solicitudes_externas/**']
+
+permissions: {}
+
+concurrency:
+  group: auditoria-externos
+  cancel-in-progress: false
+
+jobs:
+  tarea:
+    if: github.ref == 'refs/heads/auditoria' && github.repository == 'NilSoDe/stonks-data' && github.event.before != '0000000000000000000000000000000000000000'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Obtener el código del push (sin acciones de terceros ni credenciales)
+        env:
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          git clone --quiet --branch auditoria --single-branch "https://github.com/${REPO}.git" repo
+          cd repo
+          git checkout --quiet --detach "$SHA"
+
+      - name: Validar la solicitud
+        id: val
+        working-directory: repo
+        env:
+          ANTES: ${{ github.event.before }}
+          AHORA: ${{ github.sha }}
+        run: python3 -I auditoria/scripts/externos.py validar "$ANTES" "$AHORA" >> "$GITHUB_OUTPUT"
+
+      - name: Ejecutar tarea externa
+        working-directory: repo
+        env:
+          SOLICITUD: ${{ steps.val.outputs.ruta }}
+        run: python3 -I auditoria/scripts/externos.py ejecutar "$SOLICITUD"
+
+      - name: Guardar resultados en la rama auditoria
+        working-directory: repo
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          ID: ${{ steps.val.outputs.id }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "auditoria/datos_externos/${ID}"
+          git commit --quiet -m "Auditoría: resultados de la solicitud externa ${ID} [skip ci]"
+          for i in 1 2 3 4; do
+            git fetch --quiet "https://github.com/${REPO}.git" auditoria
+            git rebase --quiet FETCH_HEAD
+            if git push --quiet "https://x-access-token:${TOKEN}@github.com/${REPO}.git" HEAD:refs/heads/auditoria; then
+              exit 0
+            fi
+            sleep $((i * 10))
+          done
+          exit 1

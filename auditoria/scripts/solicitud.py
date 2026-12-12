@@ -31,6 +31,9 @@ TAREAS = {
                                                    "desde": ("valor", FECHA, 1, 1), "hasta": ("valor", FECHA, 1, 1)}),
     "xbrl_companyfacts": ("sec", "xbrl_companyfacts", {"origen": ("valor", r"S\d{4}", 1, 1),
                                                        "desde": ("valor", FECHA, 1, 1), "hasta": ("valor", FECHA, 1, 1)}),
+    "sec_form345_derivados": ("sec", "sec_form345_derivados", {"trimestres": ("lista", r"20(1[7-9]|2[0-6])q[1-4]", 1, 40)}),
+    "sec_eventos": ("sec", "sec_eventos", {"origen": ("valor", r"S\d{4}", 1, 1), "identidad": ("valor", r"S\d{4}", 1, 1),
+                                           "desde": ("valor", FECHA, 1, 1), "hasta": ("valor", FECHA, 1, 1)}),
 }
 
 
@@ -77,6 +80,10 @@ def comprobar_contenido(ruta_rel, texto, datos=None):
         res = datos / par["origen"] / "resumen.json"
         if not res.is_file() or json.loads(res.read_text()).get("tarea") != "sec_form345":
             raise SolicitudInvalida("origen inexistente o de otra tarea")
+    if "identidad" in par:
+        res = datos / par["identidad"] / "resumen.json"
+        if not res.is_file() or json.loads(res.read_text()).get("tarea") != "sec_submissions":
+            raise SolicitudInvalida("identidad inexistente o de otra tarea")
     if (datos / sol["id"]).exists():
         raise SolicitudInvalida("la carpeta de salida ya existe")
     return sol, grupo, modulo
