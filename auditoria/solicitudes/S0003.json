@@ -1,0 +1,10 @@
+{
+ "id": "S0003",
+ "tarea": "xbrl_companyfacts",
+ "parametros": {
+  "origen": "S0001",
+  "desde": "2021-09-01",
+  "hasta": "2026-09-30"
+ },
+ "motivo": "Fase 1: acciones en circulación y float XBRL con fecha de referencia y de presentación"
+}
