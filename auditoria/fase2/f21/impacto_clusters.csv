@@ -1,0 +1,11 @@
+version,fichas_que_pasan,con_1_insider,con_2_insiders,con_3_o_mas_insiders,clusters_2_o_mas,pasan_solo_por_regla_de_cluster_250k,cluster_en_v1_y_un_insider_aqui,un_insider_en_v1_y_cluster_aqui,clusters_v1_que_dejan_de_pasar,clusters_nuevos_que_no_pasaban_en_v1
+v1,11941,9693,1385,863,2248,43,,,,
+L0,12618,9728,1542,1348,2890,49,0,550,0,92
+L1,12525,9647,1542,1336,2878,48,2,547,5,90
+L2,12518,9642,1541,1335,2876,48,2,546,6,90
+v2,12504,9637,1539,1328,2867,42,2,543,7,85
+L4,12503,9637,1539,1327,2866,41,2,543,8,85
+L5,12132,9330,1495,1307,2802,41,9,534,55,84
+v3,12132,9330,1495,1307,2802,41,9,534,55,84
+v4,12103,9316,1494,1293,2787,31,10,534,69,84
+v3_inciertas,12289,9463,1511,1315,2826,41,9,537,35,85

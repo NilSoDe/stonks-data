@@ -1,0 +1,8 @@
+paso,descripcion,delta_lineas_incluidas,delta_compras_economicas_ventana,delta_importe_ventana_sin_inverosimiles_usd,delta_insiders_que_califican_ventana,delta_fichas_que_pasan_umbral,delta_importe_en_fichas_que_pasan_sin_inverosimiles_usd,delta_insiders_en_fichas_que_pasan,delta_compras_economicas_en_fichas_que_pasan
+L0 -> L1,+ enmiendas resueltas línea a línea (caso C),0,-1575,-3666584012.268494,-10,-93,-383073318.683395,-127,-294
+L1 -> L2,+ repetidas en el mismo formulario o en otro de los mismos declarantes (caso D),0,-3138,-263198138.035202,0,-7,-94742121.889999,-15,-122
+L2 -> v2,+ cadenas evidentes: mismo saldo y propiedad indirecta (caso B evidente) = versión 2,0,-3761,-10636191503.1194,0,-14,-2067778255.191704,-38,-1072
+v2 -> L4,+ cadenas con evidencia de vínculo (caso B fuerte),0,-292,-568037261.363007,0,-1,-422798845.220001,-9,-133
+L4 -> L5,+ solo acciones ordinarias de la clase cotizada (caso G),-6295,-3330,-7782394153.868393,-424,-371,-1665302493.9105,-515,-970
+L5 -> v3,+ fuera las líneas sin información suficiente (caso H) = versión 3,-6829,-1476,1524298.320999,-308,0,0,0,0
+v3 -> v4,"+ vínculos inciertos agrupados (B, D y C inciertos) = versión 4",0,-2377,-1499098090.313095,-5,-29,-344073419.6446,-105,-478
