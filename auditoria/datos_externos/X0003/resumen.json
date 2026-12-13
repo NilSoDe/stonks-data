@@ -1,0 +1,33 @@
+{
+ "ficheros": {
+  "ecb_api_MMSR_B.U2._X._Z.S12._Z.U.BO.WT.D76.MA._Z._Z.EUR._Z.csv": {
+   "url": "https://data-api.ecb.europa.eu/service/data/MMSR/B.U2._X._Z.S12._Z.U.BO.WT.D76.MA._Z._Z.EUR._Z?format=csvdata",
+   "estado": 200,
+   "bytes": 364439,
+   "sha256": "c2b6d258fc43ba729f684b478843bddc484d0af7c7f8dd948b39b613ebbe2cc1",
+   "last_modified": "Mon, 18 Oct 2021 14:15:00 GMT"
+  },
+  "ecb_api_FM_D.U2.EUR.4F.KR.DFR.LEV.csv": {
+   "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata",
+   "estado": 200,
+   "bytes": 3032105,
+   "sha256": "4b082b508a2399b917061ca92f3e7545a080c018ea1cf4c3e69e3e67e5d55478",
+   "last_modified": "Sun, 13 Dec 2026 01:09:14 GMT"
+  }
+ },
+ "pre_estr": {
+  "observaciones": 649,
+  "primera": "2017-03-15",
+  "ultima": "2019-09-30"
+ },
+ "dfr": {
+  "observaciones": 10209,
+  "primera": "1999-01-01",
+  "ultima": "2026-12-13"
+ },
+ "id": "X0003",
+ "tarea": "ecb_pre_estr",
+ "parametros": {},
+ "inicio_utc": "2026-12-13T20:04:22+00:00",
+ "fin_utc": "2026-12-13T20:04:25+00:00"
+}
