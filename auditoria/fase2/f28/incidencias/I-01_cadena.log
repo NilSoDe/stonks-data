@@ -1,0 +1,14 @@
+2026-12-13T20:05:39+00:00 periodo sellado; repositorio en 3fbea29
+2026-12-13T20:05:39+00:00 paso 1 f21_dedup: inicio
+2026-12-13T20:09:06+00:00 paso 1 f21_dedup: código 0, 207 s
+2026-12-13T20:09:06+00:00 paso 2 f22_identidad: inicio
+2026-12-13T20:09:35+00:00 paso 2 f22_identidad: código 0, 30 s
+2026-12-13T20:09:35+00:00 paso 3 f22_precios: inicio
+2026-12-13T20:20:04+00:00 paso 3 f22_precios: código 0, 629 s
+2026-12-13T20:20:04+00:00 paso 4 f22_v3_clases: inicio
+2026-12-13T20:21:09+00:00 paso 4 f22_v3_clases: código 0, 65 s
+2026-12-13T20:21:09+00:00 paso 5 f22_supervivencia: inicio
+2026-12-13T20:21:09+00:00 paso 5 f22_supervivencia: código 0, 0 s
+2026-12-13T20:21:09+00:00 paso 6 f23_fichas: inicio
+2026-12-13T20:22:24+00:00 paso 6 f23_fichas: código 1, 75 s
+2026-12-13T20:22:24+00:00 cadena detenida: el error se documenta (PREREGISTRO_F28.md §9) antes de cualquier corrección técnica

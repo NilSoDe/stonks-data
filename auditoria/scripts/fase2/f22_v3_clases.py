@@ -44,8 +44,8 @@ def leer(p):
 
 def main():
     res_cl = {r["id_linea"]: r for r in leer(F22 / "precios" / "clases_resueltas.csv.gz")}
-    F = FormulariosSEC()
-    lineas = N.construir_lineas(F, aceptaciones_edgar())
+    F = FormulariosSEC(PER.SOL["formularios"])
+    lineas = N.construir_lineas(F, aceptaciones_edgar(PER.SOL["presentaciones"]))
     E.resolver(F, lineas)
     aristas = D.Vinculos(F, lineas).calcular()
     cambios = Counter()
@@ -60,7 +60,7 @@ def main():
             l["categoria_F21"] = l["categoria"]
             l["categoria"] = nueva
     C = D.Constructor(F, lineas)
-    fichas_c, _ = C.fichas(D.grupos(lineas, aristas, D.incluida_principal, D.ARISTAS_V3))
+    fichas_c, _ = C.fichas(D.grupos(lineas, aristas, D.incluida_principal, D.ARISTAS_V3), PER.PRIMER_MAIL, PER.ULTIMO_MAIL)
     base = {}
     for r in leer(F21 / "fichas_por_version.csv.gz"):
         base[(r["mail"], r["ticker"])] = r

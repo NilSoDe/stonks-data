@@ -135,9 +135,40 @@ def test_solicitudes_preparadas_validas_y_fuera_del_disparador():
     ids = sorted(p.stem for p in prep.glob("*.json"))
     assert ids == ["S0007", "S0008", "S0009", "X0003"]
     for i in ("S0007", "S0008"):
-        sol = SOL.comprobar_contenido(f"auditoria/solicitudes/{i}.json", (prep / f"{i}.json").read_text())[0]
-        assert sol["parametros"]["desde"] == "2017-09-01" and sol["parametros"]["hasta"] == "2021-09-30"
+        sol = json.loads((prep / f"{i}.json").read_text())
+        assert sol["parametros"] == {"origen": "S0001", "desde": "2017-09-01", "hasta": "2021-09-30"}
     s9 = json.loads((prep / "S0009.json").read_text())
     assert s9["parametros"] == {"origen": "S0001", "identidad": "S0007", "desde": "2017-09-01", "hasta": "2021-09-30"}
-    assert EX.comprobar_contenido("auditoria/solicitudes_externas/X0003.json", (prep / "X0003.json").read_text())["tarea"] == "ecb_pre_estr"
+    for i, carpeta in (("S0007", "solicitudes"), ("S0008", "solicitudes"), ("S0009", "solicitudes"), ("X0003", "solicitudes_externas")):
+        enviada = A / carpeta / f"{i}.json"
+        if enviada.exists():  # tras la autorización: la solicitud enviada es exactamente la preparada
+            assert enviada.read_bytes() == (prep / f"{i}.json").read_bytes(), i
+        elif i == "X0003":
+            assert EX.comprobar_contenido("auditoria/solicitudes_externas/X0003.json", (prep / "X0003.json").read_text())["tarea"] == "ecb_pre_estr"
+        elif i != "S0009":
+            SOL.comprobar_contenido(f"auditoria/solicitudes/{i}.json", (prep / f"{i}.json").read_text())
     assert "ecb_pre_estr" in EX.TAREAS and EX.URL_PRE_ESTR.startswith("https://data-api.ecb.europa.eu/")
+
+
+def test_cadena_no_usa_valores_por_defecto_del_periodo_de_desarrollo():
+    """Incidencia I-01 de F2.8: ninguna llamada de la cadena F2.1-F2.3 puede depender de los valores por defecto de
+    desarrollo (ventana de mails de reglas_originales, aceptaciones de S0002)."""
+    import ast
+    nombres = ["f21_dedup", "f22_identidad", "f22_precios", "f22_v3_clases", "f22_supervivencia", "f23_fichas",
+               "f23_senales", "f23_eventos", "f23_supervivencia"]
+    malas = []
+    for n in nombres:
+        arbol = ast.parse((F2 / f"{n}.py").read_text())
+        for nodo in ast.walk(arbol):
+            if not isinstance(nodo, ast.Call):
+                continue
+            f = nodo.func
+            nom = f.attr if isinstance(f, ast.Attribute) else getattr(f, "id", "")
+            n_args = len(nodo.args) + len(nodo.keywords)
+            if nom == "aceptaciones_edgar" and n_args == 0:
+                malas.append((n, nom, nodo.lineno))
+            if nom in ("fichas", "fichas_originales", "dias_mail") and n_args < 3 and nom != "dias_mail":
+                malas.append((n, nom, nodo.lineno))
+            if nom == "dias_mail" and n_args < 2:
+                malas.append((n, nom, nodo.lineno))
+    assert not malas, malas

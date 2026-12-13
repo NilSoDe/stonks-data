@@ -1,0 +1,6 @@
+    main()
+    ~~~~^^
+  File "/home/user/stonks-data/auditoria/scripts/fase2/f23_fichas.py", line 141, in main
+    assert v3c_ref == v3c_new and (len(v3c_new) == 12233 or not COMPARA), (len(v3c_ref ^ v3c_new))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 22509
