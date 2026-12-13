@@ -1,0 +1,56 @@
+{
+ "ficheros_congelados": 63,
+ "no_abierto": {
+  "salidas_selladas_inexistentes": true,
+  "datos_sellados_inexistentes": {
+   "S0006": true,
+   "S0007": true,
+   "S0008": true,
+   "S0009": true,
+   "X0003": true
+  },
+  "solicitudes_selladas_no_enviadas": {
+   "S0006": true,
+   "S0007": true,
+   "S0008": true,
+   "S0009": true,
+   "X0003": true
+  },
+  "primera_fecha_en_salidas_de_resultados": {
+   "auditoria/fase2/f23/senales/senales_reconstruido_v3c.csv.gz": "2021-10-01",
+   "auditoria/fase2/f23/fichas/fichas_v3c_motor.csv.gz": "2021-10-01",
+   "auditoria/fase2/f26/patrimonio_eur_diario.csv": "2021-10-01",
+   "auditoria/fase2/f28/reproduccion_desarrollo/patrimonio_eur_diario.csv": "2021-10-01"
+  },
+  "ninguna_salida_de_resultados_en_el_periodo_sellado": true,
+  "commits_con_datos_o_salidas_selladas": 0
+ },
+ "efecto_minimo_detectable": {
+  "sesiones_desarrollo": 1254,
+  "sesiones_selladas_supuestas": 1008,
+  "bloque_21": {
+   "error_tipico_c1_menos_c2_eur": 3099.84,
+   "efecto_minimo_detectable_eur": 8684.47,
+   "error_tipico_diferencia_rentabilidad_anual_log": 0.057,
+   "efecto_minimo_detectable_rentabilidad_anual_log": 0.1598
+  },
+  "bloque_63": {
+   "error_tipico_c1_menos_c2_eur": 3306.64,
+   "efecto_minimo_detectable_eur": 9263.83,
+   "error_tipico_diferencia_rentabilidad_anual_log": 0.0594,
+   "efecto_minimo_detectable_rentabilidad_anual_log": 0.1663
+  },
+  "volatilidad_anual_de_la_diferencia_diaria": 0.1375
+ },
+ "referencias_desarrollo_reproducidas": {
+  "categoria": "Sin ventaja demostrada",
+  "motivo": "el intervalo del 95 % de C1 - C2 incluye el cero",
+  "regla": "PREREGISTRO_F28.md §6",
+  "metrica_principal_c1_menos_c2_eur": -5277.41,
+  "ic95_bloque_21_eur": [
+   -12087.77,
+   3169.91
+  ],
+  "supervivencia_B_mediana_menos_c2_eur": -8920.154999999999
+ }
+}

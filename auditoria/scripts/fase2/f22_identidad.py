@@ -31,8 +31,12 @@ sys.path.insert(0, str(REPO / "auditoria"))
 from motor.deduplicacion import mail_de  # noqa: E402
 
 D1 = REPO / "auditoria" / "datos_fase1"
-F21 = REPO / "auditoria" / "fase2" / "f21"
-OUT = REPO / "auditoria" / "fase2" / "f22" / "identidad"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F21 = PER.salida("f21")
+OUT = PER.salida("f22", "identidad")
+S_PRES, S_EV = PER.SOL["presentaciones"], PER.SOL["eventos"]
 NO_SIMBOLO = {"", "NONE", "N/A", "NA/", "-", "--", "N.A.", "NOT APPLICABLE", "NULL"}
 MIN_FORMS = 3          # un símbolo declarado en menos formularios, sin otra evidencia, es "declaración aislada"
 SOLAPE_SIMULTANEO = 90  # días de solape entre dos símbolos confirmados de un CIK para tratarlos como simultáneos
@@ -141,19 +145,19 @@ def main():
                 x["formas"][s] += 1
     # 2. datos actuales de la SEC
     actual_por_cik, actual_por_sim, bolsa_actual = defaultdict(set), {}, {}
-    ct = json.loads((D1 / "S0002" / "edgar" / "company_tickers.json").read_text())
+    ct = json.loads((D1 / S_PRES / "edgar" / "company_tickers.json").read_text())
     for v in ct.values():
         actual_por_cik[int(v["cik_str"])].add(norm(v["ticker"]))
         actual_por_sim[norm(v["ticker"])] = int(v["cik_str"])
-    cte = json.loads((D1 / "S0002" / "edgar" / "company_tickers_exchange.json").read_text())
+    cte = json.loads((D1 / S_PRES / "edgar" / "company_tickers_exchange.json").read_text())
     i_c, i_t, i_e = (cte["fields"].index(x) for x in ("cik", "ticker", "exchange"))
     for fila in cte["data"]:
         bolsa_actual[(int(fila[i_c]), norm(fila[i_t]))] = fila[i_e] or ""
         actual_por_cik[int(fila[i_c])].add(norm(fila[i_t]))
         actual_por_sim.setdefault(norm(fila[i_t]), int(fila[i_c]))
     nombre_actual = {}
-    fuentes_ent = [D1 / "S0002" / "edgar" / "entidades.csv.gz"]
-    s5 = D1 / "S0005" / "edgar_eventos"
+    fuentes_ent = [D1 / S_PRES / "edgar" / "entidades.csv.gz"]
+    s5 = D1 / S_EV / "edgar_eventos"
     if (s5 / "entidades.csv.gz").exists():
         fuentes_ent.append(s5 / "entidades.csv.gz")
     for p in fuentes_ent:
@@ -166,7 +170,7 @@ def main():
     # 3. nombres anteriores
     nombres = []
     vistos = set()
-    fuentes_nom = [D1 / "S0002" / "edgar" / "nombres_anteriores.csv.gz"]
+    fuentes_nom = [D1 / S_PRES / "edgar" / "nombres_anteriores.csv.gz"]
     if (s5 / "nombres_anteriores.csv.gz").exists():
         fuentes_nom.append(s5 / "nombres_anteriores.csv.gz")
     for p in fuentes_nom:
@@ -185,12 +189,12 @@ def main():
     # 4. eventos corporativos (S0002: bajas; S0005: el resto)
     eventos = []
     vistos = set()
-    fuentes_ev = [(D1 / "S0002" / "edgar" / "presentaciones.csv.gz", "S0002")]
+    fuentes_ev = [(D1 / S_PRES / "edgar" / "presentaciones.csv.gz", S_PRES)]
     if (s5 / "eventos.csv.gz").exists():
-        fuentes_ev.append((s5 / "eventos.csv.gz", "S0005"))
+        fuentes_ev.append((s5 / "eventos.csv.gz", S_EV))
     for p, origen in fuentes_ev:
         for r in leer(p):
-            if origen == "S0002" and r["form"] not in BAJAS:
+            if origen == S_PRES and r["form"] not in BAJAS:
                 continue
             k = (int(r["cik"]), r["accessionNumber"])
             if k in vistos:
@@ -268,8 +272,9 @@ def main():
         xs = sorted(xs, key=lambda x: x["vigencia_desde"])
         for i, x in enumerate(xs):
             otros = [y for y in xs if y["cik"] != x["cik"]]
-            solape = any(x["vigencia_desde"] <= (y["vigencia_hasta"] or date(2026, 12, 12)) and
-                         y["vigencia_desde"] <= (x["vigencia_hasta"] or date(2026, 12, 12)) for y in otros)
+            hoy = PER.fecha("fecha_identidad")
+            solape = any(x["vigencia_desde"] <= (y["vigencia_hasta"] or hoy) and
+                         y["vigencia_desde"] <= (x["vigencia_hasta"] or hoy) for y in otros)
             reut.append({"simbolo": s, "orden": i + 1, "cik": x["cik"], "nombre_del_periodo": x["nombre_legal_del_periodo"],
                          "vigencia_desde": x["vigencia_desde"], "vigencia_hasta": x["vigencia_hasta"],
                          "formularios": x["formularios"], "dueno_actual": actual_por_sim.get(s, ""),
@@ -335,7 +340,7 @@ def main():
         "simbolos_reutilizados": len({x["simbolo"] for x in reut}),
         "simbolos_reutilizados_con_solape": len({x["simbolo"] for x in reut if x["periodos_solapados"]}),
         "eventos": len(eventos), "eventos_por_tipo": dict(Counter(e["tipo"] for e in eventos).most_common()),
-        "eventos_S0005_incluidos": (s5 / "eventos.csv.gz").exists(),
+        f"eventos_{S_EV}_incluidos": (s5 / "eventos.csv.gz").exists(),
         "fichas": len(filas_f), "fichas_sin_cik": sum(1 for x in filas_f if x["cik"] == ""),
         "fichas_con_varios_cik": sum(1 for x in filas_f if ";" in x["ciks_posibles"]),
         "fichas_simbolo_no_confirmado": sum(1 for x in filas_f if not x["simbolo_confirmado_para_el_cik"]),

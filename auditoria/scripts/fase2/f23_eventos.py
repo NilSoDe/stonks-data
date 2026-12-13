@@ -32,8 +32,11 @@ REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / "auditoria"))
 from motor.precios import AlmacenF22  # noqa: E402
 
-F22 = REPO / "auditoria" / "fase2" / "f22"
-F23 = REPO / "auditoria" / "fase2" / "f23"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F22 = PER.salida("f22")
+F23 = PER.salida("f23")
 OUT = F23 / "eventos"
 DATOS = REPO / "auditoria" / "datos_fase1"
 SESIONES_TENENCIA = 21
@@ -102,7 +105,7 @@ def main(priv22, priv23):
     senales = [r for r in leer(Path(priv23) / "senales_reconstruido_v3c_completo.csv.gz")
                if r["senal_principal"] == "True" or r["senal_con_analistas"] == "True"]
     estado = {(r["mail"], r["ticker"]): r for r in leer(F22 / "precios" / "fichas_estado_precios.csv.gz")}
-    e0001 = leer(REPO / "auditoria" / "runs" / "E0001_original" / "operaciones.csv")
+    e0001 = leer(REPO / "auditoria" / "runs" / "E0001_original" / "operaciones.csv") if PER.P["compara_con_original"] else []
     saltos = defaultdict(list)
     for r in leer(F22 / "precios" / "saltos_sin_split.csv.gz"):
         saltos[r["simbolo_yahoo"]].append((r["fecha"], float(r["razon_cierre"])))
@@ -113,7 +116,7 @@ def main(priv22, priv23):
             eventos[int(r["cik"])].append((r["fecha"], r["tipo"]))
     ciks = {int(r["cik"]) for r in senales if r["cik"]} | {int(estado[(r["mail"], r["ticker"])]["cik"])
                                                            for r in e0001 if estado.get((r["mail"], r["ticker"]), {}).get("cik", "").isdigit()}
-    acc = acciones_xbrl(DATOS / "S0003" / "xbrl" / "hechos.csv.gz", ciks)
+    acc = acciones_xbrl(PER.datos("xbrl") / "xbrl" / "hechos.csv.gz", ciks)
     spy = almacen("SPY")
 
     def revisar(origen, mail, ticker, cik, sym, from_high, es_senal, entrada=None, salida=None):

@@ -30,11 +30,17 @@ DATOS = REPO / "auditoria" / "datos_externos"
 RE_RUTA = re.compile(r"auditoria/solicitudes_externas/(X\d{4})\.json")
 RE_SHA = re.compile(r"[0-9a-f]{40}")
 HOSTS = {"data-api.ecb.europa.eu", "www.ecb.europa.eu"}
-TAREAS = {"ecb_eurusd": {}, "ecb_estr": {}}
+TAREAS = {"ecb_eurusd": {}, "ecb_estr": {}, "ecb_pre_estr": {}}
 
 URL_API = "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata"
 URL_HIST = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
 URL_ESTR = "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata"
+# pre-€STR (15/03/2017 - 30/09/2019): tipo medio recortado ponderado por volumen del MMSR, metodología del €STR
+CLAVE_PRE_ESTR = "MMSR/B.U2._X._Z.S12._Z.U.BO.WT.D76.MA._Z._Z.EUR._Z"
+URL_PRE_ESTR = "https://data-api.ecb.europa.eu/service/data/" + CLAVE_PRE_ESTR + "?format=csvdata"
+# facilidad de depósito del BCE: respaldo declarado en el preregistro de F2.8 si el pre-€STR no llegara
+CLAVE_DFR = "FM/D.U2.EUR.4F.KR.DFR.LEV"
+URL_DFR = "https://data-api.ecb.europa.eu/service/data/" + CLAVE_DFR + "?format=csvdata"
 
 
 class SolicitudInvalida(Exception):
@@ -172,12 +178,37 @@ def ecb_estr(salida):
     return res
 
 
+def ecb_pre_estr(salida):
+    """Pre-€STR del BCE (MMSR, 15/03/2017 - 30/09/2019) para el tipo libre de riesgo del periodo sellado de F2.8, más el
+    tipo de la facilidad de depósito como respaldo. En bruto y en tablas derivadas con las columnas de estr_bce.csv."""
+    res = {"ficheros": {}}
+    for nombre, url, clave, tabla in (("pre_estr", URL_PRE_ESTR, CLAVE_PRE_ESTR, "pre_estr_bce.csv"),
+                                      ("dfr", URL_DFR, CLAVE_DFR, "dfr_bce.csv")):
+        st, api, cab = get(url)
+        bruto = "ecb_api_" + clave.replace("/", "_") + ".csv"
+        (salida / bruto).write_bytes(api)
+        res["ficheros"][bruto] = {"url": url, "estado": st, "bytes": len(api), "sha256": hashlib.sha256(api).hexdigest(),
+                                  "last_modified": cab.get("Last-Modified", "")}
+        filas = {}
+        if st == 200 and api:
+            for r in csv.DictReader(io.StringIO(api.decode("utf-8"))):
+                if r.get("OBS_VALUE"):
+                    filas[r["TIME_PERIOD"]] = (r["OBS_VALUE"], r.get("OBS_STATUS", ""))
+        with open(salida / tabla, "w", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(["fecha_referencia", "estr_pct_anual", "estado_obs", "serie"])
+            for d in sorted(filas):
+                w.writerow([d, filas[d][0], filas[d][1], clave])
+        res[nombre] = {"observaciones": len(filas), "primera": min(filas) if filas else "", "ultima": max(filas) if filas else ""}
+    return res
+
+
 def ejecutar(ruta):
     sol = comprobar_contenido(ruta, (REPO / ruta).read_text())
     salida = DATOS / sol["id"]
     salida.mkdir(parents=True)
     t0 = datetime.now(timezone.utc)
-    resumen = {"ecb_eurusd": ecb_eurusd, "ecb_estr": ecb_estr}[sol["tarea"]](salida)
+    resumen = {"ecb_eurusd": ecb_eurusd, "ecb_estr": ecb_estr, "ecb_pre_estr": ecb_pre_estr}[sol["tarea"]](salida)
     resumen.update({"id": sol["id"], "tarea": sol["tarea"], "parametros": sol["parametros"],
                     "inicio_utc": t0.isoformat(timespec="seconds"),
                     "fin_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")})

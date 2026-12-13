@@ -36,12 +36,16 @@ from motor.mercado import FiltroIWM  # noqa: E402
 from motor.precios import AlmacenF22  # noqa: E402
 from motor.xbrl import XBRL  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
 ORIG = REPO / "backtest" / "out"
-F21 = REPO / "auditoria" / "fase2" / "f21"
-F22 = REPO / "auditoria" / "fase2" / "f22"
-F23 = REPO / "auditoria" / "fase2" / "f23"
+F21 = PER.salida("f21")
+F22 = PER.salida("f22")
+F23 = PER.salida("f23")
 OUT = F23 / "senales"
 DATOS = REPO / "auditoria" / "datos_fase1"
+COMPARA = PER.P["compara_con_original"]   # sin original (prices.pkl, puntuadas) fuera del periodo de desarrollo
 
 PASOS = [
     ("P1", "Stonks Original", dict(S.CONFIG_ORIGINAL), "v1", "con"),
@@ -126,9 +130,13 @@ def main(carpeta_series, privado):
     v3c = [r for r in leer(F23 / "fichas" / "fichas_v3c_motor.csv.gz") if r["pasa"] == "True"]
     fichas = {"v1": [ficha_entrada(r, estado) for r in v1], "v3c": [ficha_entrada(r, estado) for r in v3c]}
     ciks = {f["cik"] for fs in fichas.values() for f in fs if f["cik"]}
-    ctx = {"pkl": pickle.loads((ORIG / "prices.pkl").read_bytes()), "meta": json.loads((ORIG / "meta.json").read_text()),
+    ctx = {"pkl": pickle.loads((ORIG / "prices.pkl").read_bytes()) if COMPARA else {},
+           "meta": json.loads((ORIG / "meta.json").read_text()) if COMPARA else {},
            "estado_f22": estado, "serie_f22": AlmacenF22(carpeta_series / "series", F22 / "precios" / "registro_splits.csv.gz"),
-           "xbrl": XBRL(DATOS / "S0003" / "xbrl" / "hechos.csv.gz", DATOS / "S0002" / "edgar" / "presentaciones.csv.gz", ciks)}
+           "xbrl": XBRL(PER.datos("xbrl") / "xbrl" / "hechos.csv.gz", PER.datos("presentaciones") / "edgar" / "presentaciones.csv.gz",
+                        ciks)}
+    if not COMPARA:
+        return principal(fichas, estado, ctx, privado)
 
     # 1. modo original frente a puntuadas.json
     punt = {(o["mail_date"], o["ticker"]): o for o in json.loads((ORIG / "puntuadas.json").read_text())}
@@ -215,6 +223,27 @@ def main(carpeta_series, privado):
         f["explicacion"].split(" | ")[0] for f in puente if f["senal_original"] and not f["senal_reconstruido_principal"]).most_common())
 
     # 3. señales de Stonks Reconstruido con trazabilidad
+    filas, campos, filtro = trazabilidad(fichas, por_paso, ctx, privado)
+    res["reconstruido"] = resumen_reconstruido(filas, por_paso, filtro)
+    # 4. el modo original del filtro IWM frente al original (prices.pkl)
+    res["modo_original_filtro"] = filtro_original_vs_pkl(ctx["pkl"], filtro)
+    (OUT / "resumen_senales.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str) + "\n")
+    print(json.dumps({k: v for k, v in res.items() if k != "puente"}, indent=1, ensure_ascii=False, default=str))
+    for r in resumen_puente:
+        print(r)
+
+
+def principal(fichas, estado, ctx, privado):
+    """Periodo sin original: solo Stonks Reconstruido (P6/P7 de desarrollo), con la misma configuración y trazabilidad."""
+    cfg = dict(S.CONFIG_RECONSTRUIDO)
+    por_paso = {"P6": {(f["mail"], f["ticker"]): S.evaluar(f, cfg, ctx) for f in fichas["v3c"]}}
+    filas, campos, filtro = trazabilidad(fichas, por_paso, ctx, privado)
+    res = {"periodo": PER.NOMBRE, "reconstruido": resumen_reconstruido(filas, por_paso, filtro)}
+    (OUT / "resumen_senales.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str) + "\n")
+    print(json.dumps(res, indent=1, ensure_ascii=False, default=str))
+
+
+def trazabilidad(fichas, por_paso, ctx, privado):
     spy = ctx["serie_f22"]("SPY")
     iwm = ctx["serie_f22"]("IWM")
     filtro = FiltroIWM(iwm.fechas, iwm.close_tr)
@@ -253,7 +282,11 @@ def main(carpeta_series, privado):
     privado.mkdir(parents=True, exist_ok=True)
     escribir_en(privado / "senales_reconstruido_v3c_completo.csv.gz", filas, campos)
     escribir("senales_reconstruido_v3c.csv.gz", filas, [c for c in campos if c not in METRICAS_PRIVADAS])
-    res["reconstruido"] = {
+    return filas, campos, filtro
+
+
+def resumen_reconstruido(filas, por_paso, filtro):
+    return {
         "fichas": len(filas),
         "por_estado": dict(sorted(Counter(clase_estado(o) for o in por_paso["P6"].values()).items())),
         "senales_principal_sin_analistas": sum(1 for f in filas if f["senal_principal"]),
@@ -261,15 +294,13 @@ def main(carpeta_series, privado):
         "estado_senal_principal": dict(sorted(Counter(f["estado_senal_principal"] for f in filas if f["senal_principal"]).items())),
         "estado_senal_con_analistas": dict(sorted(Counter(f["estado_senal_con_analistas"] for f in filas if f["senal_con_analistas"]).items())),
         "alertas": dict(sorted(Counter(a for f in filas for a in f["alertas"]).items())),
-        "cambios_filtro_iwm_oct2021_sep2026": {"tres_cierres": filtro.cambios("2021-10-01", "2026-09-30"),
-                                                "sin_confirmacion": filtro.cambios("2021-10-01", "2026-09-30", "sin")},
+        CLAVE_CAMBIOS: {"tres_cierres": filtro.cambios(PER.CAL_INI, PER.CAL_FIN),
+                         "sin_confirmacion": filtro.cambios(PER.CAL_INI, PER.CAL_FIN, "sin")},
     }
-    # 4. el modo original del filtro IWM frente al original (prices.pkl)
-    res["modo_original_filtro"] = filtro_original_vs_pkl(ctx["pkl"], filtro)
-    (OUT / "resumen_senales.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str) + "\n")
-    print(json.dumps({k: v for k, v in res.items() if k != "puente"}, indent=1, ensure_ascii=False, default=str))
-    for r in resumen_puente:
-        print(r)
+
+
+CLAVE_CAMBIOS = ("cambios_filtro_iwm_oct2021_sep2026" if PER.ES_DESARROLLO
+                 else f"cambios_filtro_iwm_{PER.CAL_INI}_{PER.CAL_FIN}")
 
 
 def estado_senal(es, o, filtro, cotiza, analistas=False):

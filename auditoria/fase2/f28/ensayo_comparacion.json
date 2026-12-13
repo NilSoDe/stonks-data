@@ -1,0 +1,20 @@
+{
+ "descripcion": "Ensayo de la cadena completa (f28_cadena.py, AUDITORIA_PERIODO=ensayo) con fechas y datos de desarrollo por el camino de código del periodo sellado; salidas fuera del repositorio.",
+ "f28_prueba": {
+  "C1_eur": 12595.48,
+  "C2_eur": 17872.89,
+  "C1_menos_C2_eur": -5277.41,
+  "ic95_bloque_21_eur": [
+   -12087.77,
+   3169.91
+  ],
+  "contraste_A_eur": 1353.71,
+  "contraste_B_eur": 1369.54,
+  "identico_a_desarrollo": true
+ },
+ "salidas_F21_F23_comparadas": 54,
+ "ficheros_con_diferencias": 19,
+ "diferencias": "Solo columnas y filas de comparación con el sistema original (estado_original, operada_en_E0001, filas E0001 de la revisión de saltos, recuentos de reproducción del original), las del filtro de analistas (sin meta.json del original no hay objetivos de analistas: A1 no existe fuera del periodo de desarrollo y está excluida de F2.8) y claves de resumen con el periodo. Todas las columnas de las señales principales (estado, motivos, alertas, día de entrada, filtro IWM, señal principal) son idénticas fila a fila.",
+ "no_generadas_en_ensayo": "derivados (S0006 no se pide), E0001, reconciliación con el original y puente: solo existen con original",
+ "repeticion_desarrollo_F22_F23": "f22_identidad a f23_supervivencia en modo desarrollo: salidas públicas y privadas idénticas byte a byte a las publicadas"
+}

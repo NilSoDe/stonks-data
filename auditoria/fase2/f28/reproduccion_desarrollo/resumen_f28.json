@@ -1,0 +1,1310 @@
+{
+ "periodo": {
+  "nombre": "desarrollo",
+  "primer_mail": "2021-10-01",
+  "ultimo_mail": "2026-09-30",
+  "aportacion": "2021-09-30",
+  "primera_sesion": "2021-10-01",
+  "ultima_sesion": "2026-09-30",
+  "sesiones": 1254,
+  "anios": 4.999315537303217
+ },
+ "tipo_libre_de_riesgo": {
+  "fuente": "X0002 €STR del BCE (EST.B.EU000A2X2A25.WT)",
+  "convencion": "act/360, días naturales entre sesiones",
+  "devengo_acumulado": 0.11130992660802153
+ },
+ "veredicto": {
+  "categoria": "Sin ventaja demostrada",
+  "motivo": "el intervalo del 95 % de C1 - C2 incluye el cero",
+  "regla": "PREREGISTRO_F28.md §6",
+  "metrica_principal_c1_menos_c2_eur": -5277.41,
+  "ic95_bloque_21_eur": [
+   -12087.77,
+   3169.91
+  ],
+  "supervivencia_B_mediana_menos_c2_eur": -8920.154999999999
+ },
+ "calidad_datos": {
+  "fichas_v3c": 12233,
+  "fichas_sin_serie_verificada": 1698,
+  "parte_sin_serie": 0.13880487206735878,
+  "por_estado": {
+   "descartada: INSUFFICIENT_LIQUIDITY": 806,
+   "descartada: MARKET_CAP_BELOW_THRESHOLD": 555,
+   "descartada: PRICE_TOO_FAR_ABOVE_INSIDER": 72,
+   "descartada: SHORT_HISTORY": 289,
+   "ok": 8813,
+   "pendiente: INVALID_ISSUER_IDENTITY": 263,
+   "pendiente: MISSING_HISTORICAL_PRICE": 1232,
+   "pendiente: TRUNCATED_PRICE_SERIES": 203
+  },
+  "operaciones_c1": 1101,
+  "conciliacion_c1_ok": true,
+  "conciliacion_c2_ok": true,
+  "datos_suficientes": true,
+  "incumplidos": []
+ },
+ "C1": {
+  "resumen": {
+   "senales_entrada": 3495,
+   "senales_al_simulador": 3495,
+   "operaciones": 1101,
+   "abiertas_al_final": 48,
+   "salidas_por_motivo": {
+    "OPEN_AT_END": 48,
+    "TIME_EXIT_21": 1053
+   },
+   "no_ejecutadas_por_motivo": {
+    "ALREADY_HELD": 439,
+    "BELOW_ONE_SHARE": 19,
+    "INSUFFICIENT_CASH": 235,
+    "MARKET_FILTER_OFF": 1701
+   },
+   "patrimonio_final_usd": 14302.17,
+   "efectivo_final_usd": 672.06,
+   "posiciones_final_usd": 12672.78,
+   "reserva_final_usd": 832.39,
+   "dividendos_pendientes_final_usd": 124.94,
+   "comisiones_totales_usd": 914.38,
+   "comisiones_reserva_usd": 455.59,
+   "dividendos_cobrados_usd": 232.71,
+   "rendimiento_reserva_continua_usd": 0.0,
+   "efectivo_por_fracciones_usd": 11.3,
+   "resultado_operaciones_usd": -1036.35,
+   "comisiones_operaciones_usd": 458.79,
+   "max_posiciones_simultaneas": 55,
+   "efectivo_medio_usd": 380.56,
+   "reserva_media_usd": 6392.28,
+   "posiciones_medias_usd": 3847.34,
+   "patrimonio_minimo_usd": 8192.04,
+   "fecha_patrimonio_minimo": "2023-10-13",
+   "resultado_reserva_y_efectivo_usd": 3788.47,
+   "ordenes_compra_acciones": 1101,
+   "ordenes_venta_acciones": 1053,
+   "ordenes_compra_reserva": 216,
+   "ordenes_venta_reserva": 207,
+   "ordenes_totales": 2577,
+   "comisiones_acciones_usd": 458.79,
+   "retenciones_cobradas_usd": 34.89,
+   "retenciones_devengadas_operaciones_usd": 56.93,
+   "coste_hipotetico_liquidacion_final_posiciones_usd": 12.67,
+   "coste_hipotetico_liquidacion_final_reserva_usd": 0.83,
+   "conciliacion_usd": {
+    "sesiones": 1254,
+    "movimientos_de_efectivo": 5353,
+    "movimientos_por_tipo": {
+     "comisión": 2577,
+     "compra": 1101,
+     "compra reserva": 216,
+     "dividendo": 98,
+     "efectivo por fracción": 3,
+     "retención": 98,
+     "venta": 1053,
+     "venta reserva": 207
+    },
+    "sesiones_con_efectivo_distinto_del_diario": 0,
+    "primeras": [],
+    "sesiones_con_patrimonio_distinto_de_componentes": 0,
+    "primeras_componentes": [],
+    "sesiones_con_posiciones_distintas_de_la_revaloracion": 0,
+    "primeras_reval": [],
+    "operaciones_con_movimientos_distintos_de_su_resultado": 0,
+    "primeras_op": [],
+    "efectivo_negativo": 0
+   },
+   "conciliacion_eur": {
+    "sesiones": 1254,
+    "sesiones_con_componentes_distintos_del_patrimonio_eur": 0,
+    "sesiones_donde_aportacion_mas_resultados_mas_tipo_no_da_el_patrimonio_eur": 0,
+    "desviacion_maxima_efecto_tipo_frente_al_teorico_eur": 0.0272,
+    "sesiones_con_desviacion_mayor_que_la_cota_de_redondeo": 0,
+    "sesiones_con_tipo_heredado": 12,
+    "efecto_tipo_cambio_acumulado_eur": 462.83,
+    "resultado_en_usd_pasado_a_eur_acumulado": 2157.65
+   }
+  },
+  "metricas": {
+   "patrimonio_final": 12595.48,
+   "rentabilidad_acumulada": 0.2595479999999999,
+   "cagr": 0.0472387138265018,
+   "anios": 4.999315537303217,
+   "volatilidad_anual": 0.17302006625928174,
+   "sharpe_estr": 0.23184249175567317,
+   "sharpe_sin_ajuste": 0.354448180368879,
+   "sortino_estr": 0.32972125047746625,
+   "sortino_sin_ajuste": 0.5069943407649822,
+   "calmar": 0.15139822035564793,
+   "rentabilidad_estr_acumulada": 0.11130992660802153,
+   "mejor_sesion": 0.057072372247259695,
+   "peor_sesion": -0.0475455678303045,
+   "asimetria": 0.053010377956980305,
+   "curtosis": 5.421766294793166,
+   "maxima_caida": -0.31201630848456374,
+   "fecha_pico": "2022-07-14",
+   "fecha_minimo": "2023-11-29",
+   "fecha_recuperacion": "2025-11-25",
+   "sesiones_pico_a_minimo": 347,
+   "sesiones_pico_a_recuperacion": 846,
+   "sesiones_bajo_maximo_mas_largo": 845,
+   "inicio_periodo_bajo_maximo_mas_largo": "2022-07-15",
+   "fin_periodo_bajo_maximo_mas_largo": "2025-11-24",
+   "periodo_mas_largo_sin_recuperar_al_final": false,
+   "caida_al_final": -0.059020581973030506,
+   "exposicion_media": 0.34149631338900166,
+   "exposicion_maxima": 0.99978808780492,
+   "meses": 60,
+   "meses_positivos": 33,
+   "mejor_mes": 0.18263247347789147,
+   "peor_mes": -0.09127105388844747,
+   "exposicion_reserva_media": 0.6231641320473043,
+   "exposicion_renta_variable_media": 0.6432015560820566,
+   "efectivo_medio_sobre_patrimonio": 0.034753543659330116,
+   "patrimonio_final_eur": 12595.48,
+   "patrimonio_liquidable_final": 12552.13,
+   "capital_medio_en_acciones_usd": 3847.3443460925046,
+   "capital_medio_en_reserva_usd": 6392.2798564593295,
+   "coste_conversion_inicial_eur": 25.0,
+   "tipo_final": 1.1355,
+   "comisiones_usd": 914.3799999999994,
+   "retenciones_usd": 34.88999999999999,
+   "dividendos_cobrados_brutos_usd": 232.70999999999998
+  },
+  "conversion": {
+   "fecha": "2021-10-01",
+   "tipo": "EUR->USD",
+   "eur": 10000.0,
+   "coste_eur": 25.0,
+   "eur_convertidos": 9975.0,
+   "usd_por_eur": 1.1579,
+   "fecha_tipo": "2021-09-30",
+   "usd": 11550.05
+  }
+ },
+ "C2": {
+  "resumen": {
+   "senales_entrada": 0,
+   "senales_al_simulador": 0,
+   "operaciones": 0,
+   "abiertas_al_final": 0,
+   "salidas_por_motivo": {},
+   "no_ejecutadas_por_motivo": {},
+   "patrimonio_final_usd": 20294.66,
+   "efectivo_final_usd": 317.3,
+   "posiciones_final_usd": 0.0,
+   "reserva_final_usd": 19977.36,
+   "dividendos_pendientes_final_usd": 0.0,
+   "comisiones_totales_usd": 311.44,
+   "comisiones_reserva_usd": 311.44,
+   "dividendos_cobrados_usd": 0.0,
+   "rendimiento_reserva_continua_usd": 0.0,
+   "efectivo_por_fracciones_usd": 0.0,
+   "resultado_operaciones_usd": 0,
+   "comisiones_operaciones_usd": 0,
+   "max_posiciones_simultaneas": 0,
+   "efectivo_medio_usd": 153.28,
+   "reserva_media_usd": 14360.43,
+   "posiciones_medias_usd": 0.0,
+   "patrimonio_minimo_usd": 11405.32,
+   "fecha_patrimonio_minimo": "2023-03-13",
+   "resultado_reserva_y_efectivo_usd": 8744.61,
+   "ordenes_compra_acciones": 0,
+   "ordenes_venta_acciones": 0,
+   "ordenes_compra_reserva": 14,
+   "ordenes_venta_reserva": 12,
+   "ordenes_totales": 26,
+   "comisiones_acciones_usd": 0.0,
+   "retenciones_cobradas_usd": 0,
+   "retenciones_devengadas_operaciones_usd": 0,
+   "coste_hipotetico_liquidacion_final_posiciones_usd": 0.0,
+   "coste_hipotetico_liquidacion_final_reserva_usd": 19.98,
+   "conciliacion_usd": {
+    "sesiones": 1254,
+    "movimientos_de_efectivo": 52,
+    "movimientos_por_tipo": {
+     "comisión": 26,
+     "compra reserva": 14,
+     "venta reserva": 12
+    },
+    "sesiones_con_efectivo_distinto_del_diario": 0,
+    "primeras": [],
+    "sesiones_con_patrimonio_distinto_de_componentes": 0,
+    "primeras_componentes": [],
+    "sesiones_con_posiciones_distintas_de_la_revaloracion": 0,
+    "primeras_reval": [],
+    "operaciones_con_movimientos_distintos_de_su_resultado": 0,
+    "primeras_op": [],
+    "efectivo_negativo": 0
+   },
+   "conciliacion_eur": {
+    "sesiones": 1254,
+    "sesiones_con_componentes_distintos_del_patrimonio_eur": 0,
+    "sesiones_donde_aportacion_mas_resultados_mas_tipo_no_da_el_patrimonio_eur": 0,
+    "desviacion_maxima_efecto_tipo_frente_al_teorico_eur": 0.0195,
+    "sesiones_con_desviacion_mayor_que_la_cota_de_redondeo": 0,
+    "sesiones_con_tipo_heredado": 12,
+    "efecto_tipo_cambio_acumulado_eur": 196.57,
+    "resultado_en_usd_pasado_a_eur_acumulado": 7701.32
+   }
+  },
+  "metricas": {
+   "patrimonio_final": 17872.89,
+   "rentabilidad_acumulada": 0.7872889999999999,
+   "cagr": 0.12317094983816923,
+   "anios": 4.999315537303217,
+   "volatilidad_anual": 0.11536820239056395,
+   "sharpe_estr": 0.8853741487017334,
+   "sharpe_sin_ajuste": 1.0694181880188653,
+   "sortino_estr": 1.2760040834668223,
+   "sortino_sin_ajuste": 1.5537158667861,
+   "calmar": 0.7925726440907136,
+   "rentabilidad_estr_acumulada": 0.11130992660802153,
+   "mejor_sesion": 0.04197085329880723,
+   "peor_sesion": -0.03443594649472115,
+   "asimetria": -0.21518672650197482,
+   "curtosis": 5.472753580556981,
+   "maxima_caida": -0.15540651163841046,
+   "fecha_pico": "2022-09-28",
+   "fecha_minimo": "2023-04-14",
+   "fecha_recuperacion": "2024-02-12",
+   "sesiones_pico_a_minimo": 136,
+   "sesiones_pico_a_recuperacion": 344,
+   "sesiones_bajo_maximo_mas_largo": 343,
+   "inicio_periodo_bajo_maximo_mas_largo": "2022-09-29",
+   "fin_periodo_bajo_maximo_mas_largo": "2024-02-09",
+   "periodo_mas_largo_sin_recuperar_al_final": false,
+   "caida_al_final": 0.0,
+   "exposicion_media": 0.0,
+   "exposicion_maxima": 0.0,
+   "meses": 60,
+   "meses_positivos": 36,
+   "mejor_mes": 0.09306324333809912,
+   "peor_mes": -0.05488086344266885,
+   "exposicion_reserva_media": 0.9899907336664149,
+   "exposicion_renta_variable_media": 0.6221349528793793,
+   "efectivo_medio_sobre_patrimonio": 0.010009266333585093,
+   "patrimonio_final_eur": 17872.89,
+   "patrimonio_liquidable_final": 17810.65,
+   "capital_medio_en_acciones_usd": 0.0,
+   "capital_medio_en_reserva_usd": 14360.426028708132,
+   "coste_conversion_inicial_eur": 25.0,
+   "tipo_final": 1.1355,
+   "comisiones_usd": 311.44000000000005,
+   "retenciones_usd": 0.0,
+   "dividendos_cobrados_brutos_usd": 0.0
+  },
+  "conversion": {
+   "fecha": "2021-10-01",
+   "tipo": "EUR->USD",
+   "eur": 10000.0,
+   "coste_eur": 25.0,
+   "eur_convertidos": 9975.0,
+   "usd_por_eur": 1.1579,
+   "fecha_tipo": "2021-09-30",
+   "usd": 11550.05
+  }
+ },
+ "incremental_C1_C2": {
+  "diferencia_final_mercado_eur": -5277.41,
+  "diferencia_final_liquidable_eur": -5258.52,
+  "ic95_bloque_21_eur": [
+   -12087.77,
+   3169.91
+  ],
+  "diferencia_maxima_eur": -21.26,
+  "fecha_diferencia_maxima": "2021-10-01",
+  "diferencia_minima_eur": -6128.17,
+  "fecha_diferencia_minima": "2024-12-18",
+  "sesiones_con_c1_por_encima": 0,
+  "sesiones": 1254,
+  "diferencia_cagr": -0.07593223601166743,
+  "diferencia_sharpe_estr": -0.6535316569460602,
+  "diferencia_maxima_caida": -0.15660979684615328,
+  "por_anio": [
+   {
+    "anio": "2021",
+    "c1": -0.028078000000000047,
+    "c2": 0.09624799999999989,
+    "diferencia": -0.12432599999999994
+   },
+   {
+    "anio": "2022",
+    "c1": -0.08470021256849825,
+    "c2": 0.002866139778590293,
+    "diferencia": -0.08756635234708854
+   },
+   {
+    "anio": "2023",
+    "c1": -0.10942895683453235,
+    "c2": 0.04351322096799137,
+    "diferencia": -0.15294217780252373
+   },
+   {
+    "anio": "2024",
+    "c1": 0.22817866032525003,
+    "c2": 0.3295543693145564,
+    "diferencia": -0.10137570898930637
+   },
+   {
+    "anio": "2025",
+    "c1": 0.14805139014641933,
+    "c2": 0.00667998861864727,
+    "diferencia": 0.14137140152777206
+   },
+   {
+    "anio": "2026",
+    "c1": 0.12753102942032157,
+    "c2": 0.16398533107650914,
+    "diferencia": -0.03645430165618757
+   }
+  ],
+  "newey_west_diferencia_rendimiento_diario": {
+   "21": {
+    "media": -0.0002462309773912909,
+    "error_tipico": 0.00019135879430654898,
+    "t": -1.2867502551089391,
+    "retardos": 21
+   },
+   "63": {
+    "media": -0.0002462309773912909,
+    "error_tipico": 0.00020177426029097036,
+    "t": -1.2203289806946205,
+    "retardos": 63
+   }
+  },
+  "bootstrap": {
+   "21": {
+    "media_bloque_sesiones": 21,
+    "replicas": 10000,
+    "semilla": 20261213,
+    "diferencia_cagr": {
+     "punto": -0.07593223601166743,
+     "media_bootstrap": -0.07481207509705007,
+     "p2_5": -0.17530307004411408,
+     "p5": -0.16021768017560428,
+     "mediana": -0.07625223974927231,
+     "p95": 0.015871033897529595,
+     "p97_5": 0.036587975267294556,
+     "prob_mayor_que_cero": 0.0864
+    },
+    "diferencia_sharpe_estr": {
+     "punto": -0.6535316569460602,
+     "media_bootstrap": -0.6621801099428776,
+     "p2_5": -1.2936283701202476,
+     "p5": -1.188890869342594,
+     "mediana": -0.6616817953609528,
+     "p95": -0.1441536533892878,
+     "p97_5": -0.045219252609076686,
+     "prob_mayor_que_cero": 0.0186
+    },
+    "diferencia_media_diaria_anualizada": {
+     "punto": -0.062050206302605306,
+     "media_bootstrap": -0.0624088718771473,
+     "p2_5": -0.16144505479135626,
+     "p5": -0.1461501964278488,
+     "mediana": -0.06225767702525695,
+     "p95": 0.02238917954847127,
+     "p97_5": 0.040164696881738,
+     "prob_mayor_que_cero": 0.1132
+    },
+    "diferencia_patrimonio_final_por_eur_inicial": {
+     "punto": -0.527740999999996,
+     "media_bootstrap": -0.49563055997715094,
+     "p2_5": -1.2087769233199526,
+     "p5": -1.0692503074336195,
+     "mediana": -0.5101344865766109,
+     "p95": 0.14019819996269745,
+     "p97_5": 0.3169914029259774,
+     "prob_mayor_que_cero": 0.0864
+    },
+    "diferencia_patrimonio_final_eur": {
+     "punto": -5277.40999999996,
+     "media_bootstrap": -4956.305599771509,
+     "p2_5": -12087.769233199526,
+     "p5": -10692.503074336195,
+     "mediana": -5101.344865766108,
+     "p95": 1401.9819996269744,
+     "p97_5": 3169.914029259774,
+     "prob_mayor_que_cero": 0.0864
+    }
+   },
+   "63": {
+    "media_bloque_sesiones": 63,
+    "replicas": 10000,
+    "semilla": 20261213,
+    "diferencia_cagr": {
+     "punto": -0.07593223601166743,
+     "media_bootstrap": -0.07487422369153517,
+     "p2_5": -0.17528578437524545,
+     "p5": -0.16149533576879455,
+     "mediana": -0.07881990890181345,
+     "p95": 0.022964379456964147,
+     "p97_5": 0.046715231272981786,
+     "prob_mayor_que_cero": 0.0985
+    },
+    "diferencia_sharpe_estr": {
+     "punto": -0.6535316569460602,
+     "media_bootstrap": -0.6721121754812436,
+     "p2_5": -1.328204791032288,
+     "p5": -1.2227494523031974,
+     "mediana": -0.678220328416402,
+     "p95": -0.10874270825058487,
+     "p97_5": 7.065044019256905e-05,
+     "prob_mayor_que_cero": 0.0251
+    },
+    "diferencia_media_diaria_anualizada": {
+     "punto": -0.062050206302605306,
+     "media_bootstrap": -0.062461914722508595,
+     "p2_5": -0.16097386129101418,
+     "p5": -0.14717673099719072,
+     "mediana": -0.06469458112482893,
+     "p95": 0.02904291898951786,
+     "p97_5": 0.04994856368547321,
+     "prob_mayor_que_cero": 0.1276
+    },
+    "diferencia_patrimonio_final_por_eur_inicial": {
+     "punto": -0.527740999999996,
+     "media_bootstrap": -0.4975058778624778,
+     "p2_5": -1.239112308103711,
+     "p5": -1.1177215245717667,
+     "mediana": -0.5216538004722249,
+     "p95": 0.1932670401925674,
+     "p97_5": 0.41521255557478515,
+     "prob_mayor_que_cero": 0.0985
+    },
+    "diferencia_patrimonio_final_eur": {
+     "punto": -5277.40999999996,
+     "media_bootstrap": -4975.058778624778,
+     "p2_5": -12391.123081037109,
+     "p5": -11177.215245717667,
+     "mediana": -5216.538004722249,
+     "p95": 1932.670401925674,
+     "p97_5": 4152.125555747852,
+     "prob_mayor_que_cero": 0.0985
+    }
+   }
+  },
+  "descomposicion_usd": {
+   "diferencia_final_usd": -5992.49,
+   "resultado_operaciones_con_senal": -1036.35,
+   "reserva_y_efectivo_de_c1_menos_de_c2": -4956.14,
+   "de_ello_comisiones_extra_de_reserva": -144.15,
+   "capital_medio_fuera_de_la_reserva_usd": 7968.15
+  }
+ },
+ "operaciones_C1": {
+  "resultado_neto_por_operacion": {
+   "n": 1101,
+   "media": -0.004156764056385571,
+   "desviacion": 0.198893377353025,
+   "p5": -0.2744876620660812,
+   "p25": -0.11504077449740524,
+   "mediana": -0.02529948536089593,
+   "p75": 0.07906262005378425,
+   "p95": 0.330687557983713,
+   "minimo": -0.5551667832983438,
+   "maximo": 1.3188998826094245,
+   "positivas": 481,
+   "tasa_acierto": 0.4368755676657584
+  },
+  "resultado_neto_por_operacion_por_anio": {
+   "2021": {
+    "n": 60,
+    "media": -0.10330113348352438,
+    "desviacion": 0.13519590191882871,
+    "p5": -0.3053001139166619,
+    "p25": -0.18647623570559782,
+    "mediana": -0.13451722050576936,
+    "p75": -0.009721761800079168,
+    "p95": 0.14967365999511512,
+    "minimo": -0.38444399432853965,
+    "maximo": 0.15486870004893172,
+    "positivas": 13,
+    "tasa_acierto": 0.21666666666666667
+   },
+   "2022": {
+    "n": 48,
+    "media": -0.11296671534029175,
+    "desviacion": 0.16420244270329812,
+    "p5": -0.3369044156660836,
+    "p25": -0.2070121296501195,
+    "mediana": -0.14315858025403327,
+    "p75": -0.03487588943654063,
+    "p95": 0.13800559234285492,
+    "minimo": -0.5551667832983438,
+    "maximo": 0.3771761133603239,
+    "positivas": 9,
+    "tasa_acierto": 0.1875
+   },
+   "2023": {
+    "n": 169,
+    "media": -0.05129233804490902,
+    "desviacion": 0.18448180231199007,
+    "p5": -0.3457494689752789,
+    "p25": -0.15704769517719158,
+    "mediana": -0.060807543520309495,
+    "p75": 0.0507523866026645,
+    "p95": 0.18703847698487733,
+    "minimo": -0.5535219079312258,
+    "maximo": 0.9531455345408838,
+    "positivas": 62,
+    "tasa_acierto": 0.3668639053254438
+   },
+   "2024": {
+    "n": 294,
+    "media": 0.012607138686729788,
+    "desviacion": 0.2101327959161725,
+    "p5": -0.22854232125140844,
+    "p25": -0.101892399828579,
+    "mediana": -0.024783073277965362,
+    "p75": 0.08686986934402773,
+    "p95": 0.36953735410742733,
+    "minimo": -0.4998643295164704,
+    "maximo": 1.1927698145025294,
+    "positivas": 122,
+    "tasa_acierto": 0.41496598639455784
+   },
+   "2025": {
+    "n": 206,
+    "media": 0.060853911249540385,
+    "desviacion": 0.21091873165104574,
+    "p5": -0.19459925197455236,
+    "p25": -0.06921850414824107,
+    "mediana": 0.028507995947802064,
+    "p75": 0.1519302204251989,
+    "p95": 0.4332555899352333,
+    "minimo": -0.49639048018257187,
+    "maximo": 1.2213409158934454,
+    "positivas": 117,
+    "tasa_acierto": 0.5679611650485437
+   },
+   "2026": {
+    "n": 324,
+    "media": -0.0016361921063250098,
+    "desviacion": 0.18374224399594324,
+    "p5": -0.2945089861328338,
+    "p25": -0.08804632715439406,
+    "mediana": -0.006587769842524165,
+    "p75": 0.06818918675173183,
+    "p95": 0.27783786399637184,
+    "minimo": -0.5405350144828761,
+    "maximo": 1.3188998826094245,
+    "positivas": 158,
+    "tasa_acierto": 0.4876543209876543
+   }
+  },
+  "resultado_neto_por_motivo_salida": {
+   "OPEN_AT_END": {
+    "n": 48,
+    "media": -0.05620407242470311,
+    "desviacion": 0.14757986401136391,
+    "p5": -0.34243693984727924,
+    "p25": -0.1266973841653981,
+    "mediana": -0.0374247545432308,
+    "p75": 0.023798719496980255,
+    "p95": 0.12350100207098494,
+    "minimo": -0.46364327337218136,
+    "maximo": 0.3991576478114838,
+    "positivas": 16,
+    "tasa_acierto": 0.3333333333333333
+   },
+   "TIME_EXIT_21": {
+    "n": 1053,
+    "media": -0.0017842371791973069,
+    "desviacion": 0.2006520413368447,
+    "p5": -0.26813166847811404,
+    "p25": -0.11383509682571369,
+    "mediana": -0.024059982094896952,
+    "p75": 0.08142608108868013,
+    "p95": 0.3334497959950959,
+    "minimo": -0.5551667832983438,
+    "maximo": 1.3188998826094245,
+    "positivas": 465,
+    "tasa_acierto": 0.4415954415954416
+   }
+  },
+  "concentracion_usd": {
+   "resultado_total": -1036.349999999995,
+   "beneficio_bruto": 15948.91,
+   "perdida_bruta": -16985.259999999995,
+   "sin_las_mejores": {
+    "1": -1429.579999999995,
+    "5": -2336.479999999995,
+    "10": -3201.159999999995,
+    "20": -4514.189999999995,
+    "50": -7150.479999999995
+   },
+   "peso_de_las_mejores_en_beneficio_bruto": {
+    "1": 0.024655603423682244,
+    "5": 0.0815184235160898,
+    "10": 0.13573404075889825,
+    "20": 0.21806129697891583,
+    "50": 0.38335723256322846
+   }
+  },
+  "rentabilidad_bruta_por_operacion": {
+   "n": 1101,
+   "media": -0.0022057706662723026,
+   "desviacion": 0.1992984278678442,
+   "p5": -0.27304696626357783,
+   "p25": -0.11328136909177755,
+   "mediana": -0.023550724637681153,
+   "p75": 0.08067226890756318,
+   "p95": 0.3333333333333335,
+   "minimo": -0.554263565891473,
+   "maximo": 1.323552123552124,
+   "positivas": 486,
+   "tasa_acierto": 0.44141689373297005
+  },
+  "exceso_bruto_frente_a_reserva": {
+   "n": 1101,
+   "media": -0.008438802025306209,
+   "desviacion": 0.19362928122887427,
+   "p5": -0.27316642880872066,
+   "p25": -0.11331937358776312,
+   "mediana": -0.023237868447025356,
+   "p75": 0.0709400296504682,
+   "p95": 0.3272993144871368,
+   "minimo": -0.5371800508580746,
+   "maximo": 1.330947561896257,
+   "positivas": 475,
+   "tasa_acierto": 0.43142597638510444
+  },
+  "exceso_bruto_media_agrupada": {
+   "n": 1101,
+   "media": -0.008438802025306209,
+   "grupos_a": 731,
+   "error_tipico_a": 0.00590830994054681,
+   "grupos_b": 42,
+   "error_tipico_b": 0.010549495934747553,
+   "error_tipico_dos_vias": 0.010589949966198014,
+   "t_dos_vias": -0.7968689231055823
+  },
+  "operaciones_sin_referencia_de_reserva": 0,
+  "p25_por_anio": {
+   "2021": -0.18485096527633296,
+   "2022": -0.20542665836188093,
+   "2023": -0.15533980582524276,
+   "2024": -0.10008782201405159,
+   "2025": -0.0673634933898036,
+   "2026": -0.08623481293393448
+  },
+  "nota": "La rentabilidad bruta incluye dividendos netos y efectivo por fracciones y excluye comisiones; el exceso es frente a CSPX.L en la misma ventana.",
+  "emisores_independientes": 731,
+  "emisores_con_una_operacion": 502,
+  "senales_principales": 3495,
+  "senales_con_filtro_activado": 1794,
+  "operaciones": 1101,
+  "resultado_neto_operaciones_usd": -1036.35,
+  "comisiones_operaciones_usd": 458.79
+ },
+ "supervivencia": {
+  "B": {
+   "sorteos": 100,
+   "semilla": 20261213,
+   "p25_por_anio_rentabilidad_bruta": {
+    "2021": -0.18485096527633296,
+    "2022": -0.20542665836188093,
+    "2023": -0.15533980582524276,
+    "2024": -0.10008782201405159,
+    "2025": -0.0673634933898036,
+    "2026": -0.08623481293393448
+   },
+   "final_eur": {
+    "mediana": 8952.735,
+    "p5": 8545.2565,
+    "p95": 9352.026999999998
+   },
+   "menos_c1_eur_mediana": -3642.744999999999,
+   "menos_c2_eur_mediana": -8920.154999999999,
+   "sorteos_por_encima_de_c2": 0,
+   "operaciones_sinteticas_mediana": 174.0,
+   "todos_conciliados": true
+  },
+  "C": [
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "todas",
+    "fichas": 1698,
+    "operaciones_sinteticas": 273,
+    "resultado_sinteticas_usd": -8057.13,
+    "final_eur": 4049.99,
+    "liquidable_eur": 4036.28,
+    "menos_c1_eur": -8545.49,
+    "menos_c2_eur": -13822.9,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "identidad dudosa",
+    "fichas": 263,
+    "operaciones_sinteticas": 127,
+    "resultado_sinteticas_usd": -4440.9,
+    "final_eur": 7866.37,
+    "liquidable_eur": 7839.54,
+    "menos_c1_eur": -4729.11,
+    "menos_c2_eur": -10006.52,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "serie truncada",
+    "fichas": 203,
+    "operaciones_sinteticas": 59,
+    "resultado_sinteticas_usd": -1963.85,
+    "final_eur": 10138.43,
+    "liquidable_eur": 10103.44,
+    "menos_c1_eur": -2457.05,
+    "menos_c2_eur": -7734.46,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "sin precio: baja sin causa estructurada",
+    "fichas": 61,
+    "operaciones_sinteticas": 23,
+    "resultado_sinteticas_usd": -805.67,
+    "final_eur": 11740.41,
+    "liquidable_eur": 11700.03,
+    "menos_c1_eur": -855.07,
+    "menos_c2_eur": -6132.48,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "sin precio: fusión, adquisición u oferta",
+    "fichas": 969,
+    "operaciones_sinteticas": 191,
+    "resultado_sinteticas_usd": -5765.84,
+    "final_eur": 5870.25,
+    "liquidable_eur": 5849.97,
+    "menos_c1_eur": -6725.23,
+    "menos_c2_eur": -12002.64,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "sin precio: quiebra",
+    "fichas": 194,
+    "operaciones_sinteticas": 42,
+    "resultado_sinteticas_usd": -1460.28,
+    "final_eur": 11171.6,
+    "liquidable_eur": 11133.1,
+    "menos_c1_eur": -1423.88,
+    "menos_c2_eur": -6701.29,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.25,
+    "categoria": "sin precio: sin evento SEC",
+    "fichas": 8,
+    "operaciones_sinteticas": 6,
+    "resultado_sinteticas_usd": -226.59,
+    "final_eur": 12450.04,
+    "liquidable_eur": 12407.31,
+    "menos_c1_eur": -145.44,
+    "menos_c2_eur": -5422.85,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "todas",
+    "fichas": 1698,
+    "operaciones_sinteticas": 125,
+    "resultado_sinteticas_usd": -8525.5,
+    "final_eur": 4013.47,
+    "liquidable_eur": 4000.19,
+    "menos_c1_eur": -8582.01,
+    "menos_c2_eur": -13859.42,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "identidad dudosa",
+    "fichas": 263,
+    "operaciones_sinteticas": 130,
+    "resultado_sinteticas_usd": -6596.33,
+    "final_eur": 5448.41,
+    "liquidable_eur": 5429.67,
+    "menos_c1_eur": -7147.07,
+    "menos_c2_eur": -12424.48,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "serie truncada",
+    "fichas": 203,
+    "operaciones_sinteticas": 60,
+    "resultado_sinteticas_usd": -3460.35,
+    "final_eur": 8170.02,
+    "liquidable_eur": 8141.83,
+    "menos_c1_eur": -4425.46,
+    "menos_c2_eur": -9702.87,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "sin precio: baja sin causa estructurada",
+    "fichas": 61,
+    "operaciones_sinteticas": 23,
+    "resultado_sinteticas_usd": -1604.8,
+    "final_eur": 11050.74,
+    "liquidable_eur": 11012.6,
+    "menos_c1_eur": -1544.74,
+    "menos_c2_eur": -6822.15,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "sin precio: fusión, adquisición u oferta",
+    "fichas": 969,
+    "operaciones_sinteticas": 92,
+    "resultado_sinteticas_usd": -6519.5,
+    "final_eur": 5757.52,
+    "liquidable_eur": 5737.55,
+    "menos_c1_eur": -6837.96,
+    "menos_c2_eur": -12115.37,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "sin precio: quiebra",
+    "fichas": 194,
+    "operaciones_sinteticas": 42,
+    "resultado_sinteticas_usd": -2908.7,
+    "final_eur": 9062.01,
+    "liquidable_eur": 9030.69,
+    "menos_c1_eur": -3533.47,
+    "menos_c2_eur": -8810.88,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -0.5,
+    "categoria": "sin precio: sin evento SEC",
+    "fichas": 8,
+    "operaciones_sinteticas": 6,
+    "resultado_sinteticas_usd": -451.35,
+    "final_eur": 12110.08,
+    "liquidable_eur": 12068.43,
+    "menos_c1_eur": -485.4,
+    "menos_c2_eur": -5762.81,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "todas",
+    "fichas": 1698,
+    "operaciones_sinteticas": 54,
+    "resultado_sinteticas_usd": -8707.83,
+    "final_eur": 3923.04,
+    "liquidable_eur": 3910.06,
+    "menos_c1_eur": -8672.44,
+    "menos_c2_eur": -13949.85,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "identidad dudosa",
+    "fichas": 263,
+    "operaciones_sinteticas": 67,
+    "resultado_sinteticas_usd": -7306.57,
+    "final_eur": 3852.63,
+    "liquidable_eur": 3839.92,
+    "menos_c1_eur": -8742.85,
+    "menos_c2_eur": -14020.26,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "serie truncada",
+    "fichas": 203,
+    "operaciones_sinteticas": 54,
+    "resultado_sinteticas_usd": -6305.67,
+    "final_eur": 4810.89,
+    "liquidable_eur": 4794.71,
+    "menos_c1_eur": -7784.59,
+    "menos_c2_eur": -13062.0,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "sin precio: baja sin causa estructurada",
+    "fichas": 61,
+    "operaciones_sinteticas": 23,
+    "resultado_sinteticas_usd": -3102.79,
+    "final_eur": 8929.35,
+    "liquidable_eur": 8898.54,
+    "menos_c1_eur": -3666.13,
+    "menos_c2_eur": -8943.54,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "sin precio: fusión, adquisición u oferta",
+    "fichas": 969,
+    "operaciones_sinteticas": 42,
+    "resultado_sinteticas_usd": -7006.3,
+    "final_eur": 5477.12,
+    "liquidable_eur": 5458.14,
+    "menos_c1_eur": -7118.36,
+    "menos_c2_eur": -12395.77,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "sin precio: quiebra",
+    "fichas": 194,
+    "operaciones_sinteticas": 37,
+    "resultado_sinteticas_usd": -5304.77,
+    "final_eur": 6273.77,
+    "liquidable_eur": 6252.09,
+    "menos_c1_eur": -6321.71,
+    "menos_c2_eur": -11599.12,
+    "conciliacion_ok": true
+   },
+   {
+    "perdida_supuesta": -1.0,
+    "categoria": "sin precio: sin evento SEC",
+    "fichas": 8,
+    "operaciones_sinteticas": 6,
+    "resultado_sinteticas_usd": -900.81,
+    "final_eur": 11669.95,
+    "liquidable_eur": 11629.85,
+    "menos_c1_eur": -925.53,
+    "menos_c2_eur": -6202.94,
+    "conciliacion_ok": true
+   }
+  ],
+  "equilibrio_C_rentabilidad_comun_ausentes": 0.043426513671875,
+  "equilibrio_extremos": {
+   "R=-100 %": -13949.85,
+   "R=+200 %": 7246662535.36
+  },
+  "categorias": [
+   "identidad dudosa",
+   "serie truncada",
+   "sin precio: baja sin causa estructurada",
+   "sin precio: fusión, adquisición u oferta",
+   "sin precio: quiebra",
+   "sin precio: sin evento SEC"
+  ],
+  "fichas_ausentes": 1698
+ },
+ "costes": {
+  "c2_eur": 17872.89,
+  "puntos": [
+   {
+    "pb_por_lado_acciones": -100,
+    "c1_menos_c2_eur": 1120.4
+   },
+   {
+    "pb_por_lado_acciones": -50,
+    "c1_menos_c2_eur": -2438.84
+   },
+   {
+    "pb_por_lado_acciones": -25,
+    "c1_menos_c2_eur": -3847.45
+   },
+   {
+    "pb_por_lado_acciones": -10,
+    "c1_menos_c2_eur": -4734.47
+   },
+   {
+    "pb_por_lado_acciones": 0,
+    "c1_menos_c2_eur": -5277.41
+   },
+   {
+    "pb_por_lado_acciones": 10,
+    "c1_menos_c2_eur": -5833.48
+   },
+   {
+    "pb_por_lado_acciones": 25,
+    "c1_menos_c2_eur": -6293.11
+   },
+   {
+    "pb_por_lado_acciones": 50,
+    "c1_menos_c2_eur": -7494.11
+   },
+   {
+    "pb_por_lado_acciones": 100,
+    "c1_menos_c2_eur": -9471.17
+   }
+  ],
+  "equilibrio_pb_por_lado_acciones": -85.46,
+  "busqueda": [
+   [
+    -200.0,
+    11318.0
+   ],
+   [
+    -100.0,
+    1120.4
+   ],
+   [
+    -50.0,
+    -2438.84
+   ],
+   [
+    -75.0,
+    -753.65
+   ],
+   [
+    -87.5,
+    176.24
+   ],
+   [
+    -81.25,
+    -445.78
+   ],
+   [
+    -84.375,
+    -61.42
+   ],
+   [
+    -85.938,
+    81.59
+   ],
+   [
+    -85.156,
+    -11.75
+   ],
+   [
+    -85.547,
+    33.81
+   ],
+   [
+    -85.352,
+    -10.44
+   ],
+   [
+    -85.449,
+    -1.75
+   ],
+   [
+    -85.498,
+    24.1
+   ],
+   [
+    -85.474,
+    19.34
+   ]
+  ],
+  "capas": [
+   {
+    "capa": "deslizamiento 10 pb por lado en todas las órdenes",
+    "c1_eur": 11721.33,
+    "c2_eur": 17308.9,
+    "c1_menos_c2_eur": -5587.57,
+    "c1_liquidable_eur": 11670.1,
+    "c2_liquidable_eur": 17232.0
+   },
+   {
+    "capa": "deslizamiento 25 pb por lado en todas las órdenes",
+    "c1_eur": 10352.29,
+    "c2_eur": 16613.56,
+    "c1_menos_c2_eur": -6261.27,
+    "c1_liquidable_eur": 10292.07,
+    "c2_liquidable_eur": 16515.76
+   },
+   {
+    "capa": "deslizamiento 50 pb por lado en todas las órdenes",
+    "c1_eur": 8202.19,
+    "c2_eur": 15689.49,
+    "c1_menos_c2_eur": -7487.3,
+    "c1_liquidable_eur": 8135.07,
+    "c2_liquidable_eur": 15558.21
+   },
+   {
+    "capa": "deslizamiento 100 pb por lado en todas las órdenes",
+    "c1_eur": 5584.96,
+    "c2_eur": 13964.38,
+    "c1_menos_c2_eur": -8379.42,
+    "c1_liquidable_eur": 5519.28,
+    "c2_liquidable_eur": 13776.78
+   },
+   {
+    "capa": "medio diferencial Corwin-Schultz en acciones (estimado)",
+    "c1_eur": 9356.93,
+    "c2_eur": 17872.89,
+    "c1_menos_c2_eur": -8515.96,
+    "c1_liquidable_eur": 9267.04,
+    "c2_liquidable_eur": null
+   },
+   {
+    "capa": "bruta sin comisiones en ninguna orden (referencia)",
+    "c1_eur": 13822.61,
+    "c2_eur": 18151.82,
+    "c1_menos_c2_eur": -4329.21,
+    "c1_liquidable_eur": 13788.06,
+    "c2_liquidable_eur": 18106.44
+   }
+  ]
+ },
+ "hueco_reserva_IB01": null,
+ "contrastes_secundarios": {
+  "A": {
+   "nombre": "Margen de IWM sobre su media de 200 sesiones de más del 10 %",
+   "senales": 686,
+   "operaciones_en_c1": 430,
+   "emisores": 348,
+   "meses_de_entrada": 23,
+   "subcartera": {
+    "final_eur": 19226.6,
+    "diferencia_frente_a_c2_eur": 1353.71,
+    "diferencia_liquidable_frente_a_c2_eur": 1348.87,
+    "operaciones": 450,
+    "cagr": 0.1396940267862845,
+    "sharpe_estr": 0.877233350877265,
+    "maxima_caida": -0.1583325469814978,
+    "sesiones_por_encima_de_c2": 248,
+    "conciliacion_ok": true,
+    "bootstrap": {
+     "21": {
+      "diferencia_cagr": {
+       "punto": 0.01652307694811439,
+       "media_bootstrap": 0.016941226678888414,
+       "p2_5": -0.027028917949915226,
+       "p5": -0.02091806205471667,
+       "mediana": 0.015527548498837085,
+       "p95": 0.05954472576737106,
+       "p97_5": 0.06817477038201047,
+       "prob_mayor_que_cero": 0.7509
+      },
+      "diferencia_patrimonio_final_eur": {
+       "punto": 1353.7099999999214,
+       "media_bootstrap": 1521.832435624124,
+       "p2_5": -2180.3525396825967,
+       "p5": -1655.8882734321878,
+       "mediana": 1242.7687006755882,
+       "p95": 5614.197160789117,
+       "p97_5": 6813.1200551796055,
+       "prob_mayor_que_cero": 0.7509
+      }
+     },
+     "63": {
+      "diferencia_cagr": {
+       "punto": 0.01652307694811439,
+       "media_bootstrap": 0.0166550532325927,
+       "p2_5": -0.01930588820111222,
+       "p5": -0.014078386811943466,
+       "mediana": 0.014732702602953118,
+       "p95": 0.05430995142299853,
+       "p97_5": 0.06294162328842302,
+       "prob_mayor_que_cero": 0.7756
+      },
+      "diferencia_patrimonio_final_eur": {
+       "punto": 1353.7099999999214,
+       "media_bootstrap": 1489.5454773123163,
+       "p2_5": -1572.0296035733897,
+       "p5": -1121.747071461747,
+       "mediana": 1190.6360079808453,
+       "p95": 5183.055241816003,
+       "p97_5": 6294.851953780384,
+       "prob_mayor_que_cero": 0.7756
+      }
+     }
+    }
+   },
+   "operaciones": 450,
+   "exceso_por_operacion_agrupado": {
+    "n": 430,
+    "media": 0.01455769824803464,
+    "grupos_a": 348,
+    "error_tipico_a": 0.00938427176682162,
+    "grupos_b": 23,
+    "error_tipico_b": 0.011288011155916206,
+    "error_tipico_dos_vias": 0.011354768907792568,
+    "t_dos_vias": 1.2820778975117637,
+    "ic95": [
+     -0.007697648811238791,
+     0.03681304530730807
+    ],
+    "p": 0.1998153215357732
+   },
+   "muestra_suficiente": true,
+   "nota": "Exploratorio: no cambia el veredicto, no justifica cambios de parámetros ni crea una versión nueva."
+  },
+  "B": {
+   "nombre": "Compras de CFO u otros directivos (sin el grupo de solo consejeros)",
+   "senales": 481,
+   "operaciones_en_c1": 171,
+   "emisores": 152,
+   "meses_de_entrada": 37,
+   "subcartera": {
+    "final_eur": 19242.43,
+    "diferencia_frente_a_c2_eur": 1369.54,
+    "diferencia_liquidable_frente_a_c2_eur": 1364.64,
+    "operaciones": 231,
+    "cagr": 0.139881661492115,
+    "sharpe_estr": 0.9760244072314148,
+    "maxima_caida": -0.16755267998481116,
+    "sesiones_por_encima_de_c2": 161,
+    "conciliacion_ok": true,
+    "bootstrap": {
+     "21": {
+      "diferencia_cagr": {
+       "punto": 0.01671071165394511,
+       "media_bootstrap": 0.017216021364940264,
+       "p2_5": -0.013991918027211203,
+       "p5": -0.009879359825779832,
+       "mediana": 0.016226569103123145,
+       "p95": 0.04792105532652266,
+       "p97_5": 0.054312572124177,
+       "prob_mayor_que_cero": 0.8389
+      },
+      "diferencia_patrimonio_final_eur": {
+       "punto": 1369.5399999999136,
+       "media_bootstrap": 1561.1189678685525,
+       "p2_5": -1042.6148895268582,
+       "p5": -731.7855518946394,
+       "mediana": 1300.3579498657436,
+       "p95": 4698.392656311977,
+       "p97_5": 5590.85615644703,
+       "prob_mayor_que_cero": 0.8389
+      }
+     },
+     "63": {
+      "diferencia_cagr": {
+       "punto": 0.01671071165394511,
+       "media_bootstrap": 0.017440814986055028,
+       "p2_5": -0.013857730026288763,
+       "p5": -0.009829289057635183,
+       "mediana": 0.015931163860189224,
+       "p95": 0.05034832534989315,
+       "p97_5": 0.0571334003243615,
+       "prob_mayor_que_cero": 0.8239
+      },
+      "diferencia_patrimonio_final_eur": {
+       "punto": 1369.5399999999136,
+       "media_bootstrap": 1639.8068513951753,
+       "p2_5": -969.3203605520999,
+       "p5": -690.3280199447398,
+       "mediana": 1284.0852743640185,
+       "p95": 5199.893563755832,
+       "p97_5": 6158.46214047922,
+       "prob_mayor_que_cero": 0.8239
+      }
+     }
+    }
+   },
+   "operaciones": 231,
+   "exceso_por_operacion_agrupado": {
+    "n": 171,
+    "media": 0.0053351202032622365,
+    "grupos_a": 152,
+    "error_tipico_a": 0.014361943479399755,
+    "grupos_b": 37,
+    "error_tipico_b": 0.015299389762902833,
+    "error_tipico_dos_vias": 0.015299389762902833,
+    "t_dos_vias": 0.3487145752831632,
+    "ic95": [
+     -0.024651683732027318,
+     0.03532192413855179
+    ],
+    "p": 0.7273036008544835
+   },
+   "muestra_suficiente": true,
+   "nota": "Exploratorio: no cambia el veredicto, no justifica cambios de parámetros ni crea una versión nueva."
+  }
+ }
+}

@@ -18,11 +18,15 @@ de F2.4. Todo es Stonks Sensibilidad. Uso: python3 -I f23_supervivencia.py. Escr
 import csv
 import gzip
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[3]
-F23 = REPO / "auditoria" / "fase2" / "f23"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F23 = PER.salida("f23")
 OUT = F23 / "supervivencia"
 
 

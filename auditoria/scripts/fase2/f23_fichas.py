@@ -28,9 +28,13 @@ from motor import reglas_originales as R  # noqa: E402
 from motor.datos_sec import FormulariosSEC, aceptaciones_edgar  # noqa: E402
 from motor.original_v1 import fichas_originales  # noqa: E402
 
-F22 = REPO / "auditoria" / "fase2" / "f22"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F22 = PER.salida("f22")
 ORIG = REPO / "backtest" / "out"
-OUT = REPO / "auditoria" / "fase2" / "f23" / "fichas"
+OUT = PER.salida("f23", "fichas")
+COMPARA = PER.P["compara_con_original"]
 
 def leer(p):
     with gzip.open(p, "rt", newline="") as f:
@@ -74,10 +78,10 @@ def motivo_universo(C, l):
 
 def main():
     F = FormulariosSEC("S0001")
-    acept = aceptaciones_edgar()
+    acept = aceptaciones_edgar(PER.SOL["presentaciones"])
 
     # ---- v1 (Stonks Original) ----
-    o = fichas_originales(F)
+    o = fichas_originales(F, PER.PRIMER_MAIL, PER.ULTIMO_MAIL)
     filas_v1 = []
     for g in o["fichas"]:
         tot = g["total_value"]
@@ -90,10 +94,10 @@ def main():
                          "accessions": ";".join(accs),
                          "ultima_presentacion": max(F.sub[a]["FILING_DATE"] for a in accs),
                          "max_aceptacion_utc": max(acept.get(a, "") for a in accs)})
-    cand = json.loads((ORIG / "candidatas.json").read_text())
+    cand = json.loads((ORIG / "candidatas.json").read_text()) if COMPARA else []
     cmap = {(g["mail_date"], g["ticker"]): g for g in cand}
     vmap = {(f["mail"], f["ticker"]): f for f in filas_v1}
-    assert set(cmap) == set(vmap), (len(set(cmap) ^ set(vmap)))
+    assert set(cmap) == set(vmap) or not COMPARA, (len(set(cmap) ^ set(vmap)))
     dif = 0
     for k, g in cmap.items():
         bp = sum(i["price"] * i["value"] for i in g["insiders"]) / max(g["total_value"], 1)
@@ -118,7 +122,7 @@ def main():
             l["categoria"] = nueva
     C = D.Constructor(F, lineas)
     gr = D.grupos(lineas, aristas, D.incluida_principal, D.ARISTAS_V3)
-    fichas, conteo = C.fichas(gr)
+    fichas, conteo = C.fichas(gr, PER.PRIMER_MAIL, PER.ULTIMO_MAIL)
     filas_v3c = []
     for k in sorted(fichas, key=lambda k: (k[0], k[1])):
         f = fichas[k]
@@ -134,11 +138,11 @@ def main():
                           "max_aceptacion_utc": max(d["max_aceptacion_utc"] for d in det)})
     v3c_ref = {(r["mail"], r["ticker"]) for r in leer(F22 / "clases" / "fichas_v3_clases_resueltas.csv.gz") if r["pasa_v3c"] == "True"}
     v3c_new = {(f["mail"], f["ticker"]) for f in filas_v3c if f["pasa"]}
-    assert v3c_ref == v3c_new and len(v3c_new) == 12233, (len(v3c_ref ^ v3c_new))
+    assert v3c_ref == v3c_new and (len(v3c_new) == 12233 or not COMPARA), (len(v3c_ref ^ v3c_new))
     escribir("fichas_v3c_motor.csv.gz", filas_v3c, list(filas_v3c[0].keys()))
 
     # ---- estado de universo por línea (v3c) ----
-    casos = {r["id_linea"]: r["caso_principal"] for r in leer(REPO / "auditoria" / "fase2" / "f21" / "lineas_P_clasificadas.csv.gz")}
+    casos = {r["id_linea"]: r["caso_principal"] for r in leer(PER.salida("f21") / "lineas_P_clasificadas.csv.gz")}
     ficha_de_compra = {g: (m.isoformat(), t, v) for g, (m, t, v) in conteo.items()}
     pasa_ficha = {(f["mail"], f["ticker"]): f["pasa"] for f in filas_v3c}
     est = []
@@ -172,14 +176,14 @@ def main():
             if mot is None:
                 pres = l["fecha_presentacion"]
                 mail = D.mail_de(pres)
-                mot = "FUERA_DEL_PERIODO" if not (R.PRIMER_MAIL <= mail <= R.ULTIMO_MAIL) else "SIN_IMPORTE"
+                mot = "FUERA_DEL_PERIODO" if not (PER.PRIMER_MAIL <= mail <= PER.ULTIMO_MAIL) else "SIN_IMPORTE"
             fila.update(estado="no entra", motivo=mot)
         cnt[(fila["estado"], fila["motivo"])] += 1
         est.append(fila)
     campos = ["id_linea", "accession", "emisor_cik", "simbolo_declarado", "fecha_presentacion", "categoria",
               "caso_principal_F21", "compra_v3c", "estado", "motivo", "mail", "ticker"]
     escribir("estado_universo_lineas_v3c.csv.gz", est, campos)
-    res = {"fichas_v1": len(filas_v1), "v1_igual_a_candidatas": True, "fichas_v3c_construidas": len(filas_v3c),
+    res = {"fichas_v1": len(filas_v1), "v1_igual_a_candidatas": True if COMPARA else "sin original en este periodo", "fichas_v3c_construidas": len(filas_v3c),
            "fichas_v3c_que_pasan": len(v3c_new),
            "lineas_P_incluidas_por_el_original": len(est),
            "lineas_por_estado_y_motivo": {f"{a} | {b}": n for (a, b), n in sorted(cnt.items())}}

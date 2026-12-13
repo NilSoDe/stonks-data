@@ -38,13 +38,16 @@ REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / "auditoria"))
 from motor import reglas_originales as R  # noqa: E402
 
-F21 = REPO / "auditoria" / "fase2" / "f21"
-F22 = REPO / "auditoria" / "fase2" / "f22"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F21 = PER.salida("f21")
+F22 = PER.salida("f22")
 OUT = F22 / "precios"
-FIN_DESCARGA = date(2026, 12, 11)
+FIN_DESCARGA = PER.fecha("fin_descarga_yahoo")
 BANDA_ESTRICTA = (0.80, 1.25)   # precio del Form 4 / cierre nominal del día
 BANDA_AMPLIA = (0.67, 1.50)     # la de la Fase 1 (F1-07)
-INICIO_UTIL = date(2017, 1, 1)
+INICIO_UTIL = PER.P["inicio_util_precios"]
 NO_ORDINARIA = re.compile(r"-(W|WS|WT|U|UN|R|RT|P|P[A-Z])$")
 
 
@@ -274,7 +277,7 @@ def main(yahoo, privado):
             lineas_cik[x["cik"]].append(x)
             lineas_por_id[x["id"]] = x
     actual_dueno = {}
-    ct = json.loads((REPO / "auditoria" / "datos_fase1" / "S0002" / "edgar" / "company_tickers.json").read_text())
+    ct = json.loads((PER.datos("presentaciones") / "edgar" / "company_tickers.json").read_text())
     for v in ct.values():
         actual_dueno[norm(v["ticker"])] = int(v["cik_str"])
     id_rows = []
@@ -412,7 +415,7 @@ def main(yahoo, privado):
     for c, rows in ident.items():
         for x in rows:
             tickers_cik[c].add(norm(x["simbolo"]))
-    for r in leer(REPO / "auditoria" / "datos_fase1" / "S0002" / "edgar" / "entidades.csv.gz"):
+    for r in leer(PER.datos("presentaciones") / "edgar" / "entidades.csv.gz"):
         for t in (r["tickers"] or "").split(";"):
             if t:
                 tickers_cik[int(r["cik"])].add(norm(t))

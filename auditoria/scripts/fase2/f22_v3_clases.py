@@ -24,8 +24,11 @@ from motor import enmiendas as E  # noqa: E402
 from motor import normalizacion as N  # noqa: E402
 from motor.datos_sec import FormulariosSEC, aceptaciones_edgar  # noqa: E402
 
-F21 = REPO / "auditoria" / "fase2" / "f21"
-F22 = REPO / "auditoria" / "fase2" / "f22"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F21 = PER.salida("f21")
+F22 = PER.salida("f22")
 OUT = F22 / "clases"
 
 

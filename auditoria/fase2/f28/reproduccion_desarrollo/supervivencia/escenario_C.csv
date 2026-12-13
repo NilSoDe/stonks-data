@@ -1,0 +1,22 @@
+perdida_supuesta,categoria,fichas,operaciones_sinteticas,resultado_sinteticas_usd,final_eur,liquidable_eur,menos_c1_eur,menos_c2_eur,conciliacion_ok
+-0.25,todas,1698,273,-8057.13,4049.99,4036.28,-8545.49,-13822.9,True
+-0.25,identidad dudosa,263,127,-4440.9,7866.37,7839.54,-4729.11,-10006.52,True
+-0.25,serie truncada,203,59,-1963.85,10138.43,10103.44,-2457.05,-7734.46,True
+-0.25,sin precio: baja sin causa estructurada,61,23,-805.67,11740.41,11700.03,-855.07,-6132.48,True
+-0.25,"sin precio: fusión, adquisición u oferta",969,191,-5765.84,5870.25,5849.97,-6725.23,-12002.64,True
+-0.25,sin precio: quiebra,194,42,-1460.28,11171.6,11133.1,-1423.88,-6701.29,True
+-0.25,sin precio: sin evento SEC,8,6,-226.59,12450.04,12407.31,-145.44,-5422.85,True
+-0.5,todas,1698,125,-8525.5,4013.47,4000.19,-8582.01,-13859.42,True
+-0.5,identidad dudosa,263,130,-6596.33,5448.41,5429.67,-7147.07,-12424.48,True
+-0.5,serie truncada,203,60,-3460.35,8170.02,8141.83,-4425.46,-9702.87,True
+-0.5,sin precio: baja sin causa estructurada,61,23,-1604.8,11050.74,11012.6,-1544.74,-6822.15,True
+-0.5,"sin precio: fusión, adquisición u oferta",969,92,-6519.5,5757.52,5737.55,-6837.96,-12115.37,True
+-0.5,sin precio: quiebra,194,42,-2908.7,9062.01,9030.69,-3533.47,-8810.88,True
+-0.5,sin precio: sin evento SEC,8,6,-451.35,12110.08,12068.43,-485.4,-5762.81,True
+-1.0,todas,1698,54,-8707.83,3923.04,3910.06,-8672.44,-13949.85,True
+-1.0,identidad dudosa,263,67,-7306.57,3852.63,3839.92,-8742.85,-14020.26,True
+-1.0,serie truncada,203,54,-6305.67,4810.89,4794.71,-7784.59,-13062.0,True
+-1.0,sin precio: baja sin causa estructurada,61,23,-3102.79,8929.35,8898.54,-3666.13,-8943.54,True
+-1.0,"sin precio: fusión, adquisición u oferta",969,42,-7006.3,5477.12,5458.14,-7118.36,-12395.77,True
+-1.0,sin precio: quiebra,194,37,-5304.77,6273.77,6252.09,-6321.71,-11599.12,True
+-1.0,sin precio: sin evento SEC,8,6,-900.81,11669.95,11629.85,-925.53,-6202.94,True

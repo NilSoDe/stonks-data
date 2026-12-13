@@ -1,0 +1,22 @@
+2026-12-13T18:04:41+00:00 periodo ensayo; repositorio en f5d9479 + cambios de F2.8 sin commit
+2026-12-13T18:04:41+00:00 paso 1 f21_dedup: inicio
+2026-12-13T18:07:55+00:00 paso 1 f21_dedup: código 0, 194 s
+2026-12-13T18:07:55+00:00 paso 2 f22_identidad: inicio
+2026-12-13T18:08:25+00:00 paso 2 f22_identidad: código 0, 30 s
+2026-12-13T18:08:25+00:00 paso 3 f22_precios: inicio
+2026-12-13T18:18:53+00:00 paso 3 f22_precios: código 0, 627 s
+2026-12-13T18:18:53+00:00 paso 4 f22_v3_clases: inicio
+2026-12-13T18:19:54+00:00 paso 4 f22_v3_clases: código 0, 61 s
+2026-12-13T18:19:54+00:00 paso 5 f22_supervivencia: inicio
+2026-12-13T18:19:54+00:00 paso 5 f22_supervivencia: código 0, 0 s
+2026-12-13T18:19:54+00:00 paso 6 f23_fichas: inicio
+2026-12-13T18:21:11+00:00 paso 6 f23_fichas: código 0, 77 s
+2026-12-13T18:21:11+00:00 paso 7 f23_senales: inicio
+2026-12-13T18:22:02+00:00 paso 7 f23_senales: código 0, 51 s
+2026-12-13T18:22:02+00:00 paso 8 f23_eventos: inicio
+2026-12-13T18:22:22+00:00 paso 8 f23_eventos: código 0, 19 s
+2026-12-13T18:22:22+00:00 paso 9 f23_supervivencia: inicio
+2026-12-13T18:22:22+00:00 paso 9 f23_supervivencia: código 0, 0 s
+2026-12-13T18:22:22+00:00 paso 10 f28_prueba: inicio
+2026-12-13T18:27:06+00:00 paso 10 f28_prueba: código 0, 284 s
+2026-12-13T18:27:06+00:00 cadena completa

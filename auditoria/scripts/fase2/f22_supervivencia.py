@@ -11,11 +11,15 @@ categoría. Salidas en auditoria/fase2/f22/supervivencia/:
 import csv
 import gzip
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[3]
-F22 = REPO / "auditoria" / "fase2" / "f22"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+F22 = PER.salida("f22")
 OUT = F22 / "supervivencia"
 
 GRUPOS = [

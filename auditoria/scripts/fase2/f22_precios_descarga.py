@@ -30,8 +30,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
 
 REFERENCIAS = ["SPY", "IWM", "BIL", "SHY", "CSPX.L", "SXR8.DE", "IB01.L"]
 URL = ("https://query1.finance.yahoo.com/v8/finance/chart/{s}?period1=0&period2={p2}&interval=1d"
@@ -79,7 +82,7 @@ def universo(repo):
     for p in sorted((base / "S0001" / "form345").glob("*/SUBMISSION.csv.gz")):
         for r in leer_csv_gz(p):
             d = fecha_sec(r["FILING_DATE"])
-            if d and date(2021, 9, 1) <= d <= date(2026, 9, 30) and r["ISSUERCIK"].strip().isdigit():
+            if d and PER.P["sec_desde"] <= d <= PER.P["sec_hasta"] and r["ISSUERCIK"].strip().isdigit():
                 ciks.add(int(r["ISSUERCIK"]))
     motivos = {}
 
@@ -93,11 +96,11 @@ def universo(repo):
             if c.isdigit() and int(c) in ciks:
                 for s in partes(r["ISSUERTRADINGSYMBOL"]):
                     add(s, "declarado en Form 345")
-    ct = json.loads((base / "S0002" / "edgar" / "company_tickers.json").read_text())
+    ct = json.loads((base / PER.SOL["presentaciones"] / "edgar" / "company_tickers.json").read_text())
     for v in ct.values():
         if int(v["cik_str"]) in ciks:
             add(v["ticker"], "ticker actual SEC")
-    for r in leer_csv_gz(base / "S0002" / "edgar" / "entidades.csv.gz"):
+    for r in leer_csv_gz(base / PER.SOL["presentaciones"] / "edgar" / "entidades.csv.gz"):
         if r["cik"].isdigit() and int(r["cik"]) in ciks:
             for s in (r["tickers"] or "").split(";"):
                 if s:
@@ -129,7 +132,8 @@ def main(repo, salida, continuar, lista=None):
         with open(p_reg, newline="") as f:
             hechos = {r["simbolo_yahoo"] for r in csv.DictReader(f)}
     nuevo = not p_reg.exists()
-    p2 = int(datetime(2026, 12, 13, tzinfo=timezone.utc).timestamp())
+    f2 = PER.fecha("fin_descarga_yahoo") + timedelta(days=2)
+    p2 = int(datetime(f2.year, f2.month, f2.day, tzinfo=timezone.utc).timestamp())
     with open(p_reg, "a", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         if nuevo:

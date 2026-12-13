@@ -25,10 +25,14 @@ from motor import reglas_originales as R  # noqa: E402
 from motor.datos_sec import FormulariosSEC, aceptaciones_edgar  # noqa: E402
 from motor.original_v1 import fichas_originales  # noqa: E402
 
-OUT = REPO / "auditoria" / "fase2" / "f21"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import periodo as PER  # noqa: E402
+
+OUT = PER.salida("f21")
 ORIG = REPO / "backtest" / "out"
-INI_VENTANA = date(2021, 9, 24)   # primer día de presentación que leía el original (primer mail - 7 días)
-FIN_VENTANA = date(2026, 9, 30)
+INI_VENTANA = PER.P["ini_ventana"]   # primer día de presentación que leía el original (primer mail - 7 días)
+FIN_VENTANA = PER.ULTIMO_MAIL
+COMPARA = PER.P["compara_con_original"]   # solo en desarrollo hay original (candidatas, puntuadas, E0001) con que comparar
 
 
 def fmt(v):
@@ -123,8 +127,8 @@ def log(*a):
 def main():
     log("inicio")
     F = FormulariosSEC()
-    v1 = fichas_originales(F)
-    lineas = N.construir_lineas(F, aceptaciones_edgar())
+    v1 = fichas_originales(F, PER.PRIMER_MAIL, PER.ULTIMO_MAIL)
+    lineas = N.construir_lineas(F, aceptaciones_edgar(PER.SOL["presentaciones"]))
     res_enm = E.resolver(F, lineas)
     V = D.Vinculos(F, lineas)
     aristas = V.calcular()
@@ -154,7 +158,7 @@ def main():
     for nombre, inc, tipos, desc in CONFIGS:
         g = D.grupos(lineas, aristas, inc, tipos)
         grupos_de[nombre] = g
-        fichas, conteo = C.fichas(g)
+        fichas, conteo = C.fichas(g, PER.PRIMER_MAIL, PER.ULTIMO_MAIL)
         log("versión", nombre)
         fichas_de[nombre] = fichas
         miembros = defaultdict(list)
@@ -222,12 +226,13 @@ def main():
 
     # fichas por versión frente al original
     estado_orig = {}
-    for p in json.loads((ORIG / "puntuadas.json").read_text()):
-        estado_orig[(date.fromisoformat(p["mail_date"]), p["ticker"])] = p["status"].split(":")[0].strip()
     e0001 = set()
-    with open(REPO / "auditoria" / "runs" / "E0001_original" / "operaciones.csv") as fh:
-        for r in csv.DictReader(fh):
-            e0001.add((date.fromisoformat(r["mail"]), r["ticker"]))
+    if COMPARA:
+        for p in json.loads((ORIG / "puntuadas.json").read_text()):
+            estado_orig[(date.fromisoformat(p["mail_date"]), p["ticker"])] = p["status"].split(":")[0].strip()
+        with open(REPO / "auditoria" / "runs" / "E0001_original" / "operaciones.csv") as fh:
+            for r in csv.DictReader(fh):
+                e0001.add((date.fromisoformat(r["mail"]), r["ticker"]))
     claves = set(f1)
     nombres = [c[0] for c in CONFIGS]
     for n in nombres:
@@ -429,7 +434,7 @@ def main():
               "precio", "acciones", "saldo", "importe", "en_ventana_y_tras_dedupe_original"])
 
     # comprobación con las compras originales y caso E del original
-    cand = json.loads((ORIG / "candidatas.json").read_text())
+    cand = json.loads((ORIG / "candidatas.json").read_text()) if COMPARA else []
     A_ = {(g["mail_date"], g["ticker"]): sorted((i["sec_link"], i["name"], i["value"]) for i in g["insiders"]) for g in cand}
     B_ = {(f["mail_date"], f["ticker"]): sorted((i["sec_link"], i["name"], i["value"]) for i in f["insiders"]) for f in v1["fichas"]}
     escribir("caso_E_compras_perdidas_por_el_original.csv", perdidas_e,
@@ -437,6 +442,7 @@ def main():
 
     resumen_json = {
         "version_motor": VERSION, "origen_formularios": "S0001", "lineas_P": len(lineas),
+        **({} if COMPARA else {"periodo": PER.NOMBRE}),
         "lineas_por_tabla": dict(Counter(l["tabla"] for l in lineas)),
         "lineas_por_tipo_formulario": dict(sorted(Counter(l["tipo_formulario"] for l in lineas).items())),
         "categorias_no_derivados": dict(Counter(l["categoria"] for l in lineas if l["tabla"] == "ND").most_common()),
@@ -461,17 +467,17 @@ def main():
     (OUT / "resumen_f21.json").write_text(json.dumps(resumen_json, indent=1, ensure_ascii=False, default=str))
     # manifiesto: entradas y salidas
     man = []
-    for p in sorted((REPO / "auditoria" / "datos_fase1" / "S0001").rglob("*")) + sorted(
-            (REPO / "auditoria" / "datos_fase1" / "S0002").rglob("*")):
+    for p in sorted(PER.datos("formularios").rglob("*")) + sorted(PER.datos("presentaciones").rglob("*")):
         if p.is_file():
             man.append({"rol": "entrada", "ruta": p.relative_to(REPO).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)})
-    for p in (ORIG / "candidatas.json", ORIG / "puntuadas.json", REPO / "auditoria/runs/E0001_original/operaciones.csv"):
+    for p in ((ORIG / "candidatas.json", ORIG / "puntuadas.json", REPO / "auditoria/runs/E0001_original/operaciones.csv")
+              if COMPARA else ()):
         man.append({"rol": "entrada (solo comparación)", "ruta": p.relative_to(REPO).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)})
-    for p in sorted(list((REPO / "auditoria" / "motor").glob("*.py")) + [Path(__file__)]):
+    for p in sorted(list((REPO / "auditoria" / "motor").glob("*.py")) + [Path(__file__), Path(PER.__file__)]):
         man.append({"rol": "código", "ruta": p.relative_to(REPO).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)})
     for p in sorted(OUT.iterdir()):
         if p.name != "MANIFEST_F21.csv" and p.is_file():
-            man.append({"rol": "salida", "ruta": p.relative_to(REPO).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)})
+            man.append({"rol": "salida", "ruta": p.relative_to(REPO).as_posix() if p.is_relative_to(REPO) else p.as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)})
     escribir("MANIFEST_F21.csv", man, ["rol", "ruta", "bytes", "sha256"])
     print(json.dumps({k: resumen_json[k] for k in ("lineas_P", "reproduccion_original", "caso_E_filas_perdidas_por_el_original")},
                      ensure_ascii=False, default=str))
