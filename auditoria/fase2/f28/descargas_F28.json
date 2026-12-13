@@ -1,0 +1,24 @@
+{
+ "descargas": {
+  "S0007": "2026-12-13T19:13:51+00:00",
+  "S0008": "2026-12-13T19:42:49+00:00",
+  "S0009": "2026-12-13T20:03:49+00:00",
+  "X0003": "2026-12-13T20:04:25+00:00",
+  "yahoo": {
+   "simbolos_pedidos": 7692,
+   "por_estado": {
+    "200": 4684,
+    "404": 3008
+   },
+   "reintento_por_truncamiento": 138,
+   "criterio_reintento": "respuesta 200 cuya primera sesión llega más de 30 días después de firstTradeDate (o estado distinto de 200/404)",
+   "primera_descarga_utc": "2026-12-13T19:14:42+00:00",
+   "ultima_descarga_utc": "2026-12-13T19:37:58+00:00"
+  }
+ },
+ "parametros_de_la_apertura": {
+  "AUDITORIA_FECHA_IDENTIDAD": "2026-12-13 (company_tickers de S0007)",
+  "AUDITORIA_FIN_DESCARGA_YAHOO": "2026-12-11 (última sesión antes de la descarga del domingo 13/12; misma convención que desarrollo)"
+ },
+ "ficheros_en_manifiesto": 7856
+}
