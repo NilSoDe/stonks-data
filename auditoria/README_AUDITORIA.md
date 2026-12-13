@@ -111,3 +111,21 @@ python3 -I auditoria/scripts/fase2/f23_manifiesto.py
 
 Las salidas públicas (`auditoria/fase2/f23/`) solo llevan estados, motivos, fechas y fuentes. Las métricas derivadas de
 los precios de Yahoo (capitalización, liquidez, persecución, distancia al máximo y potencial) van a la carpeta privada.
+
+## Motor de cartera USD (F2.4)
+
+`motor/cartera.py` simula la cuenta con un solo bucle diario y opciones que cambian una regla cada una. La configuración
+`ORIGINAL` repite `afinar.run()` (E0001, igualdad exacta); `CORREGIDO` aplica F2.0 §4.7, D10 y D13: compras en la apertura
+con el 2 % del patrimonio de ayer, ventas al cierre tras 21 sesiones con el efectivo disponible en la apertura siguiente,
+reserva SPY/BIL con una orden neta por sesión en la apertura, acciones enteras, 0,1 % en todas las órdenes, céntimos,
+splits y dividendos explícitos (derecho en la fecha ex, efectivo 45 días después) y salida forzada al último cierre si la
+serie termina.
+
+```
+python3 -I auditoria/scripts/fase2/f24_cartera.py <privado F2.2> <privado F2.4 nuevo>   # lee S0001 y prices.pkl (~1 min)
+python3 -I auditoria/scripts/fase2/f24_manifiesto.py
+```
+
+Si cambia `motor/`, hay que regenerar también `MANIFEST_F21` (`f21_dedup.py`), `MANIFEST_F22` y `MANIFEST_F23`.
+Las salidas públicas (`auditoria/fase2/f24/`) llevan importes, fechas, motivos, libro diario y diario de efectivo; el
+precio y el número de acciones de cada operación van a la carpeta privada.
