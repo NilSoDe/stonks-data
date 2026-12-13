@@ -1,0 +1,10 @@
+{
+ "id": "S0008",
+ "tarea": "xbrl_companyfacts",
+ "parametros": {
+  "origen": "S0001",
+  "desde": "2017-09-01",
+  "hasta": "2021-09-30"
+ },
+ "motivo": "F2.8 (periodo sellado): acciones en circulación XBRL con fecha de referencia y de presentación"
+}
