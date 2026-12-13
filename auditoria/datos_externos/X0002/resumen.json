@@ -1,0 +1,19 @@
+{
+ "ficheros": {
+  "ecb_api_EST_B.EU000A2X2A25.WT.csv": {
+   "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata",
+   "estado": 200,
+   "bytes": 572505,
+   "sha256": "d913a7b5cce0313ae7e7ec8fd88b36f637a23fb4ff8b2445a91babcf9b8724f2",
+   "last_modified": "Fri, 11 Dec 2026 07:05:26 GMT"
+  }
+ },
+ "observaciones": 1844,
+ "primera": "2019-10-01",
+ "ultima": "2026-12-10",
+ "id": "X0002",
+ "tarea": "ecb_estr",
+ "parametros": {},
+ "inicio_utc": "2026-12-13T15:30:47+00:00",
+ "fin_utc": "2026-12-13T15:30:48+00:00"
+}
