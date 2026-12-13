@@ -1,0 +1,11 @@
+{
+ "id": "S0009",
+ "tarea": "sec_eventos",
+ "parametros": {
+  "origen": "S0001",
+  "identidad": "S0007",
+  "desde": "2017-09-01",
+  "hasta": "2021-09-30"
+ },
+ "motivo": "F2.8 (periodo sellado): fusiones, ofertas, registros y bajas, salidas a bolsa y 8-K de sucesión de los emisores con compras"
+}
