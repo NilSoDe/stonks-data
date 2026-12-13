@@ -20,9 +20,14 @@ Opciones (cfg):
     acciones       "fracciones" (original) | "enteras" (D13)
     comisiones     "original": 0,1 % descontado del importe en compras y ventas de valores, reserva sin coste
                    "todas": 0,1 % sobre el valor negociado en todas las órdenes, también las de reserva
+                   "ninguna": sin comisiones (solo la capa bruta de F2.5, como referencia)
     redondeo       False (original) | True: cada movimiento de efectivo se redondea al céntimo
     en_cartera     "simbolo" (original) | "cik": un cambio de ticker mantiene la posición
     castigo_forzada  fracción que se resta al valor de una salida forzada por fin de serie (sensibilidad; 0 por defecto)
+    activos_reserva  (activo con filtro activado, activo con filtro desactivado); por defecto ("SPY", "BIL")
+    retencion_dividendos  fracción retenida en origen sobre cada dividendo (0 por defecto; F2.5: 15 %)
+    diferencial_estimado  True: además, la mitad del diferencial estimado (Corwin-Schultz) en cada orden de acciones (F2.5)
+    deslizamiento_pb  puntos básicos de peor precio en cada orden (compra más cara, venta más barata; 0 por defecto)
     dias_cobro_dividendo  días naturales entre la fecha ex y la disponibilidad del efectivo (Yahoo no da la fecha
                    de pago; supuesto declarado). El derecho cuenta en el patrimonio desde la fecha ex (D10).
 
@@ -88,6 +93,8 @@ class DatosF22:
         self.almacen, self.fechas = almacen, list(cal)
         self.dividendos = dividendos  # símbolo -> [(fecha ex, dividendo nominal)]
         self._c = {}
+        self._cs = {}
+        self.sin_diferencial = set()
 
     def serie(self, sym):
         if sym in self._c:
@@ -99,11 +106,16 @@ class DatosF22:
         n = len(self.fechas)
         o = np.full(n, np.nan)
         c = np.full(n, np.nan)
+        hi = np.full(n, np.nan)
+        lo = np.full(n, np.nan)
         pos = {d: k for k, d in enumerate(s.fechas)}
+        with np.errstate(divide="ignore", invalid="ignore"):
+            aj = np.where(s.close_n > 0, s.close_aj / s.close_n, np.nan)  # escala común entre días (splits)
         for i, d in enumerate(self.fechas):
             k = pos.get(d)
             if k is not None:
                 o[i], c[i] = s.open_n[k], s.close_n[k]
+                hi[i], lo[i] = s.high_n[k] * aj[k], s.low_n[k] * aj[k]
         sp, dv = {}, {}
         for d, r in s.splits:
             i = bisect_left(self.fechas, d)
@@ -114,10 +126,42 @@ class DatosF22:
             if i < n and self.fechas[i] == d:
                 dv[i] = dv.get(i, 0.0) + a
         ultimo = s.fechas[-1] if s.fechas else ""
-        self._c[sym] = {"open": o, "close": c, "splits": sp, "div": dv, "ultimo_dia": ultimo,
+        self._c[sym] = {"open": o, "close": c, "high_aj": hi, "low_aj": lo, "splits": sp, "div": dv, "ultimo_dia": ultimo,
                         "ultimo_idx": bisect_left(self.fechas, ultimo) if ultimo and ultimo < self.fechas[-1] else n,
                         "close_tr": None}
         return self._c[sym]
+
+    def medio_diferencial(self, sym, i, ventana=21):
+        """Mitad del diferencial compra-venta estimado para la sesión i con el estimador de Corwin y Schultz (2012) sobre
+        máximos y mínimos diarios: media de las estimaciones de pares de sesiones consecutivas de las `ventana` sesiones
+        anteriores a i (las negativas cuentan 0). Solo usa datos anteriores a la sesión. Sin datos suficientes: 0 y se
+        cuenta en `sin_diferencial`."""
+        clave = (sym, ventana)
+        if clave not in self._cs:
+            s = self.serie(sym)
+            n = len(self.fechas)
+            est = np.full(n, np.nan)
+            if s is not None:
+                h, l = s["high_aj"], s["low_aj"]
+                k = 3 - 2 * math.sqrt(2)
+                with np.errstate(divide="ignore", invalid="ignore"):
+                    b = np.log(h / l) ** 2
+                    beta = b[:-1] + b[1:]
+                    gam = np.log(np.fmax(h[:-1], h[1:]) / np.fmin(l[:-1], l[1:])) ** 2
+                    alfa = (np.sqrt(2 * beta) - np.sqrt(beta)) / k - np.sqrt(gam / k)
+                    S = 2 * (np.exp(alfa) - 1) / (1 + np.exp(alfa))
+                S = np.where(np.isfinite(S), np.maximum(S, 0.0), np.nan)  # S[t] usa las sesiones t y t+1
+                for j in range(n):
+                    w = S[max(0, j - ventana):max(0, j - 1)]  # pares que terminan como tarde en j-1
+                    w = w[~np.isnan(w)]
+                    if len(w):
+                        est[j] = float(w.mean()) / 2
+            self._cs[clave] = est
+        v = self._cs[clave][i]
+        if np.isnan(v):
+            self.sin_diferencial.add((sym, i))
+            return 0.0
+        return v
 
     def reserva(self, sym):
         s = self.almacen(sym)
@@ -146,12 +190,23 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
     for s in senales:
         by_day.setdefault(s["i0"], []).append(s)
     res_o, res_c = {}, {}
-    for sym in ("SPY", "BIL"):
+    ON, OFF = cfg.get("activos_reserva", ("SPY", "BIL"))
+    ret_div = cfg.get("retencion_dividendos", 0.0)
+    slip = cfg.get("deslizamiento_pb", 0.0) / 10_000
+    fee = 0.0 if cfg["comisiones"] == "ninguna" else FEE
+    dif = cfg.get("diferencial_estimado", False)
+
+    def sl(sym):
+        """Fracción de peor precio por lado en la sesión i: deslizamiento fijo más, si se pide, la mitad del diferencial
+        estimado con datos anteriores a la sesión (Corwin-Schultz, DatosF22.medio_diferencial), solo en acciones: en los ETF
+        de reserva el estimador no es fiable con los máximos y mínimos de Yahoo (F2.5)."""
+        return slip + (datos.medio_diferencial(sym, i) if dif and sym not in (ON, OFF) else 0.0)
+    for sym in (ON, OFF):
         res_o[sym], res_c[sym] = datos.reserva(sym) if cfg["reserva"] != "ordenes" or cfg["datos"] == "pkl" else (None, None)
     cash = capital
     pos, ops, omitidas, dias, flujo = [], [], [], [], []
-    reserva = {"SPY": 0.0, "BIL": 0.0}  # acciones del ETF de reserva (modo órdenes)
-    res_ult = {"SPY": 0.0, "BIL": 0.0}  # último cierre conocido del ETF de reserva
+    reserva = {ON: 0.0, OFF: 0.0}  # acciones del ETF de reserva (modo órdenes)
+    res_ult = {ON: 0.0, OFF: 0.0}  # último cierre conocido del ETF de reserva
     pendientes = []  # dividendos devengados: (fecha disponible, importe, origen)
     eq_prev = capital
 
@@ -180,8 +235,17 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
             return _r(p["sh"] * p["last"] * p["s"]["entry"], red)
         return _r(p["sh"] * p["last"], red)
 
+    def cierre_res(s):
+        c = precio_res(s, i, "close")
+        return c if c > 0 else res_ult[s]  # día sin sesión en la bolsa del ETF: último cierre conocido
+
     def valor_reserva():
-        return sum(_r(reserva[s] * precio_res(s, i, "close"), red) for s in reserva if reserva[s])
+        return sum(_r(reserva[s] * cierre_res(s), red) for s in reserva if reserva[s])
+
+    def coste_salida(v, sym):
+        """Coste de liquidar hoy un valor de mercado v: deslizamiento y comisión de la orden de venta."""
+        neto = _r(v * (1 - sl(sym)), red)
+        return _r(v - neto + _r(neto * fee, red), red)
 
     def precio_res(sym, i, cual):
         if cfg["datos"] == "pkl" or cfg["reserva"] != "ordenes":
@@ -192,7 +256,7 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
     for i in range(n):
         d = fechas[i]
         div_dia = com_dia = 0.0
-        activo = "SPY" if estado[i] else "BIL"
+        activo = ON if estado[i] else OFF
         # --- antes de la apertura: splits, dividendos devengados y cobros ---
         if cfg["datos"] == "f22":
             for p in pos:
@@ -211,10 +275,12 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
                     elif cfg["acciones"] == "enteras":
                         p["sh"] = float(round(p["sh"]))
                 if i in s["div"] and p["sh"] > 0:
-                    imp = _r(p["sh"] * s["div"][i], red)
+                    bruto = _r(p["sh"] * s["div"][i], red)
+                    ret = _r(bruto * ret_div, red)
                     disp = (date.fromisoformat(d) + timedelta(days=cfg["dias_cobro_dividendo"])).isoformat()
-                    pendientes.append([disp, imp, p["id"]])
-                    p["dividendos"] += imp
+                    pendientes.append([disp, bruto - ret, p["id"], bruto, ret])
+                    p["dividendos"] += bruto - ret
+                    p["retencion"] = p.get("retencion", 0.0) + ret
             if cfg["reserva"] == "ordenes":
                 for sym in reserva:
                     s = serie(sym)
@@ -226,13 +292,18 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
                             if frac > 1e-9:
                                 mover("efectivo por fracción", frac * res_ult[sym] / s["splits"][i], d, sym)
                     if reserva[sym] and i in s["div"]:
-                        imp = _r(reserva[sym] * s["div"][i], red)
+                        bruto = _r(reserva[sym] * s["div"][i], red)
+                        ret = _r(bruto * ret_div, red)
                         disp = (date.fromisoformat(d) + timedelta(days=cfg["dias_cobro_dividendo"])).isoformat()
-                        pendientes.append([disp, imp, sym])
+                        pendientes.append([disp, bruto - ret, sym, bruto, ret])
             keep = []
             for x in pendientes:
                 if x[0] <= d:
-                    mover("dividendo", x[1], d, x[2])
+                    if x[4]:  # retención en origen: dos movimientos, bruto y retención
+                        mover("dividendo", x[3], d, x[2])
+                        mover("retención", -x[4], d, x[2])
+                    else:
+                        mover("dividendo", x[1], d, x[2])
                     div_dia += x[1]
                 else:
                     keep.append(x)
@@ -244,10 +315,11 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
             crecer(res_o[activo][i] / res_c[activo][i - 1], d, activo)
         # --- reserva con órdenes: las compras de la apertura pueden usar la reserva (neta de su comisión de venta);
         #     la orden neta del ETF se calcula después de las compras ---
-        fr = FEE if cfg["comisiones"] == "todas" else 0.0
+        fr = fee if cfg["comisiones"] in ("todas", "ninguna") else 0.0
         extra = 0.0
         if cfg["reserva"] == "ordenes":
-            extra = sum(reserva[x] * precio_res(x, i, "open") * (1 - fr) for x in reserva if reserva[x])
+            extra = sum(reserva[x] * precio_res(x, i, "open") * (1 - sl(x)) * (1 - fr) for x in reserva
+                        if reserva[x] and precio_res(x, i, "open") > 0)
 
         def salidas():
             nonlocal com_dia
@@ -262,12 +334,12 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
                     p["last"] = rel
                     if k >= SESIONES:
                         if cfg["comisiones"] == "original":  # afinar: la comisión va descontada del importe
-                            bruto = p["sh"] * rel * p["s"]["entry"] * (1 - FEE)
-                            com = p["sh"] * rel * p["s"]["entry"] * FEE
+                            bruto = p["sh"] * rel * p["s"]["entry"] * (1 - fee)
+                            com = p["sh"] * rel * p["s"]["entry"] * fee
                             mover("venta", bruto, d, p["id"])
                         else:
                             valor = _r(p["sh"] * rel * p["s"]["entry"], red)
-                            com = _r(valor * FEE, red)
+                            com = _r(valor * fee, red)
                             mover("venta", valor, d, p["id"])
                             mover("comisión", -com, d, p["id"])
                             bruto = valor - com
@@ -284,24 +356,24 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
                     p["last"] = c
                 forzada = i >= s["ultimo_idx"] and np.isnan(c)
                 if k >= SESIONES and (not np.isnan(c) or forzada):
-                    valor = _r(p["sh"] * p["last"] * ((1 - cfg.get("castigo_forzada", 0.0)) if np.isnan(c) else 1.0), red)
-                    com = _r(valor * FEE, red)
+                    valor = _r(p["sh"] * p["last"] * ((1 - cfg.get("castigo_forzada", 0.0)) if np.isnan(c) else 1.0) * (1 - sl(p["s"]["simbolo"])), red)
+                    com = _r(valor * fee, red)
                     mover("venta", valor, d, p["id"])
                     mover("comisión", -com, d, p["id"])
                     com_dia += com
                     p.update(salida=d, sesiones=k, valor_salida=valor - com, comision_salida=com,
                              motivo_salida="FORCED_EXIT_END_OF_SERIES" if np.isnan(c) else "TIME_EXIT_21",
-                             precio_salida=p["last"])
+                             precio_salida=p["last"] * (1 - sl(p["s"]["simbolo"])))
                     ops.append(p)
                 else:
                     if forzada and k < SESIONES:  # la serie terminó: se cierra al último cierre conocido
-                        valor = _r(p["sh"] * p["last"] * (1 - cfg.get("castigo_forzada", 0.0)), red)
-                        com = _r(valor * FEE, red)
+                        valor = _r(p["sh"] * p["last"] * (1 - cfg.get("castigo_forzada", 0.0)) * (1 - sl(p["s"]["simbolo"])), red)
+                        com = _r(valor * fee, red)
                         mover("venta", valor, d, p["id"])
                         mover("comisión", -com, d, p["id"])
                         com_dia += com
                         p.update(salida=d, sesiones=k, valor_salida=valor - com, comision_salida=com,
-                                 motivo_salida="FORCED_EXIT_END_OF_SERIES", precio_salida=p["last"])
+                                 motivo_salida="FORCED_EXIT_END_OF_SERIES", precio_salida=p["last"] * (1 - sl(p["s"]["simbolo"])))
                         ops.append(p)
                         continue
                     keep.append(p)
@@ -334,21 +406,21 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
             if cfg["datos"] == "pkl":
                 precio = s["entry"]
             else:
-                precio = serie(s["simbolo"])["open"][i]
+                precio = serie(s["simbolo"])["open"][i] * (1 + sl(s["simbolo"]))
                 if not precio > 0:
                     omitidas.append({"clave": s["clave"], "fecha": d, "motivo": "NO_TRADE_ON_ENTRY_DAY"})
                     continue
             if cfg["comisiones"] == "original":
-                sh = amt * (1 - FEE) / precio
+                sh = amt * (1 - fee) / precio
                 if cfg["acciones"] == "enteras":
                     sh = math.floor(sh)
-                coste, com = (amt * (1 - FEE), amt * FEE) if cfg["acciones"] == "fracciones" else (sh * precio, sh * precio * FEE / (1 - FEE))
+                coste, com = (amt * (1 - fee), amt * fee) if cfg["acciones"] == "fracciones" else (sh * precio, sh * precio * fee / (1 - fee))
             else:
-                sh = amt / (precio * (1 + FEE))
+                sh = amt / (precio * (1 + fee))
                 if cfg["acciones"] == "enteras":
                     sh = math.floor(sh)
                 coste = _r(sh * precio, red)
-                com = _r(coste * FEE, red)
+                com = _r(coste * fee, red)
             if sh <= 0 or (cfg["acciones"] == "enteras" and sh < 1):
                 omitidas.append({"clave": s["clave"], "fecha": d, "motivo": "BELOW_ONE_SHARE"})
                 continue
@@ -368,38 +440,40 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
         # --- reserva con órdenes: una orden neta por activo en la apertura (D13) ---
         if cfg["reserva"] == "ordenes":
             for x in reserva:  # cambio de filtro: se vende entero el activo que deja de ser la reserva
-                if x != activo and reserva[x]:
-                    v = mover("venta reserva", reserva[x] * precio_res(x, i, "open"), d, x)
+                if x != activo and reserva[x] and precio_res(x, i, "open") > 0:
+                    v = mover("venta reserva", reserva[x] * precio_res(x, i, "open") * (1 - sl(x)), d, x)
                     c = _r(v * fr, red)
                     if c:
                         mover("comisión", -c, d, x)
                         com_dia += c
                     reserva[x] = 0.0
             po = precio_res(activo, i, "open")
-            assert po > 0, (d, activo)
-            R = reserva[activo]
-            A = cash + R * po  # efectivo si se vendiera toda la reserva sin coste
-            N = (A + R * po * fr) / (po * (1 + fr))
-            if N < R:
-                N = (A - R * po * fr) / (po * (1 - fr))
-            if cfg["acciones"] == "enteras":
-                N = float(math.floor(N + 1e-9))
-            elif cash >= 0 and 0 < (N - R) * po < 1.0:
-                N = R  # sin orden por menos de 1 USD de efectivo libre
-            N = max(N, 0.0)
+            if po > 0:  # sin sesión en la bolsa del ETF no hay orden: el efectivo espera a la siguiente
+                pb, ps = po * (1 + sl(activo)), po * (1 - sl(activo))
+                R = reserva[activo]
+                A = cash + R * pb  # efectivo si se vendiera toda la reserva sin coste
+                N = (A + R * pb * fr) / (pb * (1 + fr))
+                if N < R:
+                    A = cash + R * ps
+                    N = (A - R * ps * fr) / (ps * (1 - fr))
+                if cfg["acciones"] == "enteras":
+                    N = float(math.floor(N + 1e-9))
+                elif cash >= 0 and 0 < (N - R) * pb < 1.0:
+                    N = R  # sin orden por menos de 1 USD de efectivo libre
+                N = max(N, 0.0)
 
-            def efectivo_tras(N):
-                v = _r(-(N - R) * po, red)
-                return cash + v - _r(abs(v) * fr, red)
-            while N > 0 and efectivo_tras(N) < 0:  # céntimos de redondeo: se reduce la orden hasta no descubrir la cuenta
-                N = max(N - (1.0 if cfg["acciones"] == "enteras" else 0.01 / po), 0.0)
-            if N != R:
-                v = mover("compra reserva" if N > R else "venta reserva", -(N - R) * po, d, activo)
-                c = _r(abs(v) * fr, red)
-                if c:
-                    mover("comisión", -c, d, activo)
-                    com_dia += c
-            reserva[activo] = N
+                def efectivo_tras(N):
+                    v = _r(-(N - R) * (pb if N > R else ps), red)
+                    return cash + v - _r(abs(v) * fr, red)
+                while N > 0 and efectivo_tras(N) < 0:  # céntimos de redondeo: se reduce la orden hasta no descubrir la cuenta
+                    N = max(N - (1.0 if cfg["acciones"] == "enteras" else 0.01 / po), 0.0)
+                if N != R:
+                    v = mover("compra reserva" if N > R else "venta reserva", -(N - R) * (pb if N > R else ps), d, activo)
+                    c = _r(abs(v) * fr, red)
+                    if c:
+                        mover("comisión", -c, d, activo)
+                        com_dia += c
+                reserva[activo] = N
         elif cfg["reserva"] == "continua_sin_intradia":
             crecer(res_c[activo][i] / res_o[activo][i], d, activo)
         # --- ventas al cierre ---
@@ -414,6 +488,9 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
         dias.append({"fecha": d, "patrimonio": eq, "efectivo": cash, "posiciones": sum(valor_pos(p) for p in pos),
                      "reserva": valor_reserva() if cfg["reserva"] == "ordenes" else 0.0,
                      "dividendos_pendientes": sum(x[1] for x in pendientes), "n_posiciones": len(pos),
+                     "coste_liquidacion_posiciones": sum(coste_salida(valor_pos(p), p["s"]["simbolo"]) for p in pos),
+                     "coste_liquidacion_reserva": (sum(coste_salida(_r(reserva[x] * cierre_res(x), red), x) for x in reserva if reserva[x])
+                                                   if cfg["reserva"] == "ordenes" else 0.0),
                      "filtro": bool(estado[i]), "activo_reserva": activo, "comisiones_dia": com_dia, "dividendos_cobrados_dia": div_dia})
         eq_prev = eq
     for p in pos:

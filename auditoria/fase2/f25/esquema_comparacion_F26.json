@@ -1,0 +1,55 @@
+{
+ "objetivo": "Aislar el valor incremental de las señales frente a mantener el capital en la reserva, después de todos los costes.",
+ "condiciones_comunes": {
+  "periodo": "01/10/2021 - 30/09/2026 (sesiones de EE. UU.)",
+  "capital": "10.000 EUR",
+  "cuenta": "multidivisa, saldo operativo en la divisa del instrumento, valoración diaria en EUR con el tipo BCE (motor/divisa.py)",
+  "comision": "0,1 % por orden ejecutada, cada compra y cada venta",
+  "coste_conversion": "0,25 % (supuesto), sensibilidades 0 / 0,1 / 0,5 %",
+  "acciones": "enteras",
+  "dividendos": "retención 15 % en EE. UU., cobro 45 días después de la fecha ex",
+  "valoracion": "a mercado y liquidable (costes de salida y conversión)",
+  "periodo_sellado": "no se usa"
+ },
+ "comparacion_fundamental": {
+  "a": "C1 Stonks Reconstruido principal (E4)",
+  "b": "C2 Solo reserva",
+  "medida": "diferencia diaria de patrimonio en EUR (a - b), su acumulado y su distribución; bootstrap por bloques de 21 y 63 sesiones (F2.0 §4.11)",
+  "motivo": "misma reserva, mismo filtro, mismas órdenes y costes: la diferencia solo se debe a las señales"
+ },
+ "comparadores": [
+  {
+   "id": "C1",
+   "nombre": "Stonks Reconstruido principal",
+   "definicion": "escenario E4 de F2.5, sin cambios"
+  },
+  {
+   "id": "C2",
+   "nombre": "Solo reserva con el mismo filtro, órdenes y costes",
+   "definicion": "motor/cartera.simular sin señales con la configuración de E4: CSPX.L con el filtro IWM de 3 cierres activado, IB01.L desactivado, una orden neta por sesión en Londres, 0,1 % por orden"
+  },
+  {
+   "id": "C3",
+   "nombre": "SPY comprar y mantener",
+   "definicion": "compra de SPY en la primera apertura con todo el USD convertido; dividendos netos del 15 % cobrados a 45 días y reinvertidos cuando alcanzan una acción (F2.0 §4.10, 1)"
+  },
+  {
+   "id": "C4",
+   "nombre": "BIL comprar y mantener",
+   "definicion": "igual que C3 con BIL (referencia histórica de EE. UU., D7)"
+  },
+  {
+   "id": "C5",
+   "nombre": "Comparador UCITS para un inversor europeo",
+   "definicion": "SXR8.DE (iShares Core S&P 500 UCITS, acumulación, en EUR en Xetra) comprado en la primera apertura con los 10.000 EUR, sin conversión de divisa; 0,1 % por orden"
+  },
+  {
+   "id": "C6",
+   "nombre": "Mismas señales con la reserva original SPY/BIL",
+   "definicion": "escenario E3 menos el cambio de reserva (E2), para separar el efecto UCITS"
+  }
+ ],
+ "metricas_previstas": "F2.0 §4.11 (CAGR, volatilidad, máxima caída, Sharpe y Sortino con €STR, bootstrap, concentración, DSR como indicio)",
+ "sesgos": "escenarios B y C de supervivencia de F2.3 incorporados como operaciones simuladas; B no es libre de sesgo y C es extremo",
+ "estado": "preparado, sin calcular: los resultados se entregan en F2.6"
+}

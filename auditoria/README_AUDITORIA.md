@@ -129,3 +129,21 @@ python3 -I auditoria/scripts/fase2/f24_manifiesto.py
 Si cambia `motor/`, hay que regenerar también `MANIFEST_F21` (`f21_dedup.py`), `MANIFEST_F22` y `MANIFEST_F23`.
 Las salidas públicas (`auditoria/fase2/f24/`) llevan importes, fechas, motivos, libro diario y diario de efectivo; el
 precio y el número de acciones de cada operación van a la carpeta privada.
+
+## Cuenta en EUR y costes completos (F2.5)
+
+`motor/divisa.py` añade la cuenta multidivisa: 10.000 EUR convertidos a USD antes de la primera apertura (tipo BCE
+publicado antes de la apertura y coste de conversión supuesto), operaciones liquidadas en USD y un libro diario en EUR que
+valora cada componente al tipo BCE del día (o el último publicado, marcado) y separa resultado en USD y efecto del tipo.
+`motor/cartera.py` admite además reserva UCITS (`activos_reserva`), retención de dividendos, deslizamiento por orden,
+diferencial estimado de Corwin-Schultz en acciones y coste de liquidación diario. `motor/comparadores.py` deja preparado
+comprar y mantener para F2.6 (no se calcula en F2.5).
+
+```
+python3 -I auditoria/scripts/fase2/f25_eur.py <privado F2.2> <privado F2.5 nuevo>   # lee S0001 y candidatas.json (~1 min)
+python3 -I auditoria/scripts/fase2/f25_manifiesto.py
+```
+
+Si cambia `motor/`, hay que regenerar también `MANIFEST_F21` a `MANIFEST_F24`. Las salidas públicas
+(`auditoria/fase2/f25/`) llevan importes, libros diarios en USD y EUR, diario de efectivo y conversiones; el precio y el
+número de acciones de cada operación van a la carpeta privada. `esquema_comparacion_F26.json` fija los comparadores de F2.6.

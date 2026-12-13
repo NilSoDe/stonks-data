@@ -30,6 +30,9 @@ class Serie:
         self.open_n = np.array(open_, dtype=float)
         self.close_n = np.array(close, dtype=float)
         self.close_tr = self.close_n.copy()
+        self.close_aj = self.close_n.copy()
+        self.high_n = self.close_n.copy()
+        self.low_n = self.close_n.copy()
         self.splits = list(splits)
 
 
