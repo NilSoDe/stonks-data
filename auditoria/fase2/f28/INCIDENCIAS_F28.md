@@ -61,3 +61,7 @@ Los controles de calidad del §7 no cubren este caso: no hay ningún mínimo sob
 
 **Qué no se ha hecho.** No se ha corregido ningún dato ni se ha repetido ningún cálculo. Los resultados se publican tal
 como salieron. Cómo seguir es una decisión del responsable del proyecto, que se anotará aquí.
+
+**Decisión del responsable del proyecto (13/12/2026, 20:54 UTC).** Informar la salida mecánica: se mantiene "Sin ventaja
+demostrada" tal como salió, con la advertencia de que C1 y C2 están contaminados por el error desde el 20/02/2019. No se
+corrige la serie de IB01.L ni se repite la prueba. El informe final es `fase2/INFORME_F2.8.md`.
