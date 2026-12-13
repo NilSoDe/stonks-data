@@ -17,7 +17,7 @@ no se ha leído y no se ha ejecutado ningún workflow. Los resultados son descri
   dimensiones a la vez, capitalización, liquidez, sector, tipo de insider, importe y número de insiders no son
   significativos (contrastes conjuntos con p entre 0,13 y 0,97). La única dimensión significativa es el **año de
   entrada** (p < 0,001).
-- **El resultado depende del periodo.** Las entradas de 2021 a 2023 pierden entre un 5 % y un 11 % frente a la reserva;
+- **El resultado depende del periodo.** Las entradas de 2021 a 2023 pierden entre un 4,5 % y un 10,8 % frente a la reserva;
   las de 2025 ganan un 5,7 %. Por la regla de muestra mínima fijada antes (12 meses de entrada), los grupos por año no se
   interpretan solos: un año filtrado por el IWM tiene pocos meses activos y sus operaciones están muy agrupadas en el
   tiempo.
@@ -35,7 +35,7 @@ no se ha leído y no se ha ejecutado ningún workflow. Los resultados son descri
   tickers, acciones corporativas y divisa están corregidos o medidos y no cambian la lectura.
 - **Recomendación**: avanzar a F2.8 como cierre. Consistiría en un registro previo, una única apertura del periodo
   sellado para C1 frente a C2 con las reglas fijadas, y el veredicto. No se espera que cambie la conclusión. Su valor
-  está en cerrar la auditoría con una prueba fuera de la muestra contaminada.
+  está en cerrar la auditoría con una prueba fuera de la muestra en la que se eligieron las reglas.
 - Conciliación al céntimo en todas las subcarteras (principal y con analistas), 161 tests pasan (11 nuevos) y salidas
   idénticas con dos semillas de hash.
 
@@ -265,7 +265,9 @@ dentro de su dimensión (p 0,074) y es esperable entre 30 coeficientes.
 
 **Diagnóstico de selección** (Stonks Sensibilidad). Exceso hipotético de cada señal principal: de la apertura de entrada
 al cierre 21 sesiones después, con precios ajustados por splits, sin dividendos ni comisiones, frente a CSPX.L en la misma
-ventana, según lo que hizo el motor con la señal.
+ventana, según lo que hizo el motor con la señal. Quedan fuera 244 señales sin ventana completa: las
+de las últimas 21 sesiones del periodo y las que caen en un día sin sesión de CSPX.L o sin precio en una de las dos
+fechas.
 
 | Señales | N | Media | Mediana | Acierto | t (emisor y mes) | Meses |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -319,7 +321,7 @@ Documentar un sesgo no es corregirlo: la columna de corrección dice qué se ha 
 
 | Sesgo | ¿Presente? | Dirección | Magnitud medida | ¿Corregible con los datos disponibles? | Incertidumbre restante | ¿Cambia F2.6? |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1. Anticipación (look-ahead) | En el original, sí (dimensionado con el patrimonio del día, filtro del mismo día en la primera sesión, F2-24). En C1, no detectado. En A1, sí: foto actual de analistas | A favor | Original: puente B1 a B4 de F2.4 (-27,55; +82,09; +207,42; -111,85 USD). C1: 0 de 3.495 señales con aceptación de la SEC en o después de la apertura de entrada; 0 con XBRL publicado después del mail; régimen con el cierre previo | En C1, sí y está corregido. En A1, no: no hay historial gratuito de analistas con fecha | Baja en C1. Alta en A1 | No. Afecta a A1, que queda fuera del resultado principal |
+| 1. Anticipación (look-ahead) | En el original, sí (dimensionado con el patrimonio del día, filtro del mismo día en la primera sesión, F2-24). En C1, no detectado. En A1, sí: foto actual de analistas | A favor, pequeña | Original: dimensionar con el patrimonio del día anterior resta 27,55 USD (B1 de F2.4). C1: 0 de 3.495 señales con aceptación de la SEC en o después de la apertura de entrada; 0 con XBRL publicado después del mail; régimen con el cierre previo | En C1, sí y está corregido. En A1, no: no hay historial gratuito de analistas con fecha | Baja en C1. Alta en A1 | No. Afecta a A1, que queda fuera del resultado principal |
 | 2. Supervivencia | Sí: 1.698 fichas de v3c sin evaluar (1.232 sin precio, 203 truncadas, 263 con identidad dudosa) | Probablemente a favor: quiebras y deslistados faltan. Las fusiones podrían ir en contra si la prima cae dentro de las 21 sesiones | Escenario B, mediana 8.952,74 EUR (-3.643 frente a C1). Escenario C, entre 3.923 y 4.050 EUR. Para que C1 con las ausentes igualara a C2, las ausentes tendrían que ganar de media +4,3 % en 21 sesiones (las observadas -0,2 % bruto). Grupo de identidad recuperada con otro símbolo: -8,6 % por operación | No: faltan los precios de las cotizaciones desaparecidas. Solo hay escenarios | Alta en la magnitud. Baja en la dirección | No. Lo refuerza: el C1 observado es probablemente una cota superior |
 | 3. Selección | Limitado: qué señales se ejecutan depende del orden, el efectivo, el filtro y las posiciones abiertas | Neutra o ligeramente en contra de la estrategia | Exceso hipotético a 21 sesiones: ejecutadas -0,8 % frente a -0,3 % de todas (diferencia no significativa). Sin efectivo, +5,2 % en 8 meses (muestra insuficiente) | Sí, medido con precios disponibles (Stonks Sensibilidad) | La de las 204 señales sin efectivo, concentradas en el tiempo | No |
 | 4. Data snooping | Sí, en Stonks Original: la configuración se eligió entre 720 con el mismo periodo 2021-2026. F2.7 también hace 55 comparaciones | A favor | Original: la elegida queda en el puesto 155 de 720 (20.494,75 USD frente a una mediana de 16.930). Sharpe deflactado de C1, 0,003 (F2.6). En F2.7, criterios fijados antes y ajuste de Holm y Benjamini-Hochberg | Solo con datos fuera de la muestra: el periodo sellado (F2.8) | Alta hasta F2.8 | No. Lo refuerza: el resultado es negativo incluso con la ventaja de la selección |
