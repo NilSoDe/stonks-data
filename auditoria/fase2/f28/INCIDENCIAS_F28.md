@@ -39,3 +39,25 @@ usan.
 `f22_identidad.py` escribe la etiqueta de estado "vigente hoy (tabla ticker-CIK de la SEC, 12/12/2026)". En el periodo
 sellado la tabla es la de S0007 (13/12/2026). Es solo el texto de la etiqueta; no se cambia para no tocar código que no
 falla.
+
+## I-02 · 13/12/2026 · Dos cotizaciones erróneas de IB01.L en Yahoo invalidan C1 y C2
+
+**Qué pasó.** La ejecución sellada completa (commit fe7d11e, 20:25-20:46 UTC; `incidencias/I-02_cadena.log`) terminó sin
+errores y escribió resultados en `sellado/f28/resultados/`. C2, que solo tiene la reserva de ETF, termina en
+265.708,73 EUR desde 10.000 EUR. Es imposible para CSPX.L, IB01.L y efectivo en cuatro años.
+
+**Causa.** La serie de Yahoo de IB01.L tiene en sus dos primeras sesiones (20 y 21/02/2019) un precio de 0,252162 USD,
+sin volumen, y desde el 22/02/2019 uno de 5,0025 USD (el nivel real antes de su consolidación 1:19,8285 del 26/07/2021,
+que sí está registrada). El 20/02/2019, con el filtro desactivado, C1 y C2 compran IB01.L a 0,252162: unas 20 veces más
+participaciones de las que el dinero permitía. El 22/02/2019 esas participaciones se valoran a 5,0025 y el patrimonio
+salta de 11.478,40 a 228.295,28 EUR en C2 (de 12.214,74 a 242.938,46 en C1). La contabilidad cuadra al céntimo, por eso
+ningún control de conciliación lo detecta. Es el único salto de más del 12 % en las series de reserva y de filtro del
+periodo (CSPX.L, IB01.L, SPY, BIL; IWM solo tiene la caída real del 16/03/2020).
+
+**Efecto.** Desde el 20/02/2019, C1, C2, C1 − C2, el intervalo, la supervivencia, los costes y los contrastes A y B
+dependen sobre todo de cuánto dinero había en la reserva ese día, no de las señales. La salida mecánica de la regla del
+§6 ("Sin ventaja demostrada", C1 − C2 = +17.128,85 EUR con un intervalo de −6,6 M a +31,4 M EUR) no es un juicio fiable.
+Los controles de calidad del §7 no cubren este caso: no hay ningún mínimo sobre la coherencia de los precios de la reserva.
+
+**Qué no se ha hecho.** No se ha corregido ningún dato ni se ha repetido ningún cálculo. Los resultados se publican tal
+como salieron. Cómo seguir es una decisión del responsable del proyecto, que se anotará aquí.

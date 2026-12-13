@@ -1,0 +1,22 @@
+perdida_supuesta,categoria,fichas,operaciones_sinteticas,resultado_sinteticas_usd,final_eur,liquidable_eur,menos_c1_eur,menos_c2_eur,conciliacion_ok
+-0.25,todas,3336,924,-87601.22,4092.79,4078.81,-278744.79,-261615.94,True
+-0.25,identidad dudosa,194,96,-69008.08,178240.86,177629.88,-104596.72,-87467.87,True
+-0.25,serie truncada,374,164,-71036.92,128861.22,128419.43,-153976.36,-136847.51,True
+-0.25,sin precio: baja sin causa estructurada,108,61,-45947.27,210629.17,209907.38,-72208.41,-55079.56,True
+-0.25,"sin precio: fusión, adquisición u oferta",2143,785,-83700.34,7731.67,7705.12,-275105.91,-257977.06,True
+-0.25,sin precio: quiebra,498,185,-75933.41,113573.21,113178.06,-169264.37,-152135.52,True
+-0.25,sin precio: sin evento SEC,19,11,-9314.75,269063.35,268141.04,-13774.23,3354.62,True
+-0.5,todas,3336,400,-83098.55,3944.56,3931.42,-278893.02,-261764.17,True
+-0.5,identidad dudosa,194,96,-105826.94,113558.43,113169.53,-169279.15,-152150.3,True
+-0.5,serie truncada,374,165,-94449.64,65914.27,65688.6,-216923.31,-199794.46,True
+-0.5,sin precio: baja sin causa estructurada,108,61,-77306.66,158520.1,157976.98,-124317.48,-107188.63,True
+-0.5,"sin precio: fusión, adquisición u oferta",2143,427,-89467.6,3855.13,3842.24,-278982.45,-261853.6,True
+-0.5,sin precio: quiebra,498,185,-102216.14,57589.0,57389.05,-225248.58,-208119.73,True
+-0.5,sin precio: sin evento SEC,19,11,-17853.4,254874.66,254000.74,-27962.92,-10834.07,True
+-1.0,todas,3336,167,-52547.25,3316.77,3305.77,-279520.81,-262391.96,True
+-1.0,identidad dudosa,194,96,-128793.68,46354.56,46195.99,-236483.02,-219354.17,True
+-1.0,serie truncada,374,164,-73810.15,14956.4,14905.55,-267881.18,-250752.33,True
+-1.0,sin precio: baja sin causa estructurada,108,61,-108498.94,87807.13,87506.45,-195030.45,-177901.6,True
+-1.0,"sin precio: fusión, adquisición u oferta",2143,193,-70663.54,3952.45,3938.91,-278885.13,-261756.28,True
+-1.0,sin precio: quiebra,498,181,-80606.63,11852.09,11811.16,-270985.49,-253856.64,True
+-1.0,sin precio: sin evento SEC,19,11,-33830.42,231498.77,230705.1,-51338.81,-34209.96,True

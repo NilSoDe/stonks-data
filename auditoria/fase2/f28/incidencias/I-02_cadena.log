@@ -1,0 +1,22 @@
+2026-12-13T20:25:53+00:00 periodo sellado; repositorio en fe7d11e
+2026-12-13T20:25:53+00:00 paso 1 f21_dedup: inicio
+2026-12-13T20:29:06+00:00 paso 1 f21_dedup: código 0, 194 s
+2026-12-13T20:29:06+00:00 paso 2 f22_identidad: inicio
+2026-12-13T20:29:37+00:00 paso 2 f22_identidad: código 0, 31 s
+2026-12-13T20:29:37+00:00 paso 3 f22_precios: inicio
+2026-12-13T20:39:30+00:00 paso 3 f22_precios: código 0, 593 s
+2026-12-13T20:39:30+00:00 paso 4 f22_v3_clases: inicio
+2026-12-13T20:40:32+00:00 paso 4 f22_v3_clases: código 0, 61 s
+2026-12-13T20:40:32+00:00 paso 5 f22_supervivencia: inicio
+2026-12-13T20:40:32+00:00 paso 5 f22_supervivencia: código 0, 0 s
+2026-12-13T20:40:32+00:00 paso 6 f23_fichas: inicio
+2026-12-13T20:41:49+00:00 paso 6 f23_fichas: código 0, 78 s
+2026-12-13T20:41:49+00:00 paso 7 f23_senales: inicio
+2026-12-13T20:42:36+00:00 paso 7 f23_senales: código 0, 47 s
+2026-12-13T20:42:36+00:00 paso 8 f23_eventos: inicio
+2026-12-13T20:42:53+00:00 paso 8 f23_eventos: código 0, 17 s
+2026-12-13T20:42:53+00:00 paso 9 f23_supervivencia: inicio
+2026-12-13T20:42:53+00:00 paso 9 f23_supervivencia: código 0, 0 s
+2026-12-13T20:42:53+00:00 paso 10 f28_prueba: inicio
+2026-12-13T20:46:25+00:00 paso 10 f28_prueba: código 0, 212 s
+2026-12-13T20:46:25+00:00 cadena completa

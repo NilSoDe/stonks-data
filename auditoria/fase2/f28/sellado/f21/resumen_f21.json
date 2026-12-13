@@ -1,0 +1,204 @@
+{
+ "version_motor": "0.1.0",
+ "origen_formularios": "S0001",
+ "lineas_P": 289904,
+ "periodo": "sellado",
+ "lineas_por_tabla": {
+  "ND": 284677,
+  "D": 5227
+ },
+ "lineas_por_tipo_formulario": {
+  "4": 277786,
+  "4/A": 6061,
+  "5": 5873,
+  "5/A": 184
+ },
+ "categorias_no_derivados": {
+  "ordinaria de la clase cotizada": 278123,
+  "preferente": 2416,
+  "incierta: varias clases sin sufijo en el símbolo (se verifica con precios en F2.2)": 1740,
+  "unidad": 717,
+  "ordinaria de otra clase": 567,
+  "incierta: ordinaria sin clase en emisor con varias clases": 437,
+  "incierta: título no reconocido": 436,
+  "incierta: restringida": 110,
+  "deuda": 73,
+  "equity swap": 32,
+  "warrant o derecho": 24,
+  "incierta: compensación": 2
+ },
+ "categorias_incluidas_original": {
+  "ordinaria de la clase cotizada": 271602,
+  "preferente": 2393,
+  "incierta: varias clases sin sufijo en el símbolo (se verifica con precios en F2.2)": 1572,
+  "unidad": 712,
+  "ordinaria de otra clase": 564,
+  "incierta: título no reconocido": 431,
+  "incierta: ordinaria sin clase en emisor con varias clases": 386,
+  "incierta: restringida": 110,
+  "deuda": 72,
+  "equity swap": 29,
+  "warrant o derecho": 24,
+  "incierta: compensación": 2
+ },
+ "propiedad_incluidas_original": {
+  "D": 157135,
+  "I": 120762
+ },
+ "motivo_h": {
+  "(ninguno)": 279478,
+  "sin precio": 8142,
+  "sin acciones": 1464,
+  "línea P con código D": 820
+ },
+ "caso_principal": {
+  "A": 119901,
+  "F": 55546,
+  "E": 37275,
+  "B": 36291,
+  "H": 10426,
+  "B incierto": 8522,
+  "G": 6621,
+  "D": 5729,
+  "C": 5710,
+  "G incierto": 2537,
+  "C incierto": 1346
+ },
+ "caso_principal_incluidas_original": {
+  "A": 115276,
+  "F": 55546,
+  "E": 37142,
+  "B": 36217,
+  "B incierto": 8351,
+  "H": 7154,
+  "C": 5552,
+  "D": 5394,
+  "G": 3642,
+  "G incierto": 2328,
+  "C incierto": 1295
+ },
+ "casos_presentes_incluidas_original": {
+  "F": 116695,
+  "A": 115276,
+  "E": 44490,
+  "B": 41228,
+  "B incierto": 9545,
+  "D": 8837,
+  "H": 7154,
+  "C": 5992,
+  "G": 3794,
+  "G incierto": 2501,
+  "C incierto": 1432,
+  "D incierto": 2
+ },
+ "enmiendas_por_estado": {
+  "original único": 2436,
+  "el original no tenía compras P": 536,
+  "enmienda sin original localizado": 281,
+  "enmienda con varios originales posibles": 117,
+  "original sin líneas comparables": 23,
+  "original elegido entre varios por sus líneas": 22
+ },
+ "lineas_por_estado_enmienda": {
+  "sin enmienda": 280484,
+  "original sustituido por enmienda": 3175,
+  "modificada": 1950,
+  "repetida sin cambios": 1330,
+  "nueva (el original no tenía compras P)": 997,
+  "posible corrección por posición (incierta)": 636,
+  "enmienda sin original localizado": 546,
+  "nueva en la enmienda": 400,
+  "enmienda con varios originales posibles": 386
+ },
+ "campos_modificados_en_enmiendas": {
+  "saldo_tras": 1585,
+  "acciones": 735,
+  "precio": 494,
+  "naturaleza": 141,
+  "adquirido_dispuesto": 104,
+  "titulo_valor": 73
+ },
+ "vinculos_por_tipo": {
+  "B_amb": 440205,
+  "B_evidente": 318165,
+  "D_mismos": 92425,
+  "B_fuerte": 22118,
+  "C": 3280,
+  "D": 2816,
+  "C_amb": 636,
+  "D_sin_saldo": 1
+ },
+ "reproduccion_original": {
+  "fichas_original": 0,
+  "fichas_reproducidas": 9842,
+  "fichas_identicas": 0,
+  "compras_original": 0,
+  "compras_reproducidas": 14243,
+  "filas_quitadas_por_dedupe_original": 23620
+ },
+ "caso_E_filas_perdidas_por_el_original": 3313,
+ "cambios_de_estado_frente_a_v1": {
+  "v2": {
+   "dejan de pasar": 83,
+   "dejan de pasar | causa: caso B evidente": 10,
+   "dejan de pasar | causa: caso C: la enmienda no es una compra nueva": 70,
+   "dejan de pasar | causa: caso D: repetida": 3,
+   "dejan de pasar | no estaba en el original": 83,
+   "nuevas que pasan": 727,
+   "nuevas que pasan | causa: caso C o D: la compra se cuenta en su primera publicación (el original la contó en la del otro formulario)": 42,
+   "nuevas que pasan | causa: caso E: el original quitó la fila del insider al deduplicar": 684,
+   "nuevas que pasan | causa: sin clasificar": 1,
+   "nuevas que pasan | nueva": 727,
+   "pasan en ambas": 9759,
+   "pasan en ambas con distinto número de insiders": 866,
+   "pasan en ambas con importe distinto": 451,
+   "pasan en ambas | no estaba en el original": 9759
+  },
+  "v3": {
+   "dejan de pasar": 323,
+   "dejan de pasar | causa: caso B con evidencia": 3,
+   "dejan de pasar | causa: caso B evidente": 10,
+   "dejan de pasar | causa: caso C: la enmienda no es una compra nueva": 70,
+   "dejan de pasar | causa: caso D: repetida": 3,
+   "dejan de pasar | causa: caso G: otra clase o clase incierta": 237,
+   "dejan de pasar | no estaba en el original": 323,
+   "nuevas que pasan": 718,
+   "nuevas que pasan | causa: caso C o D: la compra se cuenta en su primera publicación (el original la contó en la del otro formulario)": 42,
+   "nuevas que pasan | causa: caso E: el original quitó la fila del insider al deduplicar": 675,
+   "nuevas que pasan | causa: sin clasificar": 1,
+   "nuevas que pasan | nueva": 718,
+   "pasan en ambas": 9519,
+   "pasan en ambas con distinto número de insiders": 846,
+   "pasan en ambas con importe distinto": 470,
+   "pasan en ambas | no estaba en el original": 9519
+  },
+  "v4": {
+   "dejan de pasar": 359,
+   "dejan de pasar | causa: caso B con evidencia": 3,
+   "dejan de pasar | causa: caso B evidente": 10,
+   "dejan de pasar | causa: caso C: la enmienda no es una compra nueva": 70,
+   "dejan de pasar | causa: caso D: repetida": 3,
+   "dejan de pasar | causa: caso G: otra clase o clase incierta": 237,
+   "dejan de pasar | causa: vínculos inciertos (B, D o C)": 36,
+   "dejan de pasar | no estaba en el original": 359,
+   "nuevas que pasan": 716,
+   "nuevas que pasan | causa: caso C o D: la compra se cuenta en su primera publicación (el original la contó en la del otro formulario)": 41,
+   "nuevas que pasan | causa: caso E: el original quitó la fila del insider al deduplicar": 675,
+   "nuevas que pasan | nueva": 716,
+   "pasan en ambas": 9483,
+   "pasan en ambas con distinto número de insiders": 840,
+   "pasan en ambas con importe distinto": 539,
+   "pasan en ambas | no estaba en el original": 9483
+  },
+  "v3_inciertas": {
+   "dejan de pasar": 200,
+   "dejan de pasar | no estaba en el original": 200,
+   "nuevas que pasan": 723,
+   "nuevas que pasan | nueva": 723,
+   "pasan en ambas": 9642,
+   "pasan en ambas con distinto número de insiders": 854,
+   "pasan en ambas con importe distinto": 482,
+   "pasan en ambas | no estaba en el original": 9642
+  }
+ }
+}

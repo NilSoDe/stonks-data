@@ -1,0 +1,36 @@
+{
+ "fichas": 10565,
+ "grupos_v1": {
+  "con precio y identidad verificada": 6549,
+  "sin precio: empresa desaparecida o sin datos": 2672,
+  "serie truncada o símbolo anterior no enlazado": 363,
+  "identidad dudosa o serie de otro emisor": 188,
+  "salida a bolsa reciente (sin historia previa)": 58,
+  "con precio sin identidad verificable": 12
+ },
+ "grupos_v3": {
+  "con precio y identidad verificada": 6840,
+  "sin precio: empresa desaparecida o sin datos": 2767,
+  "serie truncada o símbolo anterior no enlazado": 374,
+  "identidad dudosa o serie de otro emisor": 193,
+  "salida a bolsa reciente (sin historia previa)": 62,
+  "con precio sin identidad verificable": 1
+ },
+ "las_2098": 0,
+ "grupos_2098": {},
+ "originales_con_precio_que_ahora_no_verifican": {
+  "sin precio: empresa desaparecida o sin datos": 2672,
+  "serie truncada o símbolo anterior no enlazado": 363,
+  "identidad dudosa o serie de otro emisor": 188,
+  "salida a bolsa reciente (sin historia previa)": 58,
+  "con precio sin identidad verificable": 12
+ },
+ "empresas_desaparecidas_o_con_baja": 2078,
+ "estado_empresas": {
+  "sigue sin datos": 1035,
+  "con precio verificado en todas sus fichas (aunque después desapareciera)": 983,
+  "identidad o serie dudosa": 51,
+  "con precio verificado en parte de sus fichas": 9
+ },
+ "E0001": {}
+}

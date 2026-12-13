@@ -1,0 +1,32 @@
+{
+ "periodo": "sellado",
+ "reconstruido": {
+  "fichas": 10288,
+  "por_estado": {
+   "descartada: INSUFFICIENT_LIQUIDITY": 512,
+   "descartada: MARKET_CAP_BELOW_THRESHOLD": 270,
+   "descartada: PRICE_TOO_FAR_ABOVE_INSIDER": 58,
+   "descartada: SHORT_HISTORY": 309,
+   "ok": 5803,
+   "pendiente: INVALID_ISSUER_IDENTITY": 194,
+   "pendiente: MISSING_HISTORICAL_PRICE": 2768,
+   "pendiente: TRUNCATED_PRICE_SERIES": 374
+  },
+  "senales_principal_sin_analistas": 1906,
+  "senales_con_analistas": 0,
+  "estado_senal_principal": {
+   "señal: MARKET_FILTER_OFF": 1068,
+   "señal: ejecutable": 838
+  },
+  "estado_senal_con_analistas": {},
+  "alertas": {
+   "LIQUIDITY_UNAVAILABLE": 22,
+   "LOCAL_CURRENCY_PRICE": 25,
+   "MARKET_CAP_UNAVAILABLE": 899
+  },
+  "cambios_filtro_iwm_2017-10-01_2021-09-30": {
+   "tres_cierres": 12,
+   "sin_confirmacion": 40
+  }
+ }
+}

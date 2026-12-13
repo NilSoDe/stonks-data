@@ -1,0 +1,47 @@
+{
+ "simbolos_pedidos": 7692,
+ "con_serie": 4465,
+ "sin_serie": 3227,
+ "splits": 5867,
+ "splits_verificados": 5733,
+ "splits_no_verificados": 102,
+ "dividendos": 203431,
+ "saltos_sin_split": 5974,
+ "fichas": 10565,
+ "estado_fichas_v1": {
+  "válida con el símbolo declarado": 5675,
+  "sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta": 2082,
+  "recuperada con otro símbolo del mismo CIK": 874,
+  "sin datos en Yahoo para ningún símbolo del CIK: quiebra": 473,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 363,
+  "sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada": 101,
+  "identidad dudosa: precios incoherentes": 98,
+  "serie de otro emisor (símbolo reutilizado)": 58,
+  "serie empieza después del mail: salida a bolsa reciente (evidencia SEC)": 58,
+  "identidad dudosa: solo coherente en banda amplia": 32,
+  "sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado": 16,
+  "cubierta sin poder verificar identidad por precio": 12
+ },
+ "estado_fichas_v3": {
+  "válida con el símbolo declarado": 5857,
+  "sin datos en Yahoo para ningún símbolo del CIK: fusión, adquisición u oferta": 2143,
+  "recuperada con otro símbolo del mismo CIK": 983,
+  "sin datos en Yahoo para ningún símbolo del CIK: quiebra": 498,
+  "serie empieza después del mail: el emisor ya existía (serie truncada o símbolo anterior no enlazado)": 374,
+  "sin datos en Yahoo para ningún símbolo del CIK: baja de cotización o del registro sin causa estructurada": 108,
+  "identidad dudosa: precios incoherentes": 102,
+  "serie empieza después del mail: salida a bolsa reciente (evidencia SEC)": 62,
+  "serie de otro emisor (símbolo reutilizado)": 57,
+  "identidad dudosa: solo coherente en banda amplia": 34,
+  "sin datos en Yahoo para ningún símbolo del CIK: sin evento SEC localizado": 18,
+  "cubierta sin poder verificar identidad por precio": 1
+ },
+ "estado_de_las_2098": {},
+ "estado_E0001": {},
+ "lineas_clase_evaluadas": 3292,
+ "resolucion_clases": {
+  "sigue incierta": 2133,
+  "ordinaria de la clase cotizada": 800,
+  "ordinaria de otra clase cotizada": 359
+ }
+}

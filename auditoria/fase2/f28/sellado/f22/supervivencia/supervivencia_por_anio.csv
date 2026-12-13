@@ -1,0 +1,11 @@
+version,anio_mail,fichas,con precio y identidad verificada,con precio sin identidad verificable,identidad dudosa o serie de otro emisor,salida a bolsa reciente (sin historia previa),serie truncada o símbolo anterior no enlazado,sin precio: empresa desaparecida o sin datos,pct_sin_precio_verificado
+v1,2017,547,319,0,3,3,27,195,41.7
+v1,2018,2454,1548,2,38,11,89,766,36.9
+v1,2019,2364,1519,1,64,15,98,667,35.7
+v1,2020,2955,2091,6,50,17,110,681,29.2
+v1,2021,1522,1072,3,33,12,39,363,29.6
+v3,2017,567,327,0,4,4,32,200,42.3
+v3,2018,2569,1624,0,39,12,98,796,36.8
+v3,2019,2458,1602,0,66,16,98,676,34.8
+v3,2020,3060,2173,0,51,18,103,715,29.0
+v3,2021,1583,1114,1,33,12,43,380,29.6

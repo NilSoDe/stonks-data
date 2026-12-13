@@ -1,0 +1,22 @@
+{
+ "Reconstruido principal": {
+  "operaciones": 1906,
+  "con_salto_sin_split_en_252_sesiones": 57,
+  "senal_depende_de_un_salto": 36,
+  "clasificacion_de_los_saltos_de_las_que_dependen": {
+   "no concluyente": 18,
+   "movimiento real de precio": 14,
+   "sin acciones XBRL a ambos lados": 5
+  },
+  "serie_termina_antes_de_la_salida": 0,
+  "con_salto_en_tenencia": 4,
+  "con_evento_corporativo_en_tenencia": 80,
+  "por_revision": {
+   "sin incidencias": 1788,
+   "evento corporativo durante la tenencia": 78,
+   "señal depende de un salto no verificable": 23,
+   "señal depende de una caída real verificada": 13,
+   "salto sin split durante la tenencia": 4
+  }
+ }
+}
