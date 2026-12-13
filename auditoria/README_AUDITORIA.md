@@ -163,3 +163,20 @@ python3 -I auditoria/scripts/fase2/f26_manifiesto.py
 
 Las salidas públicas (`auditoria/fase2/f26/`) llevan curvas, métricas, libros y resultados agregados; las operaciones con
 precio y el exceso por operación frente a la reserva van a la carpeta privada.
+
+## Robustez por grupos (F2.7)
+
+`scripts/fase2/f27_robustez.py` reparte las 3.495 señales y las 1.101 operaciones de C1 por las dimensiones fijadas en
+`fase2/f27/CRITERIOS_F27.md` (subido antes de calcular): año, régimen, capitalización, liquidez, sector, tipo de insider,
+importe, número de insiders y calidad de datos. Para cada grupo calcula estadística por operación con errores agrupados
+por emisor y mes, una subcartera con solo sus señales frente a C2 (bootstrap 21/63) y la aportación marginal en C1;
+ajusta por pruebas múltiples (Holm y Benjamini-Hochberg), estima una regresión descriptiva con contrastes por dimensión y
+revisa los 12 sesgos. No cambia ningún parámetro. La versión con analistas va en archivos aparte.
+
+```
+python3 -I auditoria/scripts/fase2/f27_robustez.py <privado F2.2> <privado F2.3> <privado F2.7 nuevo>   # ~6 min
+python3 -I auditoria/scripts/fase2/f27_manifiesto.py
+```
+
+Las salidas públicas (`auditoria/fase2/f27/`) solo llevan agregados por grupo; las operaciones con atributos derivados de
+Yahoo y el exceso hipotético por señal van a la carpeta privada.

@@ -156,8 +156,19 @@ def _curt(x):
 
 
 # ------------------------------------------------------------------ bootstrap por bloques
+_INDICES = {}
+
+
 def indices_estacionarios(n, media_bloque, reps, semilla):
-    """Índices del bootstrap estacionario: bloques de longitud geométrica con media `media_bloque`, circulares."""
+    """Índices del bootstrap estacionario: bloques de longitud geométrica con media `media_bloque`, circulares.
+    Se guardan en memoria por (n, bloque, réplicas, semilla): son deterministas y no se modifican."""
+    k = (n, media_bloque, reps, semilla)
+    if k not in _INDICES:
+        _INDICES[k] = _indices(n, media_bloque, reps, semilla)
+    return _INDICES[k]
+
+
+def _indices(n, media_bloque, reps, semilla):
     rng = np.random.default_rng(semilla)
     nuevo = rng.random((reps, n)) < 1.0 / media_bloque
     inicio = rng.integers(0, n, size=(reps, n))
@@ -274,3 +285,112 @@ def concentracion(pnl, tops=(1, 5, 10, 20, 50)):
     return {"resultado_total": total, "beneficio_bruto": bruto, "perdida_bruta": float(p[p < 0].sum()),
             "sin_las_mejores": {str(n): total - float(p[:n].sum()) for n in tops},
             "peso_de_las_mejores_en_beneficio_bruto": {str(n): float(p[:n].sum()) / bruto if bruto else None for n in tops}}
+
+
+# ------------------------------------------------------------------ F2.7: regresión agrupada y pruebas múltiples
+def p_normal(t):
+    """p-valor bilateral de un estadístico t con la aproximación normal (muchos grupos)."""
+    return None if t is None else float(2 * (1 - _N.cdf(abs(t))))
+
+
+def _gamma_q(a, x):
+    """Gamma incompleta regularizada superior Q(a, x) (serie o fracción continua, Numerical Recipes)."""
+    if x <= 0:
+        return 1.0
+    gln = math.lgamma(a)
+    if x < a + 1:
+        ap, s, d = a, 1.0 / a, 1.0 / a
+        for _ in range(1000):
+            ap += 1
+            d *= x / ap
+            s += d
+            if abs(d) < abs(s) * 1e-15:
+                break
+        return 1.0 - s * math.exp(-x + a * math.log(x) - gln)
+    b = x + 1 - a
+    c, d = 1e300, 1.0 / b
+    h = d
+    for i in range(1, 1000):
+        an = -i * (i - a)
+        b += 2
+        d = an * d + b
+        d = 1e-300 if abs(d) < 1e-300 else d
+        c = b + an / c
+        c = 1e-300 if abs(c) < 1e-300 else c
+        d = 1.0 / d
+        h *= d * c
+        if abs(d * c - 1) < 1e-15:
+            break
+    return math.exp(-x + a * math.log(x) - gln) * h
+
+
+def chi2_sf(x, gl):
+    return float(_gamma_q(gl / 2.0, x / 2.0))
+
+
+def holm(p):
+    """p-valores ajustados por Holm (None se conserva)."""
+    idx = [i for i, v in enumerate(p) if v is not None]
+    orden = sorted(idx, key=lambda i: p[i])
+    m = len(orden)
+    out = [None] * len(p)
+    acum = 0.0
+    for k, i in enumerate(orden):
+        acum = max(acum, min(1.0, (m - k) * p[i]))
+        out[i] = acum
+    return out
+
+
+def benjamini_hochberg(p):
+    idx = [i for i, v in enumerate(p) if v is not None]
+    orden = sorted(idx, key=lambda i: p[i])
+    m = len(orden)
+    out = [None] * len(p)
+    prev = 1.0
+    for k in range(m - 1, -1, -1):
+        i = orden[k]
+        prev = min(prev, p[i] * m / (k + 1))
+        out[i] = min(1.0, prev)
+    return out
+
+
+def ols_agrupada(y, X, nombres, grupos_a, grupos_b):
+    """MCO con errores agrupados en dos dimensiones (Cameron, Gelbach y Miller, corrección CR1 por dimensión).
+    Devuelve coeficientes, errores, t y la matriz de covarianzas. Descriptivo: asociación, no causalidad."""
+    y = np.asarray(y, dtype=float)
+    X = np.asarray(X, dtype=float)
+    n, k = X.shape
+    XtX_inv = np.linalg.pinv(X.T @ X)
+    b = XtX_inv @ X.T @ y
+    u = y - X @ b
+
+    def carne(g):
+        s = defaultdict(lambda: np.zeros(k))
+        for i, gi in enumerate(g):
+            s[gi] += X[i] * u[i]
+        G = len(s)
+        m = sum(np.outer(v, v) for v in s.values())
+        c = (G / (G - 1)) * ((n - 1) / (n - k)) if G > 1 else 1.0
+        return c * m, G
+    ma, ga = carne(grupos_a)
+    mb, gb = carne(grupos_b)
+    mab, _ = carne([f"{a}|{c}" for a, c in zip(grupos_a, grupos_b)])
+    V = XtX_inv @ (ma + mb - mab) @ XtX_inv
+    w, Q = np.linalg.eigh((V + V.T) / 2)
+    V = Q @ np.diag(np.clip(w, 0, None)) @ Q.T  # proyección a semidefinida positiva si hiciera falta
+    se = np.sqrt(np.clip(np.diag(V), 0, None))
+    r2 = 1 - float(u @ u) / float(((y - y.mean()) ** 2).sum())
+    return {"n": n, "k": k, "grupos_a": ga, "grupos_b": gb, "r2": r2,
+            "coeficientes": [{"variable": nm, "coef": float(bi), "error_tipico": float(si),
+                              "t": float(bi / si) if si > 0 else None, "p": p_normal(float(bi / si)) if si > 0 else None}
+                             for nm, bi, si in zip(nombres, b, se)],
+            "_b": b, "_V": V}
+
+
+def wald(b, V, cols):
+    """Contraste conjunto de que los coeficientes `cols` son cero (chi-cuadrado)."""
+    bb = b[cols]
+    VV = V[np.ix_(cols, cols)]
+    W = float(bb @ np.linalg.pinv(VV) @ bb)
+    gl = int(np.linalg.matrix_rank(VV))
+    return {"chi2": W, "gl": gl, "p": chi2_sf(W, gl) if gl else None}
