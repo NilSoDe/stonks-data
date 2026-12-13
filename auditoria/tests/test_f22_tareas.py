@@ -103,6 +103,9 @@ def test_externos_lista_cerrada_y_hosts(tmp_path):
     import externos as EX
     ok = {"id": "X0001", "tarea": "ecb_eurusd", "parametros": {}}
     assert EX.comprobar_contenido("auditoria/solicitudes_externas/X0001.json", json.dumps(ok), tmp_path)["tarea"] == "ecb_eurusd"
+    e = {"id": "X0002", "tarea": "ecb_estr", "parametros": {}}
+    assert EX.comprobar_contenido("auditoria/solicitudes_externas/X0002.json", json.dumps(e), tmp_path)["tarea"] == "ecb_estr"
+    assert EX.URL_ESTR.startswith("https://data-api.ecb.europa.eu/")
     for mal in (dict(ok, tarea="yahoo"), dict(ok, parametros={"url": "https://x"}), dict(ok, id="X0002")):
         with pytest.raises(EX.SolicitudInvalida):
             EX.comprobar_contenido("auditoria/solicitudes_externas/X0001.json", json.dumps(mal), tmp_path)

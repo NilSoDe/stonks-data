@@ -30,10 +30,11 @@ DATOS = REPO / "auditoria" / "datos_externos"
 RE_RUTA = re.compile(r"auditoria/solicitudes_externas/(X\d{4})\.json")
 RE_SHA = re.compile(r"[0-9a-f]{40}")
 HOSTS = {"data-api.ecb.europa.eu", "www.ecb.europa.eu"}
-TAREAS = {"ecb_eurusd": {}}
+TAREAS = {"ecb_eurusd": {}, "ecb_estr": {}}
 
 URL_API = "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata"
 URL_HIST = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
+URL_ESTR = "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata"
 
 
 class SolicitudInvalida(Exception):
@@ -145,12 +146,38 @@ def ecb_eurusd(salida):
     return res
 
 
+def ecb_estr(salida):
+    """€STR (euro short-term rate) del BCE, serie diaria SDMX en bruto y tabla derivada (decisión D8: tipo libre de
+    riesgo de la cuenta en EUR). El BCE publica el €STR de cada día hábil TARGET a las 08:00 CET del día hábil siguiente;
+    la API no da la hora de cada dato. Tipo en % anual, convención act/360."""
+    res = {"ficheros": {}}
+    st, api, cab = get(URL_ESTR)
+    (salida / "ecb_api_EST_B.EU000A2X2A25.WT.csv").write_bytes(api)
+    res["ficheros"]["ecb_api_EST_B.EU000A2X2A25.WT.csv"] = {"url": URL_ESTR, "estado": st, "bytes": len(api),
+                                                           "sha256": hashlib.sha256(api).hexdigest(),
+                                                           "last_modified": cab.get("Last-Modified", "")}
+    filas = {}
+    if st == 200 and api:
+        for r in csv.DictReader(io.StringIO(api.decode("utf-8"))):
+            if r.get("OBS_VALUE"):
+                filas[r["TIME_PERIOD"]] = (r["OBS_VALUE"], r.get("OBS_STATUS", ""))
+    with open(salida / "estr_bce.csv", "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["fecha_referencia", "estr_pct_anual", "estado_obs", "publicacion_segun_regla_bce"])
+        for d in sorted(filas):
+            w.writerow([d, filas[d][0], filas[d][1], "08:00 Europe/Berlin del día hábil TARGET siguiente"])
+    res["observaciones"] = len(filas)
+    res["primera"] = min(filas) if filas else ""
+    res["ultima"] = max(filas) if filas else ""
+    return res
+
+
 def ejecutar(ruta):
     sol = comprobar_contenido(ruta, (REPO / ruta).read_text())
     salida = DATOS / sol["id"]
     salida.mkdir(parents=True)
     t0 = datetime.now(timezone.utc)
-    resumen = {"ecb_eurusd": ecb_eurusd}[sol["tarea"]](salida)
+    resumen = {"ecb_eurusd": ecb_eurusd, "ecb_estr": ecb_estr}[sol["tarea"]](salida)
     resumen.update({"id": sol["id"], "tarea": sol["tarea"], "parametros": sol["parametros"],
                     "inicio_utc": t0.isoformat(timespec="seconds"),
                     "fin_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")})
