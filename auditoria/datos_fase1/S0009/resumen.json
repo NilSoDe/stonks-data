@@ -1,0 +1,20 @@
+{
+ "ciks_emisores": 5496,
+ "ciks_duenos_de_simbolo": 114,
+ "ciks_ok": 5610,
+ "ciks_fallidos": 0,
+ "paginas_extra": 1020,
+ "paginas_extra_fallidas": 0,
+ "eventos": 135690,
+ "peticiones_http": 6630,
+ "id": "S0009",
+ "tarea": "sec_eventos",
+ "parametros": {
+  "origen": "S0001",
+  "identidad": "S0007",
+  "desde": "2017-09-01",
+  "hasta": "2021-09-30"
+ },
+ "inicio_utc": "2026-12-13T19:43:25+00:00",
+ "fin_utc": "2026-12-13T20:03:49+00:00"
+}
