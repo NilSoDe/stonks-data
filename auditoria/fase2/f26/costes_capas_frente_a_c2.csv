@@ -1,0 +1,7 @@
+capa,c1_eur,c2_eur,c1_menos_c2_eur,c1_liquidable_eur,c2_liquidable_eur
+deslizamiento 10 pb por lado en todas las órdenes,11721.33,17308.9,-5587.57,11670.1,17232.0
+deslizamiento 25 pb por lado en todas las órdenes,10352.29,16613.56,-6261.27,10292.07,16515.76
+deslizamiento 50 pb por lado en todas las órdenes,8202.19,15689.49,-7487.3,8135.07,15558.21
+deslizamiento 100 pb por lado en todas las órdenes,5584.96,13964.38,-8379.42,5519.28,13776.78
+medio diferencial Corwin-Schultz en acciones (estimado),9356.93,17872.89,-8515.96,9267.04,
+bruta sin comisiones en ninguna orden (referencia),13822.61,18151.82,-4329.21,13788.06,18106.44

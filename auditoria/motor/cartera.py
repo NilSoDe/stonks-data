@@ -193,14 +193,18 @@ def simular(senales, datos, cfg, estado, capital=10_000.0):
     ON, OFF = cfg.get("activos_reserva", ("SPY", "BIL"))
     ret_div = cfg.get("retencion_dividendos", 0.0)
     slip = cfg.get("deslizamiento_pb", 0.0) / 10_000
+    slip_acc = cfg.get("deslizamiento_acciones_pb", 0.0) / 10_000  # coste adicional solo en órdenes de acciones (F2.6)
     fee = 0.0 if cfg["comisiones"] == "ninguna" else FEE
     dif = cfg.get("diferencial_estimado", False)
 
     def sl(sym):
         """Fracción de peor precio por lado en la sesión i: deslizamiento fijo más, si se pide, la mitad del diferencial
         estimado con datos anteriores a la sesión (Corwin-Schultz, DatosF22.medio_diferencial), solo en acciones: en los ETF
-        de reserva el estimador no es fiable con los máximos y mínimos de Yahoo (F2.5)."""
-        return slip + (datos.medio_diferencial(sym, i) if dif and sym not in (ON, OFF) else 0.0)
+        de reserva el estimador no es fiable con los máximos y mínimos de Yahoo (F2.5). `deslizamiento_acciones_pb` añade un
+        coste fijo por lado solo en las órdenes de acciones (punto de equilibrio de F2.6)."""
+        if sym in (ON, OFF):
+            return slip
+        return slip + slip_acc + (datos.medio_diferencial(sym, i) if dif else 0.0)
     for sym in (ON, OFF):
         res_o[sym], res_c[sym] = datos.reserva(sym) if cfg["reserva"] != "ordenes" or cfg["datos"] == "pkl" else (None, None)
     cash = capital

@@ -1,0 +1,23 @@
+codigo,nombre,etiqueta,operaciones,final_eur,liquidable_eur,c2_final_eur,c2_liquidable_eur,diferencia_frente_a_c2_eur,cagr,c2_cagr,sharpe_estr,maxima_caida,conciliacion_ok
+S1,sin las 545 señales con capitalización no verificable,Stonks Sensibilidad,977,14855.82,14804.73,17872.89,17810.65,-3017.07,0.082391,0.123171,0.436272,-0.268255,True
+S2,sin las 10 señales que dependen de un salto no verificable,Stonks Sensibilidad,1098,12493.95,12450.97,17872.89,17810.65,-5378.94,0.045545,0.123171,0.222516,-0.311202,True
+S3,sin las 545 y sin las 10,Stonks Sensibilidad,975,14942.43,14891.03,17872.89,17810.65,-2930.46,0.08365,0.123171,0.443148,-0.267081,True
+A1,con filtro de analistas (análisis separado),"Stonks Reconstruido (con analistas, análisis separado)",631,18489.17,18424.97,17872.89,17810.65,616.28,0.130813,0.123171,0.777023,-0.194536,True
+D30,dividendos cobrados a 30 días,Stonks Sensibilidad,1101,12603.33,12559.95,17872.89,17810.65,-5269.56,0.047369,0.123171,0.232565,-0.312002,True
+D60,dividendos cobrados a 60 días,Stonks Sensibilidad,1101,12601.96,12558.59,17872.89,17810.65,-5270.93,0.047346,0.123171,0.232446,-0.311992,True
+X0,coste de conversión 0 %,Stonks Sensibilidad,1101,12590.36,12578.49,17896.26,17878.66,-5305.9,0.047154,0.123465,0.231392,-0.312,True
+X0.1,"coste de conversión 0,1 %",Stonks Sensibilidad,1101,12510.79,12486.44,17885.39,17849.92,-5374.6,0.045826,0.123328,0.224019,-0.311971,True
+X0.5,"coste de conversión 0,5 %",Stonks Sensibilidad,1101,12511.09,12436.75,17860.7,17753.88,-5349.61,0.045831,0.123018,0.224048,-0.311244,True
+R0,retención 0 %,Stonks Sensibilidad,1101,12635.6,12592.13,17872.89,17810.65,-5237.29,0.047905,0.123171,0.235579,-0.311312,True
+R30,retención 30 %,Stonks Sensibilidad,1101,12567.86,12524.53,17872.89,17810.65,-5305.03,0.046779,0.123171,0.229308,-0.312612,True
+S4,acciones fraccionadas,Stonks Sensibilidad,1095,12650.68,12606.73,18002.84,17939.87,-5352.16,0.048155,0.1248,0.235741,-0.320752,True
+C3_R0,SPY comprar y mantener con retención 0 %,Comparador,,19138.8,19072.19,,,,,,,,True
+C3_R30,SPY comprar y mantener con retención 30 %,Comparador,,18665.36,18600.61,,,,,,,,True
+C3_X0,SPY comprar y mantener con conversión 0 %,Comparador,,18785.21,18767.07,,,,,,,,True
+C3_X0.1,"SPY comprar y mantener con conversión 0,1 %",Comparador,,18775.01,18738.11,,,,,,,,True
+C3_X0.5,"SPY comprar y mantener con conversión 0,5 %",Comparador,,18774.08,18662.16,,,,,,,,True
+C4_R0,BIL comprar y mantener con retención 0 %,Comparador,,12135.72,12093.39,,,,,,,,True
+C4_R30,BIL comprar y mantener con retención 30 %,Comparador,,11515.25,11475.04,,,,,,,,True
+C4_X0,BIL comprar y mantener con conversión 0 %,Comparador,,11851.56,11839.78,,,,,,,,True
+C4_X0.1,"BIL comprar y mantener con conversión 0,1 %",Comparador,,11839.66,11816.05,,,,,,,,True
+C4_X0.5,"BIL comprar y mantener con conversión 0,5 %",Comparador,,11792.73,11722.12,,,,,,,,True

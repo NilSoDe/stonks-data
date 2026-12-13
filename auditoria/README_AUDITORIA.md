@@ -147,3 +147,19 @@ python3 -I auditoria/scripts/fase2/f25_manifiesto.py
 Si cambia `motor/`, hay que regenerar también `MANIFEST_F21` a `MANIFEST_F24`. Las salidas públicas
 (`auditoria/fase2/f25/`) llevan importes, libros diarios en USD y EUR, diario de efectivo y conversiones; el precio y el
 número de acciones de cada operación van a la carpeta privada. `esquema_comparacion_F26.json` fija los comparadores de F2.6.
+
+## Resultados y comparadores (F2.6)
+
+`scripts/fase2/f26_resultados.py` evalúa Stonks Reconstruido con las reglas fijadas frente a los seis comparadores
+aprobados (C1 principal, C2 solo reserva, C3 SPY, C4 BIL, C5 SXR8.DE, C6 con reserva SPY/BIL), todos desde 10.000 EUR.
+`motor/metricas.py` calcula las métricas, el bootstrap estacionario por bloques, Newey-West, errores agrupados y el
+Sharpe deflactado; `motor/supervivencia.py` mete las fichas ausentes de F2.3 como señales sintéticas (escenarios B y C).
+El tipo libre de riesgo es el €STR del BCE (solicitud externa X0002).
+
+```
+python3 -I auditoria/scripts/fase2/f26_resultados.py <privado F2.2> <privado F2.6 nuevo>   # ~6 min
+python3 -I auditoria/scripts/fase2/f26_manifiesto.py
+```
+
+Las salidas públicas (`auditoria/fase2/f26/`) llevan curvas, métricas, libros y resultados agregados; las operaciones con
+precio y el exceso por operación frente a la reserva van a la carpeta privada.
