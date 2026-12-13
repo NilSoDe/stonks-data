@@ -1,0 +1,32 @@
+{
+ "ciks_pedidos": 5496,
+ "ciks_ok": 5496,
+ "ciks_fallidos": 0,
+ "paginas_extra": 674,
+ "paginas_extra_fallidas": 0,
+ "presentaciones": 412407,
+ "nombres_anteriores": 5597,
+ "accesiones_P_origen": 147155,
+ "ficheros_sec": {
+  "company_tickers.json": {
+   "estado": 200,
+   "bytes": 791148,
+   "sha256": "9686b6800610bd6b4543eddc010a08b78dba37ee2ea87d6533e5ab3091e3f186"
+  },
+  "company_tickers_exchange.json": {
+   "estado": 200,
+   "bytes": 518671,
+   "sha256": "d32a0bdcf3627b78ad54445932ff5a2c8b680877a2414e3cf34dae57a2f357f1"
+  }
+ },
+ "peticiones_http": 6172,
+ "id": "S0007",
+ "tarea": "sec_submissions",
+ "parametros": {
+  "origen": "S0001",
+  "desde": "2017-09-01",
+  "hasta": "2021-09-30"
+ },
+ "inicio_utc": "2026-12-13T18:55:22+00:00",
+ "fin_utc": "2026-12-13T19:13:51+00:00"
+}
