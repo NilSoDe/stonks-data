@@ -1,51 +1,53 @@
 {
- "mail_date": "2026-12-14",
+ "mail_date": "2026-12-15",
  "send": true,
- "subject": "Stonks 14/12 – 11 oportunidades",
+ "subject": "Stonks 15/12 – 11 oportunidades",
  "n_opportunities": 11,
  "n_cards": 11,
  "discarded_floor": 100000,
  "news_for": [
   {
-   "ticker": "UEC",
-   "marker": "UEC",
-   "company": "Uranium Energy Corp",
+   "ticker": "MTDR",
+   "marker": "MTDR",
+   "company": "Matador Resources Co",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "BG",
-   "marker": "BG",
-   "company": "Bunge Global Sa",
+   "ticker": "UPST",
+   "marker": "UPST",
+   "company": "Upstart Holdings, Inc.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   },
   {
-   "ticker": "TISI",
-   "marker": "TISI",
-   "company": "Team Inc",
+   "ticker": "LFMD",
+   "marker": "LFMD",
+   "company": "Lifemd, Inc.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   }
  ],
- "default_resumen": "11 compras pasan los filtros, 2 con tres estrellas. Destacan UEC, BG, TISI.",
- "alerts": [],
+ "default_resumen": "11 compras pasan los filtros, 3 con tres estrellas. Destacan MTDR, UPST, LFMD.",
+ "alerts": [
+  "Datos generados antes de que cerrara la ventana de publicación: pueden faltar compras de última hora."
+ ],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 14/12: 11 oportunidades.\nUEC ★★★ · 252.255 $ · Scott Melbye (EVP, y 2 más)\nBG ★★★ · 149.617 $ · Adrian Isman (consejero)\nTISI ★★ · 275.312 $ · Clinton William Roeder (CFO)\nSF ★★ · 1,00 M$ · Ronald J Kruszewski (CEO)\nAMPX ★★ · 373.995 $ · Donald R Dixon (consejero)\nCWGL ★ · 395.662 $ · John D. Cumming (consejero y accionista del 10%, y 1 más)\nCMCL ★ · 104.005 $ · July Ndlovu (consejero)\nQCRH ★ · 181.019 $ · John F Griesemer (consejero)\nNTB ★ · 156.300 $ · Mark T Lynch (consejero)\nTG ★ · 108.800 $ · Gregory A Pratt (consejero)\nOIG ★ · 100.500 $ · Robert V Deutsch (consejero)",
- "html_bytes": 92848,
+ "plain_text": "Stonks 15/12: 11 oportunidades.\nMTDR ★★★ · 681.060 $ · William Thomas Elsener (EVP y Reservoir Engineering, y 1 más)\nUPST ★★★ · 164.680 $ · Peter J Bernard (consejero)\nLFMD ★★★ · 100.470 $ · William J Febbo (consejero)\nLOGC ★★ · 2,29 M$ · Paul S Levy (consejero, y 1 más)\nLRN ★★ · 614.550 $ · Brian A. Shepherd (consejero)\nQSI ★★ · 981.546 $ · Charles R. Kummeth (consejero)\nGEVO ★★ · 112.470 $ · Todd Allen Werpy (consejero)\nBSM ★ · 746.093 $ · Thomas L Carter Jr (presidente ejecutivo)\nCECO ★ · 600.375 $ · Claudio A Mannarino (consejero, y 1 más)\nLX ★ · 197.653 $ · Wenjie Xiao (CEO)\nLKFN ★ · 542.897 $ · M Scott Welch (consejero)",
+ "html_bytes": 93059,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-14/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-14/mail.html",
- "generated_utc": "2026-12-14T07:19:00+00:00",
- "datos_completos": true,
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-15/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-15/mail.html",
+ "generated_utc": "2026-12-14T23:03:20+00:00",
+ "datos_completos": false,
  "infografia": "data/infografia.html",
- "infografia_bytes": 120251,
- "infografia_nombre": "stonks_infografia_14-12.html"
+ "infografia_bytes": 119730,
+ "infografia_nombre": "stonks_infografia_15-12.html"
 }
