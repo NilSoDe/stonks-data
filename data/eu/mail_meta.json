@@ -1,7 +1,7 @@
 {
- "mail_date": "2026-12-12",
+ "mail_date": "2026-12-14",
  "send": true,
- "subject": "Stonks Europa 12/12 – 2 oportunidades",
+ "subject": "Stonks Europa 14/12 – 2 oportunidades",
  "n_opportunities": 2,
  "n_cards": 2,
  "discarded_floor": 50000,
@@ -29,15 +29,15 @@
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9297,
-  "GBP": 0.83505,
-  "USD": 1.082
+  "CHF": 0.9306,
+  "GBP": 0.83538,
+  "USD": 1.0754
  },
- "plain_text": "Stonks Europa 12/12: 2 oportunidades.\nMTLN ★★ · 323.938 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nLSEG ★ · 354.910 € · Elizabeth Corley (cargo no indicado)",
- "html_bytes": 27257,
+ "plain_text": "Stonks Europa 14/12: 2 oportunidades.\nMTLN ★★ · 323.938 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nLSEG ★ · 354.770 € · Elizabeth Corley (cargo no indicado)",
+ "html_bytes": 27738,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-12/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-12/mail.html",
- "generated_utc": "2026-12-11T23:23:55+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-14/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-14/mail.html",
+ "generated_utc": "2026-12-14T19:59:28+00:00",
  "datos_completos": true
 }

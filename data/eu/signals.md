@@ -1,6 +1,6 @@
-# Señales Stonks Europa – mail del 12/12/2026
+# Señales Stonks Europa – mail del 14/12/2026
 
-Periodo: registros publicados del 11/12 al 11/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
+Periodo: registros publicados del 11/12 al 13/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
 
 ## AVISOS
 
@@ -10,30 +10,31 @@ Periodo: registros publicados del 11/12 al 11/12. Alemania (BaFin), Suiza (SIX),
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | LSEG | London Stock Exchange Group plc | Elizabeth Corley (Cargo no indicado) | 354,910 € | 84.2% | 104.4 GBP | 1 | Sin historial | Compra grande: 354.910 € | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| GB | MTLN | Metlen Energy & Metals PLC | KILTEO LTD (Consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC))) | 323,938 € | 69.4% | 40.36 EUR | 3 | Sin historial | Compra grande: 323.938 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | LSEG | London Stock Exchange Group plc | Elizabeth Corley (Cargo no indicado) | 354,770 € | 84.2% | 105.65 GBP | 1 | Sin historial | Compra grande: 354.770 € | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | MTLN | Metlen Energy & Metals PLC | KILTEO LTD (Consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC))) | 323,938 € | 69.4% | 38.98 EUR | 3 | Sin historial | Compra grande: 323.938 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
 | País | Valor | Importe | Float | Motivo |
 |---|---|---|---|---|
-| GB | ACG Metals Limited | 184,150 € | 63.6% | Liquidez baja: 154 mil € negociados al día (mínimo 400.000 €) |
-| GB | The Lindsell Train Investment Trust plc | 118,908 € | Sin dato | Sin datos de mercado en TradingView (float sin verificar) |
-| GB | Prospex Energy Plc | 64,793 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | BELIMO Holding AG | 966,630 € | 79.8% | Precio de la operación incoherente con la cotización actual (revisar a mano) |
+| GB | ACG Metals Limited | 185,280 € | 63.6% | Liquidez baja: 152 mil € negociados al día (mínimo 400.000 €) |
+| GB | The Lindsell Train Investment Trust plc | 118,861 € | Sin dato | Sin datos de mercado en TradingView (float sin verificar) |
+| GB | Prospex Energy Plc | 64,767 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | IT | CONFINVEST F.L. | 48,136 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | McBride plc | 35,040 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | Bellevue Group AG | 46,553 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | McBride plc | 35,026 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | FR | PIERRE ET VACANCES | 21,751 € | - | Operación de hace más de 30 días (publicada tarde) |
-| GB | Ariana Resources plc | 17,871 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Ariana Resources plc | 17,864 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | DE | ProCredit Holding AG | 17,607 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | IT | PIU’ MEDICAL | 17,495 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Johnson Service Group PLC  Entity | 14,368 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Premier Foods plc | 13,745 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Essentra plc | 11,916 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| CH | BVZ Holding AG | 10,173 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Johnson Service Group PLC  Entity | 14,363 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Premier Foods plc | 13,739 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Essentra plc | 11,911 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | DE | NORMA Group SE | 9,992 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | IT | DIGITOUCH | 8,740 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | The Berkeley Group Holdings plc | 8,305 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | The Berkeley Group Holdings plc | 8,302 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | DE | Nexum Group AG | 7,160 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | CT Progressive Income PLC | 3,562 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | CT Progressive Income PLC | 3,561 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | FR | HAULOTTE GROUP | 2,042 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | FR | PATRIMOINE ET COMMERCE | 332 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |

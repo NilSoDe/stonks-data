@@ -498,6 +498,11 @@
    "date": "2026-12-12",
    "name": "Elizabeth Corley",
    "value_eur": 354910
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Elizabeth Corley",
+   "value_eur": 354770
   }
  ],
  "GB00B0WMWD03": [
@@ -656,6 +661,11 @@
   },
   {
    "date": "2026-12-12",
+   "name": "KILTEO LTD",
+   "value_eur": 323938
+  },
+  {
+   "date": "2026-12-14",
    "name": "KILTEO LTD",
    "value_eur": 323938
   }

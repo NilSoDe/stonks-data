@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-12",
+ "mail_date": "2026-12-14",
  "window": {
   "from": "2026-12-11",
-  "to": "2026-12-11",
+  "to": "2026-12-13",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-11T23:23:55+00:00",
+ "generated_utc": "2026-12-14T19:59:28+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -14,9 +14,9 @@
   "min_daily_eur": 400000
  },
  "fx_eur": {
-  "CHF": 0.9297,
-  "GBP": 0.83505,
-  "USD": 1.082
+  "CHF": 0.9306,
+  "GBP": 0.83538,
+  "USD": 1.0754
  },
  "alerts": [],
  "notes": [
@@ -25,14 +25,14 @@
  "status": {
   "DE": {
    "ok": true,
-   "persons": 27,
+   "persons": 43,
    "failed": 0,
    "purchases": 9
   },
   "CH": {
    "ok": true,
-   "notifications": 64,
-   "purchases": 1,
+   "notifications": 76,
+   "purchases": 8,
    "first_run": false
   },
   "FR": {
@@ -73,7 +73,7 @@
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 3
+   "rows": 4
   },
   "ficha_tradingview": {
    "ok": true,
@@ -85,72 +85,72 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 122,
-    "ms_max": 122
+    "ms_avg": 313,
+    "ms_max": 313
    },
    "bdif.amf-france.org": {
-    "n": 14,
-    "cache": 3,
+    "n": 1,
+    "cache": 16,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 521,
-    "ms_max": 846
+    "ms_avg": 1378,
+    "ms_max": 1378
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 857,
-    "ms_max": 857
+    "ms_avg": 1392,
+    "ms_max": 1392
    },
    "portal.mvp.bafin.de": {
-    "n": 31,
+    "n": 48,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 139,
-    "ms_max": 595
+    "ms_avg": 190,
+    "ms_max": 829
    },
    "scanner.tradingview.com": {
-    "n": 4,
+    "n": 5,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 164,
-    "ms_max": 338
+    "ms_avg": 177,
+    "ms_max": 360
    },
    "www.cnmv.es": {
-    "n": 2,
-    "cache": 0,
-    "retries": 1,
+    "n": 0,
+    "cache": 2,
+    "retries": 0,
     "errors": 0,
-    "ms_avg": 904,
-    "ms_max": 1037
+    "ms_avg": null,
+    "ms_max": 0
    },
    "www.emarketstorage.it": {
-    "n": 6,
-    "cache": 0,
+    "n": 2,
+    "cache": 4,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 919,
-    "ms_max": 1097
+    "ms_avg": 1372,
+    "ms_max": 1447
    },
    "www.investegate.co.uk": {
-    "n": 36,
-    "cache": 0,
+    "n": 3,
+    "cache": 35,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 234,
-    "ms_max": 450
+    "ms_avg": 394,
+    "ms_max": 653
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 530,
-    "ms_max": 530
+    "ms_avg": 738,
+    "ms_max": 738
    }
   }
  },
@@ -170,7 +170,7 @@
      "title": "Cargo no indicado",
      "klass": "other",
      "ceo_cfo": false,
-     "value": 354910,
+     "value": 354770,
      "value_local": 296368,
      "currency": "GBP",
      "trade_date": "2026-12-08",
@@ -182,36 +182,36 @@
    ],
    "n_insiders": 1,
    "cluster_30d": 1,
-   "total_value": 354910,
+   "total_value": 354770,
    "avg_buy_price": 106.225,
    "has_ceo_cfo": false,
    "float_tradingview": 84.2,
    "float_text": "84.2%",
    "shs_float": "401.25M",
-   "market_cap": 59620790448,
+   "market_cap": 59597238459,
    "market_cap_local": 49786341064,
-   "price": 104.4,
+   "price": 105.65,
    "avg_volume": null,
-   "dollar_volume": 170963667,
+   "dollar_volume": 179880138,
    "earnings": "2027-02-25",
-   "perf_month": "11.4%",
+   "perf_month": "8.6%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": -1.7,
+   "chase_pct": -0.5,
    "pattern": "Sin historial",
    "penny": false,
    "flags": [
     "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
    ],
    "positives": [
-    "Compra grande: 354.910 €"
+    "Compra grande: 354.770 €"
    ],
-   "ya_salio": "",
+   "ya_salio": "2026-12-12",
    "extra": {
     "sector": "Commercial Services",
     "industry": "Financial Publishing/Services",
-    "pe": 37.79,
-    "pb": 2.72,
+    "pe": 38.25,
+    "pb": 2.75,
     "ev_ebitda": 12.92,
     "div_yield": 1.51,
     "net_margin": 14.63,
@@ -219,16 +219,16 @@
     "debt_eq": 0.72,
     "rev_growth": 5.81,
     "eps_growth": 48.73,
-    "perf_w": -0.1,
-    "perf_1m": 11.44,
-    "perf_3m": 23.49,
-    "perf_ytd": 15.9,
-    "perf_y": 25.63,
-    "from_high": -3.11,
-    "from_low": 56.19,
-    "rsi": 60.89,
+    "perf_w": 0.96,
+    "perf_1m": 8.58,
+    "perf_3m": 25.3,
+    "perf_ytd": 17.28,
+    "perf_y": 25.24,
+    "from_high": -1.95,
+    "from_low": 58.06,
+    "rsi": 63.74,
     "beta": 0.75,
-    "target_upside": 13.44,
+    "target_upside": 12.1,
     "target_price": 118.44,
     "rec_mark": 1.37,
     "rec_total": 19,
@@ -272,14 +272,14 @@
    "shs_float": "98.61M",
    "market_cap": 5748797994,
    "market_cap_local": 5748797994,
-   "price": 40.36,
+   "price": 38.98,
    "avg_volume": null,
-   "dollar_volume": 4887665,
+   "dollar_volume": 4862217,
    "earnings": "2027-04-15",
-   "perf_month": "-11.8%",
+   "perf_month": "-14.3%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": -0.3,
+   "chase_pct": -3.7,
    "pattern": "Sin historial",
    "penny": false,
    "flags": [
@@ -290,12 +290,12 @@
     "Compra grande: 323.938 €",
     "Cluster: 3 directivos comprando en 30 días"
    ],
-   "ya_salio": "2026-12-11",
+   "ya_salio": "2026-12-12",
    "extra": {
     "sector": "Industrial Services",
     "industry": "Engineering & Construction",
-    "pe": 15.57,
-    "pb": 1.82,
+    "pe": 15.04,
+    "pb": 1.76,
     "ev_ebitda": 15.41,
     "div_yield": 2.47,
     "net_margin": 4.99,
@@ -303,16 +303,16 @@
     "debt_eq": 1.71,
     "rev_growth": null,
     "eps_growth": null,
-    "perf_w": -4.77,
-    "perf_1m": -11.76,
-    "perf_3m": -15.78,
-    "perf_ytd": -10.11,
-    "perf_y": -2.75,
-    "from_high": -26.62,
-    "from_low": 32.33,
-    "rsi": 35.22,
-    "beta": 0.68,
-    "target_upside": 41.72,
+    "perf_w": -8.11,
+    "perf_1m": -14.29,
+    "perf_3m": -16.57,
+    "perf_ytd": -13.18,
+    "perf_y": -10.18,
+    "from_high": -29.13,
+    "from_low": 27.8,
+    "rsi": 30.3,
+    "beta": 0.7,
+    "target_upside": 46.74,
     "target_price": 57.2,
     "rec_mark": 1.38,
     "rec_total": 8,
@@ -324,18 +324,27 @@
  ],
  "discarded": [
   {
+   "ticker": "BEAN",
+   "company": "BELIMO Holding AG",
+   "value": 966630,
+   "insider": "Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica)",
+   "float": "79.8%",
+   "reason": "Precio de la operación incoherente con la cotización actual (revisar a mano)",
+   "country": "CH"
+  },
+  {
    "ticker": "ACG",
    "company": "ACG Metals Limited",
-   "value": 184150,
+   "value": 185280,
    "insider": "Michael R. Pompeo",
    "float": "63.6%",
-   "reason": "Liquidez baja: 154 mil € negociados al día (mínimo 400.000 €)",
+   "reason": "Liquidez baja: 152 mil € negociados al día (mínimo 400.000 €)",
    "country": "GB"
   },
   {
    "ticker": "GB0031977944",
    "company": "The Lindsell Train Investment Trust plc",
-   "value": 118908,
+   "value": 118861,
    "insider": "Alice Lindsell (PCA to Michael Lindsell), Michael Lindsell",
    "float": "Sin dato",
    "reason": "Sin datos de mercado en TradingView (float sin verificar)",
@@ -344,7 +353,7 @@
   {
    "ticker": "GB00BMFZVZ53",
    "company": "Prospex Energy Plc",
-   "value": 64793,
+   "value": 64767,
    "insider": "Tom Reynolds, Richard Jameson",
    "float": "",
    "country": "GB",
@@ -360,9 +369,18 @@
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
+   "ticker": "CH0028422100",
+   "company": "Bellevue Group AG",
+   "value": 46553,
+   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "float": "",
+   "country": "CH",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
    "ticker": "GB0005746358",
    "company": "McBride plc",
-   "value": 35040,
+   "value": 35026,
    "insider": "Regi Aalstad",
    "float": "",
    "country": "GB",
@@ -380,7 +398,7 @@
   {
    "ticker": "GB00B085SD50",
    "company": "Ariana Resources plc",
-   "value": 17871,
+   "value": 17864,
    "insider": "William Payne",
    "float": "",
    "country": "GB",
@@ -407,7 +425,7 @@
   {
    "ticker": "GB0004762810",
    "company": "Johnson Service Group PLC  Entity",
-   "value": 14368,
+   "value": 14363,
    "insider": "Nicola Keach",
    "float": "",
    "country": "GB",
@@ -416,7 +434,7 @@
   {
    "ticker": "GB00B7N0K053",
    "company": "Premier Foods plc",
-   "value": 13745,
+   "value": 13739,
    "insider": "Simon Rose, Philippa Rose",
    "float": "",
    "country": "GB",
@@ -425,19 +443,10 @@
   {
    "ticker": "GB00B0744359",
    "company": "Essentra plc",
-   "value": 11916,
+   "value": 11911,
    "insider": "Sharmila Nebhrajani OBE",
    "float": "",
    "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "CH0008207356",
-   "company": "BVZ Holding AG",
-   "value": 10173,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
-   "float": "",
-   "country": "CH",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
@@ -461,7 +470,7 @@
   {
    "ticker": "GB00BP0RGD03",
    "company": "The Berkeley Group Holdings plc",
-   "value": 8305,
+   "value": 8302,
    "insider": "Kate Tinsley",
    "float": "",
    "country": "GB",
@@ -479,7 +488,7 @@
   {
    "ticker": "GB0003463287",
    "company": "CT Progressive Income PLC",
-   "value": 3562,
+   "value": 3561,
    "insider": "Nicky McCabe",
    "float": "",
    "country": "GB",
