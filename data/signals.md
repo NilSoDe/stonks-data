@@ -1,22 +1,22 @@
-# Señales Stonks – mail del 12/12/2026
+# Señales Stonks – mail del 14/12/2026
 
-Periodo: Form 4 publicados del 11/12 al 11/12 (hora de Nueva York).
+Periodo: Form 4 publicados del 11/12 al 13/12 (hora de Nueva York).
 
 ## Oportunidades
 
 | Ticker | Tipo | Insiders | Importe | Float | Precio | Cluster 30d | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|
-| TISI | Persona | Roeder Clinton William (CFO) | 275,312 $ | 56.3% / 56.0% | 27.53 | 3 | Oportunista | Compra oportunista, fuera de su patrón habitual | Ya sube un 38% en un mes · Ya salió el 2026-12-08 |
-| UEC | Persona | Melbye Scott (EVP), Man Josephine (CFO), Adnani Amir (Pres, CEO) | 252,255 $ | 98.3% / 98.3% | 5.16 | 3 | Primera compra en 3 años | Short interest alto (14.9% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  |
-| BG | Persona | Isman Adrian (Dir) | 149,617 $ | 82.7% / 82.7% | 87.86 | 3 | Primera compra en 3 años | Aumenta su posición un 51%; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-01 |
-| CWGL | Persona | Cumming John D. (Dir, 10%), Steinberg Joseph S (Dir, 10%) | 395,662 $ | 65.7% | 3.74 | 2 | Oportunista | Compra oportunista, fuera de su patrón habitual | Penny stock: alta volatilidad y diferencial amplio; Float de una sola fuente; Liquidez sin verificar; Aumento de posición simbólico (+4%) · Ya salió el 2026-11-24 |
-| CMCL | Persona | Ndlovu July (Dir) | 104,005 $ | 74.6% / 74.6% | 18.59 | 2 | Oportunista | Short interest alto (12.6% del float): posible subida brusca si los bajistas cierran; Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+2%) |
-| OIG | Persona | Deutsch Robert V (Dir) | 100,500 $ | 90.4% / 90.4% | 9.89 | 2 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-11 |
-| SF | Persona | Kruszewski Ronald J (CEO) | 1,000,000 $ | 95.9% / 96.5% | 62.51 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  |
-| AMPX | Persona | Dixon Donald R (Dir) | 373,995 $ | 93.2% / 93.2% | 7.27 | 1 | Primera compra en 3 años | Short interest alto (17.1% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-08 |
-| QCRH | Persona | Griesemer John F (Dir) | 181,019 $ | 96.8% / 96.8% | 88.82 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+3%) |
-| NTB | Persona | Lynch Mark T (Dir) | 156,300 $ | 97.7% / 98.3% | 51.4 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+1%) · Ya salió el 2026-12-09 |
-| TG | Persona | Pratt Gregory A (Dir) | 108,800 $ | 92.2% / 92.1% | 5.61 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) |  |
+| TISI | Persona | Roeder Clinton William (CFO) | 275,312 $ | 56.3% / 56.0% | 27.53 | 3 | Oportunista | Compra oportunista, fuera de su patrón habitual | Ya sube un 38% en un mes · Ya salió el 2026-12-12 |
+| UEC | Persona | Melbye Scott (EVP), Man Josephine (CFO), Adnani Amir (Pres, CEO) | 252,255 $ | 98.4% / 98.3% | 5.16 | 3 | Primera compra en 3 años | Short interest alto (14.9% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-12 |
+| BG | Persona | Isman Adrian (Dir) | 149,617 $ | 82.7% / 82.7% | 87.86 | 3 | Primera compra en 3 años | Aumenta su posición un 51%; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-12 |
+| CWGL | Persona | Cumming John D. (Dir, 10%), Steinberg Joseph S (Dir, 10%) | 395,662 $ | 65.7% | 3.74 | 2 | Oportunista | Compra oportunista, fuera de su patrón habitual | Penny stock: alta volatilidad y diferencial amplio; Float de una sola fuente; Liquidez sin verificar; Aumento de posición simbólico (+4%) · Ya salió el 2026-12-12 |
+| CMCL | Persona | Ndlovu July (Dir) | 104,005 $ | 74.6% / 74.6% | 18.59 | 2 | Oportunista | Short interest alto (12.6% del float): posible subida brusca si los bajistas cierran; Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+2%) · Ya salió el 2026-12-12 |
+| SF | Persona | Kruszewski Ronald J (CEO) | 1,000,000 $ | 95.9% / 96.5% | 62.51 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  · Ya salió el 2026-12-12 |
+| AMPX | Persona | Dixon Donald R (Dir) | 373,995 $ | 93.2% / 93.2% | 7.27 | 1 | Primera compra en 3 años | Short interest alto (17.1% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-12 |
+| QCRH | Persona | Griesemer John F (Dir) | 181,019 $ | 96.8% / 96.8% | 88.82 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+3%) · Ya salió el 2026-12-12 |
+| NTB | Persona | Lynch Mark T (Dir) | 156,300 $ | 97.7% / 98.3% | 51.4 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+1%) · Ya salió el 2026-12-12 |
+| TG | Persona | Pratt Gregory A (Dir) | 108,800 $ | 92.2% / 92.1% | 5.61 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-12 |
+| OIG | Persona | Deutsch Robert V (Dir) | 100,500 $ | 90.4% / 90.4% | 9.89 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-12 |
 
 ## Descartadas
 
@@ -32,6 +32,7 @@ Periodo: Form 4 publicados del 11/12 al 11/12 (hora de Nueva York).
 | VYLR | 502,343 $ | Sin dato | Float sin verificar (ni Finviz ni TradingView) |
 | GAIIX | 413,524 $ | - | Fondo cerrado |
 | LEE | 260,714 $ | - | Plan 10b5-1 (Form 4) |
+| API | 205,576 $ | - | Plan 10b5-1 (Form 4) |
 | DGICA | 176,935 $ | - | No es directivo ni consejero (10%) |
 | YSG | 153,238 $ | 95.7% / 95.7% | Liquidez baja: 223 mil $ negociados al día (mínimo 500.000 $) |
 | NTHI | 144,560 $ | 9.5% / 9.2% | Float bajo el 50% |
@@ -40,6 +41,7 @@ Periodo: Form 4 publicados del 11/12 al 11/12 (hora de Nueva York).
 | RRBI | 95,310 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
 | YPF | 90,825 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
 | AROW | 84,229 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| AEYE | 76,520 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
 | TEN | 73,411 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
 | ETD | 70,781 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
 | BHRB | 67,250 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |

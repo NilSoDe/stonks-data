@@ -1,7 +1,7 @@
 {
- "mail_date": "2026-12-12",
+ "mail_date": "2026-12-14",
  "send": true,
- "subject": "Stonks 12/12 – 11 oportunidades",
+ "subject": "Stonks 14/12 – 11 oportunidades",
  "n_opportunities": 11,
  "n_cards": 11,
  "discarded_floor": 100000,
@@ -35,19 +35,17 @@
   }
  ],
  "default_resumen": "11 compras pasan los filtros, 2 con tres estrellas. Destacan UEC, BG, TISI.",
- "alerts": [
-  "Datos generados antes de que cerrara la ventana de publicación: pueden faltar compras de última hora."
- ],
+ "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 12/12: 11 oportunidades.\nUEC ★★★ · 252.255 $ · Scott Melbye (EVP, y 2 más)\nBG ★★★ · 149.617 $ · Adrian Isman (consejero)\nTISI ★★ · 275.312 $ · Clinton William Roeder (CFO)\nCMCL ★★ · 104.005 $ · July Ndlovu (consejero)\nSF ★★ · 1,00 M$ · Ronald J Kruszewski (CEO)\nAMPX ★★ · 373.995 $ · Donald R Dixon (consejero)\nTG ★★ · 108.800 $ · Gregory A Pratt (consejero)\nCWGL ★ · 395.662 $ · John D. Cumming (consejero y accionista del 10%, y 1 más)\nOIG ★ · 100.500 $ · Robert V Deutsch (consejero)\nQCRH ★ · 181.019 $ · John F Griesemer (consejero)\nNTB ★ · 156.300 $ · Mark T Lynch (consejero)",
- "html_bytes": 91801,
+ "plain_text": "Stonks 14/12: 11 oportunidades.\nUEC ★★★ · 252.255 $ · Scott Melbye (EVP, y 2 más)\nBG ★★★ · 149.617 $ · Adrian Isman (consejero)\nTISI ★★ · 275.312 $ · Clinton William Roeder (CFO)\nSF ★★ · 1,00 M$ · Ronald J Kruszewski (CEO)\nAMPX ★★ · 373.995 $ · Donald R Dixon (consejero)\nCWGL ★ · 395.662 $ · John D. Cumming (consejero y accionista del 10%, y 1 más)\nCMCL ★ · 104.005 $ · July Ndlovu (consejero)\nQCRH ★ · 181.019 $ · John F Griesemer (consejero)\nNTB ★ · 156.300 $ · Mark T Lynch (consejero)\nTG ★ · 108.800 $ · Gregory A Pratt (consejero)\nOIG ★ · 100.500 $ · Robert V Deutsch (consejero)",
+ "html_bytes": 92848,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-12/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-12/mail.html",
- "generated_utc": "2026-12-11T23:37:58+00:00",
- "datos_completos": false,
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-14/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-14/mail.html",
+ "generated_utc": "2026-12-14T07:19:00+00:00",
+ "datos_completos": true,
  "infografia": "data/infografia.html",
- "infografia_bytes": 119249,
- "infografia_nombre": "stonks_infografia_12-12.html"
+ "infografia_bytes": 120251,
+ "infografia_nombre": "stonks_infografia_14-12.html"
 }

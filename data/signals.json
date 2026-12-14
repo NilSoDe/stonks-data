@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-12",
+ "mail_date": "2026-12-14",
  "window": {
   "from": "2026-12-11",
-  "to": "2026-12-11",
+  "to": "2026-12-13",
   "note": "Fechas de publicación del Form 4 en hora de Nueva York, ambos días incluidos"
  },
- "generated_utc": "2026-12-11T23:37:58+00:00",
+ "generated_utc": "2026-12-14T07:19:00+00:00",
  "source": "openinsider",
  "holiday": false,
  "alerts": [],
@@ -13,12 +13,12 @@
  "status": {
   "openinsider": {
    "ok": true,
-   "rows": 76
+   "rows": 78
   },
   "duplicadas": 0,
   "sec_form4": {
    "ok": true,
-   "rows": 61,
+   "rows": 63,
    "errors": 0
   },
   "finviz_tradingview": {
@@ -36,32 +36,32 @@
     "cache": 0,
     "retries": 0,
     "errors": 1,
-    "ms_avg": 123,
-    "ms_max": 155
+    "ms_avg": 111,
+    "ms_max": 156
    },
    "openinsider.com": {
     "n": 12,
     "cache": 0,
-    "retries": 1,
+    "retries": 0,
     "errors": 0,
-    "ms_avg": 2025,
-    "ms_max": 23681
+    "ms_avg": 46,
+    "ms_max": 147
    },
    "scanner.tradingview.com": {
     "n": 2,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 133,
+    "ms_avg": 105,
     "ms_max": 138
    },
    "www.sec.gov": {
-    "n": 61,
-    "cache": 0,
+    "n": 2,
+    "cache": 61,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 56,
-    "ms_max": 155
+    "ms_avg": 90,
+    "ms_max": 115
    }
   }
  },
@@ -112,7 +112,7 @@
    "positives": [
     "Compra oportunista, fuera de su patrón habitual"
    ],
-   "ya_salio": "2026-12-08",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 21.0,
    "dollar_volume": 893624,
    "short_float_pct": 3.98,
@@ -139,7 +139,7 @@
     "from_high": -6.9,
     "from_low": 120.77,
     "rsi": 65.53,
-    "beta": -0.4,
+    "beta": -0.46,
     "target_upside": null,
     "target_price": null,
     "rec_mark": null,
@@ -202,10 +202,10 @@
    "avg_buy_price": 5.1,
    "importe_nd": false,
    "has_ceo_cfo": true,
-   "float_finviz": 98.3,
+   "float_finviz": 98.4,
    "float_tradingview": 98.3,
-   "float_text": "98.3% / 98.3%",
-   "shs_float": "487.40M",
+   "float_text": "98.4% / 98.3%",
+   "shs_float": "487.47M",
    "shs_outstand": "495.59M",
    "market_cap": "2.56B",
    "price": 5.16,
@@ -215,14 +215,14 @@
    "perf_month": "-28.63%",
    "short_float": "14.90%",
    "insider_own": "1.65%",
-   "inst_own": "81.40%",
+   "inst_own": "81.38%",
    "penny": false,
    "flags": [],
    "positives": [
     "Short interest alto (14.9% del float): posible subida brusca si los bajistas cierran",
     "Primera compra en mercado abierto en 3 años (oportunista)"
    ],
-   "ya_salio": "",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 19.0,
    "dollar_volume": 55212000,
    "short_float_pct": 14.9,
@@ -249,7 +249,7 @@
     "from_high": -74.63,
     "from_low": 4.88,
     "rsi": 33.39,
-    "beta": 2.16,
+    "beta": 2.25,
     "target_upside": 177.13,
     "target_price": 14.3,
     "rec_mark": 1.27,
@@ -297,14 +297,14 @@
    "perf_month": "-12.39%",
    "short_float": "5.73%",
    "insider_own": "17.30%",
-   "inst_own": "81.03%",
+   "inst_own": "81.02%",
    "penny": false,
    "flags": [],
    "positives": [
     "Aumenta su posición un 51%",
     "Primera compra en mercado abierto en 3 años (oportunista)"
    ],
-   "ya_salio": "2026-12-01",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 51.0,
    "dollar_volume": 151119200,
    "short_float_pct": 5.73,
@@ -331,7 +331,7 @@
     "from_high": -34.85,
     "from_low": 5.1,
     "rsi": 38.89,
-    "beta": 0.05,
+    "beta": 0.09,
     "target_upside": 60.03,
     "target_price": 140.6,
     "rec_mark": 1.12,
@@ -404,7 +404,7 @@
    "positives": [
     "Compra oportunista, fuera de su patrón habitual"
    ],
-   "ya_salio": "2026-11-24",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 4.0,
    "dollar_volume": null,
    "short_float_pct": null,
@@ -431,7 +431,7 @@
     "from_high": -30.22,
     "from_low": 4.47,
     "rsi": 39.99,
-    "beta": -0.05,
+    "beta": -0.07,
     "target_upside": null,
     "target_price": null,
     "rec_mark": null,
@@ -488,7 +488,7 @@
     "Short interest alto (12.6% del float): posible subida brusca si los bajistas cierran",
     "Compra oportunista, fuera de su patrón habitual"
    ],
-   "ya_salio": "",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 2.0,
    "dollar_volume": 3335232,
    "short_float_pct": 12.58,
@@ -515,94 +515,13 @@
     "from_high": -45.32,
     "from_low": 17.29,
     "rsi": 46.88,
-    "beta": 1.99,
+    "beta": 1.93,
     "target_upside": 120.73,
     "target_price": 41.03,
     "rec_mark": 1.17,
     "rec_total": 6,
     "employees": null,
     "tv_symbol": "AMEX:CMCL",
-    "tv_currency": "USD"
-   }
-  },
-  {
-   "ticker": "OIG",
-   "company": "Orion180 Insurance Group Inc.",
-   "tipo": "Persona",
-   "insiders": [
-    {
-     "name": "Deutsch Robert V",
-     "title": "Dir",
-     "value": 100500,
-     "price": 10.05,
-     "trade_date": "2026-12-09",
-     "filing_date": "2026-12-11 18:20:09",
-     "delta_own": "+40%",
-     "sec_link": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026078692/xslF345X03/wk-form4a_1797031206.xml",
-     "tipo": "Persona",
-     "ceo_cfo": false,
-     "form4": "revisado",
-     "pattern": "Primera compra en 3 años"
-    }
-   ],
-   "n_insiders": 1,
-   "total_value": 100500,
-   "avg_buy_price": 10.05,
-   "importe_nd": false,
-   "has_ceo_cfo": false,
-   "float_finviz": 90.4,
-   "float_tradingview": 90.4,
-   "float_text": "90.4% / 90.4%",
-   "shs_float": "35.38M",
-   "shs_outstand": "39.12M",
-   "market_cap": "979.69M",
-   "price": 9.89,
-   "avg_volume": "366.97K",
-   "earnings": "Nov 10 AMC",
-   "perf_week": "-3.42%",
-   "perf_month": "-4.90%",
-   "short_float": "1.95%",
-   "insider_own": "64.28%",
-   "inst_own": "26.82%",
-   "penny": false,
-   "flags": [],
-   "positives": [
-    "Primera compra en mercado abierto en 3 años (oportunista)"
-   ],
-   "ya_salio": "2026-12-11",
-   "max_delta_own": 40.0,
-   "dollar_volume": 3629333,
-   "short_float_pct": 1.95,
-   "chase_pct": -1.6,
-   "cluster_30d": 2,
-   "pattern": "Primera compra en 3 años",
-   "extra": {
-    "sector": "Finance",
-    "industry": "Property/Casualty Insurance",
-    "pe": null,
-    "pb": 18.72,
-    "ev_ebitda": null,
-    "div_yield": 0,
-    "net_margin": null,
-    "roe": null,
-    "debt_eq": 1.27,
-    "rev_growth": null,
-    "eps_growth": null,
-    "perf_w": -5.81,
-    "perf_1m": 0.41,
-    "perf_3m": -14.0,
-    "perf_ytd": -14.0,
-    "perf_y": -14.0,
-    "from_high": -17.99,
-    "from_low": 27.12,
-    "rsi": 47.32,
-    "beta": 0.62,
-    "target_upside": 54.03,
-    "target_price": 15.23,
-    "rec_mark": 1.14,
-    "rec_total": 7,
-    "employees": 300,
-    "tv_symbol": "NASDAQ:OIG",
     "tv_currency": "USD"
    }
   },
@@ -644,13 +563,13 @@
    "perf_month": "-14.39%",
    "short_float": "3.10%",
    "insider_own": "3.54%",
-   "inst_own": "91.21%",
+   "inst_own": "91.16%",
    "penny": false,
    "flags": [],
    "positives": [
     "Compra oportunista, fuera de su patrón habitual"
    ],
-   "ya_salio": "",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 1.0,
    "dollar_volume": 85638700,
    "short_float_pct": 3.1,
@@ -677,7 +596,7 @@
     "from_high": -30.41,
     "from_low": 0.6,
     "rsi": 25.17,
-    "beta": 0.74,
+    "beta": 0.79,
     "target_upside": 30.04,
     "target_price": 81.29,
     "rec_mark": 1.61,
@@ -732,7 +651,7 @@
     "Short interest alto (17.1% del float): posible subida brusca si los bajistas cierran",
     "Primera compra en mercado abierto en 3 años (oportunista)"
    ],
-   "ya_salio": "2026-12-08",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 6.0,
    "dollar_volume": 41802500,
    "short_float_pct": 17.1,
@@ -759,7 +678,7 @@
     "from_high": -69.99,
     "from_low": 41.13,
     "rsi": 48.82,
-    "beta": 1.68,
+    "beta": 1.62,
     "target_upside": 172.6,
     "target_price": 19.82,
     "rec_mark": 1,
@@ -815,7 +734,7 @@
    "positives": [
     "Compra oportunista, fuera de su patrón habitual"
    ],
-   "ya_salio": "",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 3.0,
    "dollar_volume": 10240946,
    "short_float_pct": 3.28,
@@ -842,7 +761,7 @@
     "from_high": -17.84,
     "from_low": 11.65,
     "rsi": 23.17,
-    "beta": 0.54,
+    "beta": 0.58,
     "target_upside": 27.04,
     "target_price": 112.83,
     "rec_mark": 1.42,
@@ -898,7 +817,7 @@
    "positives": [
     "Compra oportunista, fuera de su patrón habitual"
    ],
-   "ya_salio": "2026-12-09",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 1.0,
    "dollar_volume": 9218076,
    "short_float_pct": 2.07,
@@ -925,7 +844,7 @@
     "from_high": -19.9,
     "from_low": 5.58,
     "rsi": 26.99,
-    "beta": 0.5,
+    "beta": 0.52,
     "target_upside": 28.4,
     "target_price": 66,
     "rec_mark": 1.5,
@@ -979,7 +898,7 @@
    "positives": [
     "Primera compra en mercado abierto en 3 años (oportunista)"
    ],
-   "ya_salio": "",
+   "ya_salio": "2026-12-12",
    "max_delta_own": 18.0,
    "dollar_volume": 1338826,
    "short_float_pct": 2.95,
@@ -1006,13 +925,94 @@
     "from_high": -46.72,
     "from_low": 7.88,
     "rsi": 43.72,
-    "beta": 1.22,
+    "beta": 1.17,
     "target_upside": null,
     "target_price": null,
     "rec_mark": null,
     "rec_total": null,
     "employees": 1700,
     "tv_symbol": "NYSE:TG",
+    "tv_currency": "USD"
+   }
+  },
+  {
+   "ticker": "OIG",
+   "company": "Orion180 Insurance Group Inc.",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Deutsch Robert V",
+     "title": "Dir",
+     "value": 100500,
+     "price": 10.05,
+     "trade_date": "2026-12-09",
+     "filing_date": "2026-12-11 18:20:09",
+     "delta_own": "+40%",
+     "sec_link": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026078692/xslF345X03/wk-form4a_1797031206.xml",
+     "tipo": "Persona",
+     "ceo_cfo": false,
+     "form4": "revisado",
+     "pattern": "Primera compra en 3 años"
+    }
+   ],
+   "n_insiders": 1,
+   "total_value": 100500,
+   "avg_buy_price": 10.05,
+   "importe_nd": false,
+   "has_ceo_cfo": false,
+   "float_finviz": 90.4,
+   "float_tradingview": 90.4,
+   "float_text": "90.4% / 90.4%",
+   "shs_float": "35.38M",
+   "shs_outstand": "39.12M",
+   "market_cap": "979.69M",
+   "price": 9.89,
+   "avg_volume": "366.97K",
+   "earnings": "Nov 10 AMC",
+   "perf_week": "-3.42%",
+   "perf_month": "-4.90%",
+   "short_float": "1.95%",
+   "insider_own": "64.28%",
+   "inst_own": "26.82%",
+   "penny": false,
+   "flags": [],
+   "positives": [
+    "Primera compra en mercado abierto en 3 años (oportunista)"
+   ],
+   "ya_salio": "2026-12-12",
+   "max_delta_own": 40.0,
+   "dollar_volume": 3629333,
+   "short_float_pct": 1.95,
+   "chase_pct": -1.6,
+   "cluster_30d": 1,
+   "pattern": "Primera compra en 3 años",
+   "extra": {
+    "sector": "Finance",
+    "industry": "Property/Casualty Insurance",
+    "pe": null,
+    "pb": 18.72,
+    "ev_ebitda": null,
+    "div_yield": 0,
+    "net_margin": null,
+    "roe": null,
+    "debt_eq": 1.27,
+    "rev_growth": null,
+    "eps_growth": null,
+    "perf_w": -5.81,
+    "perf_1m": 0.41,
+    "perf_3m": -14.0,
+    "perf_ytd": -14.0,
+    "perf_y": -14.0,
+    "from_high": -17.99,
+    "from_low": 27.12,
+    "rsi": 47.32,
+    "beta": 0.64,
+    "target_upside": 54.03,
+    "target_price": 15.23,
+    "rec_mark": 1.14,
+    "rec_total": 7,
+    "employees": 300,
+    "tv_symbol": "NASDAQ:OIG",
     "tv_currency": "USD"
    }
   }
@@ -1099,6 +1099,14 @@
    "reason": "Plan 10b5-1 (Form 4)"
   },
   {
+   "ticker": "API",
+   "company": "Agora, Inc.",
+   "value": 205576,
+   "insider": "Zhao Bin",
+   "float": "",
+   "reason": "Plan 10b5-1 (Form 4)"
+  },
+  {
    "ticker": "DGICA",
    "company": "Donegal Group Inc",
    "value": 176935,
@@ -1159,6 +1167,14 @@
    "company": "Arrow Financial Corp",
    "value": 84229,
    "insider": "Wise Andrew J",
+   "float": "",
+   "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
+  },
+  {
+   "ticker": "AEYE",
+   "company": "Audioeye Inc",
+   "value": 76520,
+   "insider": "Hawkins James B",
    "float": "",
    "reason": "Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster)"
   },
