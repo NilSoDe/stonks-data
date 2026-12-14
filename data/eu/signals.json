@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-14",
+ "mail_date": "2026-12-15",
  "window": {
-  "from": "2026-12-11",
-  "to": "2026-12-13",
+  "from": "2026-12-14",
+  "to": "2026-12-14",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-14T19:59:28+00:00",
+ "generated_utc": "2026-12-14T23:20:51+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -18,43 +18,42 @@
   "GBP": 0.83538,
   "USD": 1.0754
  },
- "alerts": [],
+ "alerts": [
+  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy."
+ ],
  "notes": [
-  "Reino Unido: 4 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/power-probe-plc--pwr/director-pdmr-shareholding/9922318, https://www.investegate.co.uk/announcement/rns/aberdeen-asian-income-fund-limited--aaif/director-pdmr-shareholding/9921865, https://www.investegate.co.uk/announcement/rns/marks-spencer-group--mks/director-pdmr-shareholding/9921576, https://www.investegate.co.uk/announcement/rns/caledonia-mining-corporation-di---cmcl/director-pdmr-shareholding/9920480"
+  "Reino Unido: 4 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/future--futr/director-pdmr-shareholding/9924839, https://www.investegate.co.uk/announcement/rns/raspberry-pi-holdings-wi---rpi/pdmr-shareholding/9924568, https://www.investegate.co.uk/announcement/eqs/halfords-group--hfd/halfords-group-plc-director-pdmr-shareholdin-/9924218, https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9923593"
  ],
  "status": {
   "DE": {
    "ok": true,
-   "persons": 43,
+   "persons": 39,
    "failed": 0,
-   "purchases": 9
+   "purchases": 8
   },
   "CH": {
    "ok": true,
-   "notifications": 76,
-   "purchases": 8,
+   "notifications": 51,
+   "purchases": 0,
    "first_run": false
   },
   "FR": {
    "ok": true,
-   "documents": 16,
+   "documents": 19,
    "errors": 0,
    "unparsed": 0,
-   "purchases": 4
+   "purchases": 6
   },
   "ES": {
-   "ok": true,
-   "documents": 2,
-   "errors": 0,
-   "unparsed": 0,
-   "purchases": 0
+   "ok": false,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "IT": {
    "ok": true,
-   "documents": 4,
-   "errors": 0,
+   "documents": 1,
+   "errors": 1,
    "unparsed": 0,
-   "purchases": 5
+   "purchases": 0
   },
   "GB": {
    "ok": true,
@@ -62,18 +61,18 @@
    "errors": 0,
    "unparsed": 4,
    "unparsed_links": [
-    "https://www.investegate.co.uk/announcement/rns/power-probe-plc--pwr/director-pdmr-shareholding/9922318",
-    "https://www.investegate.co.uk/announcement/rns/aberdeen-asian-income-fund-limited--aaif/director-pdmr-shareholding/9921865",
-    "https://www.investegate.co.uk/announcement/rns/marks-spencer-group--mks/director-pdmr-shareholding/9921576",
-    "https://www.investegate.co.uk/announcement/rns/caledonia-mining-corporation-di---cmcl/director-pdmr-shareholding/9920480"
+    "https://www.investegate.co.uk/announcement/rns/future--futr/director-pdmr-shareholding/9924839",
+    "https://www.investegate.co.uk/announcement/rns/raspberry-pi-holdings-wi---rpi/pdmr-shareholding/9924568",
+    "https://www.investegate.co.uk/announcement/eqs/halfords-group--hfd/halfords-group-plc-director-pdmr-shareholdin-/9924218",
+    "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9923593"
    ],
-   "skipped_non_purchases": 65,
-   "purchases": 15
+   "skipped_non_purchases": 47,
+   "purchases": 8
   },
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 4
+   "rows": 5
   },
   "ficha_tradingview": {
    "ok": true,
@@ -85,156 +84,242 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 313,
-    "ms_max": 313
+    "ms_avg": 165,
+    "ms_max": 165
    },
    "bdif.amf-france.org": {
-    "n": 1,
-    "cache": 16,
+    "n": 20,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1378,
-    "ms_max": 1378
+    "ms_avg": 516,
+    "ms_max": 750
    },
    "internet.cnmv.es": {
-    "n": 1,
+    "n": 0,
     "cache": 0,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 1392,
-    "ms_max": 1392
+    "retries": 6,
+    "errors": 3,
+    "ms_avg": null,
+    "ms_max": 0
    },
    "portal.mvp.bafin.de": {
-    "n": 48,
+    "n": 43,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 190,
-    "ms_max": 829
+    "ms_avg": 151,
+    "ms_max": 656
    },
    "scanner.tradingview.com": {
     "n": 5,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 177,
-    "ms_max": 360
-   },
-   "www.cnmv.es": {
-    "n": 0,
-    "cache": 2,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 114,
+    "ms_max": 192
    },
    "www.emarketstorage.it": {
-    "n": 2,
-    "cache": 4,
+    "n": 3,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1372,
-    "ms_max": 1447
+    "ms_avg": 966,
+    "ms_max": 1154
    },
    "www.investegate.co.uk": {
-    "n": 3,
-    "cache": 35,
+    "n": 36,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 394,
-    "ms_max": 653
+    "ms_avg": 239,
+    "ms_max": 515
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 738,
-    "ms_max": 738
+    "ms_avg": 436,
+    "ms_max": 436
    }
   }
  },
  "opportunities": [
   {
-   "ticker": "LSEG",
-   "company": "London Stock Exchange Group plc",
-   "country": "GB",
-   "country_es": "Reino Unido",
-   "isin": "GB00B0SWJX34",
-   "exchange": "LSE",
-   "currency": "GBP",
+   "ticker": "DUE",
+   "company": "Dürr Aktiengesellschaft",
+   "country": "DE",
+   "country_es": "Alemania",
+   "isin": "DE0005565204",
+   "exchange": "XETR",
+   "currency": "EUR",
    "tipo": "Persona",
    "insiders": [
     {
-     "name": "Elizabeth Corley",
-     "title": "Cargo no indicado",
-     "klass": "other",
+     "name": "Friedrich, Dr. Lars",
+     "title": "Directivo (consejo ejecutivo)",
+     "klass": "officer",
      "ceo_cfo": false,
-     "value": 354770,
-     "value_local": 296368,
-     "currency": "GBP",
+     "value": 64492,
+     "value_local": 64492,
+     "currency": "EUR",
+     "trade_date": "2026-12-11",
+     "tipo": "Persona",
+     "conditions": "",
+     "source": "BaFin",
+     "pattern": "Primera compra en 3 años"
+    },
+    {
+     "name": "Schmitt, Dr. Daniel",
+     "title": "Directivo (consejo ejecutivo)",
+     "klass": "officer",
+     "ceo_cfo": false,
+     "value": 14360,
+     "value_local": 14360,
+     "currency": "EUR",
      "trade_date": "2026-12-08",
      "tipo": "Persona",
-     "conditions": "Purchase of ordinary shares",
-     "source": "RNS",
-     "pattern": "Sin historial"
+     "conditions": "",
+     "source": "BaFin",
+     "pattern": "Primera compra en 3 años"
+    }
+   ],
+   "n_insiders": 2,
+   "cluster_30d": 2,
+   "total_value": 78852,
+   "avg_buy_price": 14.081,
+   "has_ceo_cfo": false,
+   "float_tradingview": 69.8,
+   "float_text": "69.8%",
+   "shs_float": "48.32M",
+   "market_cap": 984053593,
+   "market_cap_local": 984053593,
+   "price": 13.94,
+   "avg_volume": null,
+   "dollar_volume": 3838611,
+   "earnings": "2027-03-04",
+   "perf_month": "-14.7%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": -1.0,
+   "pattern": "Primera compra en 3 años",
+   "penny": false,
+   "flags": [],
+   "positives": [
+    "Cluster: 2 directivos comprando en 30 días",
+    "Primera compra en mercado en 3 años (oportunista)"
+   ],
+   "ya_salio": "",
+   "extra": {
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "pe": 4.99,
+    "pb": 0.79,
+    "ev_ebitda": 3.35,
+    "div_yield": 5.63,
+    "net_margin": -1.11,
+    "roe": -3.95,
+    "debt_eq": 0.8,
+    "rev_growth": 5.52,
+    "eps_growth": null,
+    "perf_w": -16.02,
+    "perf_1m": -14.69,
+    "perf_3m": -17.71,
+    "perf_ytd": -37.77,
+    "perf_y": -34.55,
+    "from_high": -44.46,
+    "from_low": 2.95,
+    "rsi": 33.98,
+    "beta": 1.66,
+    "target_upside": 48.25,
+    "target_price": 20.67,
+    "rec_mark": 1.61,
+    "rec_total": 9,
+    "employees": 17881,
+    "tv_symbol": "XETR:DUE",
+    "tv_currency": "EUR"
+   }
+  },
+  {
+   "ticker": "R3NK",
+   "company": "RENK Group AG",
+   "country": "DE",
+   "country_es": "Alemania",
+   "isin": "DE000RENK730",
+   "exchange": "XETR",
+   "currency": "EUR",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Sagel, Dr. Alexander",
+     "title": "Directivo (consejo ejecutivo)",
+     "klass": "officer",
+     "ceo_cfo": false,
+     "value": 50854,
+     "value_local": 50854,
+     "currency": "EUR",
+     "trade_date": "2026-12-11",
+     "tipo": "Persona",
+     "conditions": "",
+     "source": "BaFin",
+     "pattern": "Primera compra en 3 años"
     }
    ],
    "n_insiders": 1,
-   "cluster_30d": 1,
-   "total_value": 354770,
-   "avg_buy_price": 106.225,
+   "cluster_30d": 2,
+   "total_value": 50854,
+   "avg_buy_price": 37.64,
    "has_ceo_cfo": false,
-   "float_tradingview": 84.2,
-   "float_text": "84.2%",
-   "shs_float": "401.25M",
-   "market_cap": 59597238459,
-   "market_cap_local": 49786341064,
-   "price": 105.65,
+   "float_tradingview": 87.0,
+   "float_text": "87.0%",
+   "shs_float": "87.01M",
+   "market_cap": 3806999969,
+   "market_cap_local": 3806999969,
+   "price": 36.59,
    "avg_volume": null,
-   "dollar_volume": 179880138,
-   "earnings": "2027-02-25",
-   "perf_month": "8.6%",
+   "dollar_volume": 21800623,
+   "earnings": "2027-03-03",
+   "perf_month": "11.9%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": -0.5,
-   "pattern": "Sin historial",
+   "chase_pct": -2.8,
+   "pattern": "Primera compra en 3 años",
    "penny": false,
-   "flags": [
-    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
-   ],
+   "flags": [],
    "positives": [
-    "Compra grande: 354.770 €"
+    "Cluster: 2 directivos comprando en 30 días",
+    "Primera compra en mercado en 3 años (oportunista)"
    ],
-   "ya_salio": "2026-12-12",
+   "ya_salio": "2026-11-16",
    "extra": {
-    "sector": "Commercial Services",
-    "industry": "Financial Publishing/Services",
-    "pe": 38.25,
-    "pb": 2.75,
-    "ev_ebitda": 12.92,
-    "div_yield": 1.51,
-    "net_margin": 14.63,
-    "roe": 7.1,
-    "debt_eq": 0.72,
-    "rev_growth": 5.81,
-    "eps_growth": 48.73,
-    "perf_w": 0.96,
-    "perf_1m": 8.58,
-    "perf_3m": 25.3,
-    "perf_ytd": 17.28,
-    "perf_y": 25.24,
-    "from_high": -1.95,
-    "from_low": 58.06,
-    "rsi": 63.74,
-    "beta": 0.75,
-    "target_upside": 12.1,
-    "target_price": 118.44,
-    "rec_mark": 1.37,
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "pe": 52.22,
+    "pb": 7.79,
+    "ev_ebitda": 15.98,
+    "div_yield": 1.52,
+    "net_margin": 4.94,
+    "roe": 15.58,
+    "debt_eq": 1.16,
+    "rev_growth": 10.12,
+    "eps_growth": -30.9,
+    "perf_w": 0.76,
+    "perf_1m": 11.9,
+    "perf_3m": -12.22,
+    "perf_ytd": -32.74,
+    "perf_y": -33.03,
+    "from_high": -45.31,
+    "from_low": 20.11,
+    "rsi": 54.71,
+    "beta": 1.9,
+    "target_upside": 53.05,
+    "target_price": 56,
+    "rec_mark": 1.26,
     "rec_total": 19,
-    "employees": 28516,
-    "tv_symbol": "LSE:LSEG",
-    "tv_currency": "GBP"
+    "employees": 4342,
+    "tv_symbol": "XETR:R3NK",
+    "tv_currency": "EUR"
    }
   },
   {
@@ -252,10 +337,10 @@
      "title": "Consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC))",
      "klass": "director",
      "ceo_cfo": false,
-     "value": 323938,
-     "value_local": 323938,
+     "value": 403600,
+     "value_local": 403600,
      "currency": "EUR",
-     "trade_date": "2026-12-10",
+     "trade_date": "2026-12-11",
      "tipo": "Entidad vinculada",
      "conditions": "Purchase  Currency EUR",
      "source": "RNS",
@@ -264,8 +349,8 @@
    ],
    "n_insiders": 1,
    "cluster_30d": 3,
-   "total_value": 323938,
-   "avg_buy_price": 40.492,
+   "total_value": 403600,
+   "avg_buy_price": 40.36,
    "has_ceo_cfo": false,
    "float_tradingview": 69.4,
    "float_text": "69.4%",
@@ -279,7 +364,7 @@
    "perf_month": "-14.3%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": -3.7,
+   "chase_pct": -3.4,
    "pattern": "Sin historial",
    "penny": false,
    "flags": [
@@ -287,10 +372,10 @@
     "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
    ],
    "positives": [
-    "Compra grande: 323.938 €",
+    "Compra grande: 403.600 €",
     "Cluster: 3 directivos comprando en 30 días"
    ],
-   "ya_salio": "2026-12-12",
+   "ya_salio": "2026-12-14",
    "extra": {
     "sector": "Industrial Services",
     "industry": "Engineering & Construction",
@@ -320,68 +405,160 @@
     "tv_symbol": "LSE:MTLN",
     "tv_currency": "EUR"
    }
+  },
+  {
+   "ticker": "SK",
+   "company": "SEB S.A.",
+   "country": "FR",
+   "country_es": "Francia",
+   "isin": "FR0000121709",
+   "exchange": "EURONEXT",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "Loic MOUTAULT",
+     "title": "Directivo (Directeur Général)",
+     "klass": "officer",
+     "ceo_cfo": true,
+     "value": 802500,
+     "value_local": 802500,
+     "currency": "EUR",
+     "trade_date": "2026-12-10",
+     "tipo": "Entidad vinculada",
+     "conditions": "\"Les données à caractère personnel collectées par le biais de ce formulaire font l’objet d’un traitement informatique réservé à l’usage exclusif de l’AMF pour l’accomplissement de ses missions. En application du règlement (UE) n° 2016/679 du 27 avril 2016 et de la loi n° 78-17 du 6 janvier 1978, le ",
+     "source": "AMF",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 1,
+   "total_value": 802500,
+   "avg_buy_price": 53.5,
+   "has_ceo_cfo": true,
+   "float_tradingview": 50.4,
+   "float_text": "50.4%",
+   "shs_float": "27.67M",
+   "market_cap": 2886324667,
+   "market_cap_local": 2886324667,
+   "price": 52.3,
+   "avg_volume": null,
+   "dollar_volume": 2662105,
+   "earnings": "2027-02-24",
+   "perf_month": "-8.1%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": -2.2,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Compra grande: 802.500 €"
+   ],
+   "ya_salio": "",
+   "extra": {
+    "sector": "Consumer Durables",
+    "industry": "Electronics/Appliances",
+    "pe": 24.06,
+    "pb": 0.94,
+    "ev_ebitda": 6.2,
+    "div_yield": 5.35,
+    "net_margin": 1.47,
+    "roe": 4.0,
+    "debt_eq": 1.13,
+    "rev_growth": -1.31,
+    "eps_growth": -9.75,
+    "perf_w": -1.13,
+    "perf_1m": -8.08,
+    "perf_3m": -8.25,
+    "perf_ytd": 5.4,
+    "perf_y": 4.77,
+    "from_high": -15.78,
+    "from_low": 28.06,
+    "rsi": 44.24,
+    "beta": 1.37,
+    "target_upside": 38.11,
+    "target_price": 72.23,
+    "rec_mark": 1.29,
+    "rec_total": 12,
+    "employees": 31856,
+    "tv_symbol": "EURONEXT:SK",
+    "tv_currency": "EUR"
+   }
   }
  ],
  "discarded": [
   {
-   "ticker": "BEAN",
-   "company": "BELIMO Holding AG",
-   "value": 966630,
-   "insider": "Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica)",
-   "float": "79.8%",
-   "reason": "Precio de la operación incoherente con la cotización actual (revisar a mano)",
-   "country": "CH"
+   "ticker": "DOU",
+   "company": "Douglas AG",
+   "value": 121224,
+   "insider": "Bellaiche, Jean-Marc",
+   "float": "27.4%",
+   "reason": "Float bajo el 30%",
+   "country": "DE"
   },
   {
-   "ticker": "ACG",
-   "company": "ACG Metals Limited",
-   "value": 185280,
-   "insider": "Michael R. Pompeo",
-   "float": "63.6%",
-   "reason": "Liquidez baja: 152 mil € negociados al día (mínimo 400.000 €)",
-   "country": "GB"
+   "ticker": "DE0006305006",
+   "company": "DEUTZ Aktiengesellschaft",
+   "value": 91844,
+   "insider": "Voggenreiter, Dr. Dietmar, Schulte, Dr. Sebastian C.",
+   "float": "",
+   "country": "DE",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "GB0031977944",
-   "company": "The Lindsell Train Investment Trust plc",
-   "value": 118861,
-   "insider": "Alice Lindsell (PCA to Michael Lindsell), Michael Lindsell",
-   "float": "Sin dato",
-   "reason": "Sin datos de mercado en TradingView (float sin verificar)",
-   "country": "GB"
-  },
-  {
-   "ticker": "GB00BMFZVZ53",
-   "company": "Prospex Energy Plc",
-   "value": 64767,
-   "insider": "Tom Reynolds, Richard Jameson",
+   "ticker": "GB00BF33H870",
+   "company": "SkinBioTherapeutics PLC",
+   "value": 17956,
+   "insider": "Rachel Parsonage",
    "float": "",
    "country": "GB",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "IT0005379604",
-   "company": "CONFINVEST F.L.",
-   "value": 48136,
-   "insider": "Giulio Filippo Bolaffi",
+   "ticker": "GB00B1YPC344",
+   "company": "Fuller, Smith & Turner P.L.C.",
+   "value": 10661,
+   "insider": "Sir James Fuller",
    "float": "",
-   "country": "IT",
+   "reason": "Operación fuera de mercado",
+   "country": "GB"
+  },
+  {
+   "ticker": "DE0007037129",
+   "company": "RWE Aktiengesellschaft",
+   "value": 10001,
+   "insider": "Gerbaulet, Ute",
+   "float": "",
+   "country": "DE",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "CH0028422100",
-   "company": "Bellevue Group AG",
-   "value": 46553,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "ticker": "FR0000066755",
+   "company": "HAULOTTE GROUP",
+   "value": 8305,
+   "insider": "SOLEM SAS personne morale liée à ALEXANDRE SAUBOT",
    "float": "",
-   "country": "CH",
+   "country": "FR",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "GB0005746358",
-   "company": "McBride plc",
-   "value": 35026,
-   "insider": "Regi Aalstad",
+   "ticker": "FR0010341032",
+   "company": "FONCIERE INEA",
+   "value": 6328,
+   "insider": "GEST INVEST société civile personne morale liée à Philippe ROSIO",
+   "float": "",
+   "country": "FR",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "GB00BFZNLB60",
+   "company": "AJ Bell plc",
+   "value": 917,
+   "insider": "Mohamed Tagari, Karen Goodman, Kina Sinclair, Charles Musson, Ryan Hughes",
    "float": "",
    "country": "GB",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
@@ -389,128 +566,11 @@
   {
    "ticker": "FR0000073041",
    "company": "PIERRE ET VACANCES",
-   "value": 21751,
+   "value": 822,
    "insider": "Fidera Limited",
    "float": "",
    "reason": "Operación de hace más de 30 días (publicada tarde)",
    "country": "FR"
-  },
-  {
-   "ticker": "GB00B085SD50",
-   "company": "Ariana Resources plc",
-   "value": 17864,
-   "insider": "William Payne",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "DE0006223407",
-   "company": "ProCredit Holding AG",
-   "value": 17607,
-   "insider": "Chatzis, Georgios, Bibolli, Eriola, Joleska Popovska, Jovanka, Dagrosa, Christian, Beeck, Christoph",
-   "float": "",
-   "country": "DE",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "IT0005676140",
-   "company": "PIU’ MEDICAL",
-   "value": 17495,
-   "insider": "TEATE CAPITAL SRL",
-   "float": "",
-   "country": "IT",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB0004762810",
-   "company": "Johnson Service Group PLC  Entity",
-   "value": 14363,
-   "insider": "Nicola Keach",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB00B7N0K053",
-   "company": "Premier Foods plc",
-   "value": 13739,
-   "insider": "Simon Rose, Philippa Rose",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB00B0744359",
-   "company": "Essentra plc",
-   "value": 11911,
-   "insider": "Sharmila Nebhrajani OBE",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "DE000A1H8BV3",
-   "company": "NORMA Group SE",
-   "value": 9992,
-   "insider": "Seeger, Birgit",
-   "float": "",
-   "country": "DE",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "IT0005089476",
-   "company": "DIGITOUCH",
-   "value": 8740,
-   "insider": "Daniele Meini",
-   "float": "",
-   "country": "IT",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB00BP0RGD03",
-   "company": "The Berkeley Group Holdings plc",
-   "value": 8302,
-   "insider": "Kate Tinsley",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "DE000A41YGA6",
-   "company": "Nexum Group AG",
-   "value": 7160,
-   "insider": "Lise Investment GmbH, von Bismarck, Johannes",
-   "float": "",
-   "country": "DE",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB0003463287",
-   "company": "CT Progressive Income PLC",
-   "value": 3561,
-   "insider": "Nicky McCabe",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "FR0000066755",
-   "company": "HAULOTTE GROUP",
-   "value": 2042,
-   "insider": "SOLEM SAS personne morale liée à ALEXANDRE SAUBOT",
-   "float": "",
-   "country": "FR",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "FR0011027135",
-   "company": "PATRIMOINE ET COMMERCE",
-   "value": 332,
-   "insider": "GROUPE DUVAL SAS personne morale liée à Eric DUVAL",
-   "float": "",
-   "country": "FR",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   }
  ]
 }

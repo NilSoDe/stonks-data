@@ -135,6 +135,18 @@
    "value_eur": 496110
   }
  ],
+ "DE0005565204": [
+  {
+   "date": "2026-12-15",
+   "name": "Friedrich, Dr. Lars",
+   "value_eur": 64492
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Schmitt, Dr. Daniel",
+   "value_eur": 14360
+  }
+ ],
  "DE0006452907": [
   {
    "date": "2026-12-01",
@@ -243,6 +255,11 @@
    "date": "2026-11-16",
    "name": "Richter, Dr. Klaus Eberhard und Eva-Maria",
    "value_eur": 50436
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Sagel, Dr. Alexander",
+   "value_eur": 50854
   }
  ],
  "DE000ZAL1111": [
@@ -372,6 +389,13 @@
    "date": "2026-12-11",
    "name": "Antonio Cammisecra",
    "value_eur": 58165
+  }
+ ],
+ "FR0000121709": [
+  {
+   "date": "2026-12-15",
+   "name": "Loic MOUTAULT",
+   "value_eur": 802500
   }
  ],
  "FR0000121972": [
@@ -668,6 +692,11 @@
    "date": "2026-12-14",
    "name": "KILTEO LTD",
    "value_eur": 323938
+  },
+  {
+   "date": "2026-12-15",
+   "name": "KILTEO LTD",
+   "value_eur": 403600
   }
  ],
  "GB00BYW0PQ60": [

@@ -1,11 +1,29 @@
 {
- "mail_date": "2026-12-14",
+ "mail_date": "2026-12-15",
  "send": true,
- "subject": "Stonks Europa 14/12 – 2 oportunidades",
- "n_opportunities": 2,
- "n_cards": 2,
+ "subject": "Stonks Europa 15/12 – 4 oportunidades",
+ "n_opportunities": 4,
+ "n_cards": 4,
  "discarded_floor": 50000,
  "news_for": [
+  {
+   "ticker": "DUE",
+   "marker": "DUE",
+   "company": "Dürr Aktiengesellschaft",
+   "country": "Alemania",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "R3NK",
+   "marker": "R3NK",
+   "company": "RENK Group AG",
+   "country": "Alemania",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
   {
    "ticker": "MTLN",
    "marker": "MTLN",
@@ -14,30 +32,23 @@
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "LSEG",
-   "marker": "LSEG",
-   "company": "London Stock Exchange Group plc",
-   "country": "Reino Unido",
-   "currency": "GBP",
-   "currency_symbol": "£",
-   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "2 compras pasan los filtros. Destacan MTLN, LSEG.",
- "alerts": [],
+ "default_resumen": "4 compras pasan los filtros. Destacan DUE, R3NK, MTLN.",
+ "alerts": [
+  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy."
+ ],
  "amounts_currency": "EUR",
  "fx_eur": {
   "CHF": 0.9306,
   "GBP": 0.83538,
   "USD": 1.0754
  },
- "plain_text": "Stonks Europa 14/12: 2 oportunidades.\nMTLN ★★ · 323.938 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nLSEG ★ · 354.770 € · Elizabeth Corley (cargo no indicado)",
- "html_bytes": 27738,
+ "plain_text": "Stonks Europa 15/12: 4 oportunidades.\nDUE ★★ · 78.852 € · Dr. Lars Friedrich (miembro del consejo ejecutivo (Vorstand), y 1 más)\nR3NK ★★ · 50.854 € · Dr. Alexander Sagel (miembro del consejo ejecutivo (Vorstand))\nMTLN ★★ · 403.600 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nSK ★ · 802.500 € · Loic MOUTAULT (directivo (Directeur Général))\nAvisos: España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy.",
+ "html_bytes": 43704,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-14/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-14/mail.html",
- "generated_utc": "2026-12-14T19:59:28+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-15/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-15/mail.html",
+ "generated_utc": "2026-12-14T23:20:51+00:00",
  "datos_completos": true
 }
