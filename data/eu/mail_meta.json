@@ -1,52 +1,52 @@
 {
- "mail_date": "2026-12-15",
+ "mail_date": "2026-12-16",
  "send": true,
- "subject": "Stonks Europa 15/12 – 6 oportunidades",
- "n_opportunities": 6,
- "n_cards": 6,
+ "subject": "Stonks Europa 16/12 – 3 oportunidades",
+ "n_opportunities": 3,
+ "n_cards": 3,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "DUE",
-   "marker": "DUE",
-   "company": "Dürr Aktiengesellschaft",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "R3NK",
-   "marker": "R3NK",
-   "company": "RENK Group AG",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "MTLN",
-   "marker": "MTLN",
-   "company": "Metlen Energy & Metals PLC",
+   "ticker": "SER",
+   "marker": "SER",
+   "company": "Serica Energy PLC",
    "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "EBRO",
+   "marker": "EBRO",
+   "company": "EBRO FOODS, S.A.",
+   "country": "España",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "SK",
+   "marker": "SK",
+   "company": "SEB S.A.",
+   "country": "Francia",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "6 compras pasan los filtros. Destacan DUE, R3NK, MTLN.",
+ "default_resumen": "3 compras pasan los filtros. Destacan SER, EBRO, SK.",
  "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9306,
-  "GBP": 0.83538,
-  "USD": 1.0754
+  "CHF": 0.9321,
+  "GBP": 0.83685,
+  "USD": 1.0733
  },
- "plain_text": "Stonks Europa 15/12: 6 oportunidades.\nDUE ★★ · 78.852 € · Dr. Lars Friedrich (miembro del consejo ejecutivo (Vorstand), y 1 más)\nR3NK ★★ · 50.854 € · Dr. Alexander Sagel (miembro del consejo ejecutivo (Vorstand))\nMTLN ★★ · 403.600 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nMRL ★ · 99.018 € · Julia Bayón Pedraza (consejero (Consejera))\nEBRO ★ · 88.700 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nSK ★ · 802.500 € · Loic MOUTAULT (directivo (Directeur Général))",
- "html_bytes": 56847,
+ "plain_text": "Stonks Europa 16/12: 3 oportunidades.\nSER ★★ · 136.440 € · David Laton (consejero no ejecutivo (Chair), y 2 más)\nEBRO ★ · 71.377 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nSK ★ · 802.500 € · Loic MOUTAULT (directivo (Directeur Général))",
+ "html_bytes": 38767,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-15/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-15/mail.html",
- "generated_utc": "2026-12-15T01:32:16+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-16/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-16/mail.html",
+ "generated_utc": "2026-12-15T23:47:55+00:00",
  "datos_completos": true
 }
