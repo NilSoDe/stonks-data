@@ -1,78 +1,86 @@
-# Señales Stonks – mail del 15/12/2026
+# Señales Stonks – mail del 16/12/2026
 
-Periodo: Form 4 publicados del 14/12 al 14/12 (hora de Nueva York).
+Periodo: Form 4 publicados del 15/12 al 15/12 (hora de Nueva York).
 
 ## Oportunidades
 
 | Ticker | Tipo | Insiders | Importe | Float | Precio | Cluster 30d | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|
-| MTDR | Persona | Elsener William Thomas (EVP, Reservoir Engineering), Foran Joseph Wm (COB, CEO) | 681,060 $ | 92.7% / 92.7% | 42.58 | 4 | Oportunista | Short interest alto (12.5% del float): posible subida brusca si los bajistas cierran; Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+1%) · Ya salió el 2026-12-11 |
-| UPST | Persona | Bernard Peter J (Dir) | 164,680 $ | 85.5% / 85.5% | 16.11 | 3 | Primera compra en 3 años | Aumenta su posición un 88%; Short interest alto (31.7% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-11-23 |
-| LOGC | Persona | Levy Paul S (Dir), Ward Mark Joseph (Pres) | 2,287,368 $ | 96.2% | 14.65 | 2 | Primera compra en 3 años | Posición nueva; Primera compra en mercado abierto en 3 años (oportunista) | Float de una sola fuente; Liquidez sin verificar |
-| BSM | Persona | Carter Thomas L Jr (Exec COB) | 746,093 $ | 79.2% / 79.1% | 13.0 | 2 | Oportunista | Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (menos del 1%) · Ya salió el 2026-11-26 |
-| LRN | Persona | Shepherd Brian A. (Dir) | 614,550 $ | 96.6% / 96.6% | 79.8 | 2 | Primera compra en 3 años | Short interest alto (20.4% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  · Ya salió el 2026-12-03 |
-| CECO | Persona | Mannarino Claudio A (Dir), Wallman Richard F (Dir) | 600,375 $ | 88.2% / 88.2% | 52.2 | 2 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) | Aumento de posición simbólico (+3%) |
-| LX | Persona | Xiao Wenjie (CEO) | 197,653 $ | 100.0% / 100.0% | 0.83 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) | Penny stock: alta volatilidad y diferencial amplio; Ya sube un 40% en un mes; Aumento de posición simbólico (+4%) · Ya salió el 2026-12-11 |
-| QSI | Persona | Kummeth Charles R. (Dir) | 981,546 $ | 86.1% / 86.1% | 1.17 | 1 | Oportunista | Aumenta su posición un 117%; Compra oportunista, fuera de su patrón habitual | Penny stock: alta volatilidad y diferencial amplio; Cotiza un 19% por encima del precio del insider |
-| LKFN | Persona | Welch M Scott (Dir) | 542,897 $ | 96.1% / 96.5% | 52.93 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  · Ya salió el 2026-12-10 |
-| GEVO | Persona | Werpy Todd Allen (Dir) | 112,470 $ | 95.1% / 95.1% | 1.44 | 1 | Primera compra en 3 años | Aumenta su posición un 120%; Primera compra en mercado abierto en 3 años (oportunista) | Penny stock: alta volatilidad y diferencial amplio |
-| LFMD | Persona | Febbo William J (Dir) | 100,470 $ | 81.4% / 81.3% | 1.34 | 1 | Primera compra en 3 años | Short interest alto (25.1% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) | Penny stock: alta volatilidad y diferencial amplio |
+| BHR | Persona | Haggerty Stephen G (Dir) | 103,680 $ | 74.8% / 74.8% | 1.72 | 5 | Primera compra en 3 años | Posición nueva; Cotiza un 15% por debajo del precio del insider; Primera compra en mercado abierto en 3 años (oportunista) | Penny stock: alta volatilidad y diferencial amplio · Ya salió el 2026-12-02 |
+| COFS | Persona | Burrough Eric E (Dir), McConnell Gregory A (Dir), Burke Michael J. Jr. (Pres) | 197,669 $ | 93.1% / 93.1% | 31.26 | 3 | Oportunista | Compra oportunista, fuera de su patrón habitual | Form 4 no revisado; Aumento de posición simbólico (+3%) |
+| EQBK | Persona | Schlehuber Lisa Ann (Dir) | 200,196 $ | 80.6% / 80.7% | 41.5 | 2 | Oportunista | Aumenta su posición un 217%; Compra oportunista, fuera de su patrón habitual |  |
+| BBCI | Persona | Loo See Yuen (CEO, 10%) | 154,100 $ | 88.6% / 88.7% | 4.32 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) | Penny stock: alta volatilidad y diferencial amplio; Ya sube un 263% en un mes; Aumento de posición simbólico (menos del 1%) · Ya salió el 2026-12-10 |
+| PROK | Persona | Legorreta Pablo G. (Dir, 10%) | 28,749,998 $ | 53.8% / 53.7% | 1.11 | 1 | Oportunista | Aumenta su posición un 108%; Short interest alto (20.9% del float): posible subida brusca si los bajistas cierran; Compra oportunista, fuera de su patrón habitual | Penny stock: alta volatilidad y diferencial amplio |
+| HOOD | Persona | Malka Meyer (Dir) | 14,941,777 $ | 96.3% / 96.2% | 63.93 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  · Ya salió el 2026-12-01 |
+| TFIN | Persona | Sepulveda Carlos M (Dir) | 1,497,300 $ | 94.1% / 94.1% | 47.14 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  |
+| GEV | Persona | Angel Stephen F (Dir) | 1,043,096 $ | 99.8% / 99.8% | 706.16 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) |  |
+| LMND | Persona | Wininger Shai (Pres) | 1,010,240 $ | 88.7% / 88.6% | 37.81 | 1 | Primera compra en 3 años | Short interest alto (17.9% del float): posible subida brusca si los bajistas cierran; Primera compra en mercado abierto en 3 años (oportunista) |  |
+| LADR | Persona | Durst Douglas (Dir) | 883,900 $ | 87.3% / 87.3% | 8.58 | 1 | Primera compra en 3 años | Primera compra en mercado abierto en 3 años (oportunista) | Aumento de posición simbólico (+3%) |
+| CHMG | Persona | Streeter Jeffrey B (Dir), Streeter Jeffrey B (Dir) | 487,108 $ | 75.5% / 75.4% | 69.48 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual |  |
+| VOGX | Persona | Toombs Kenneth John (Dir) | 140,000 $ | 64.2% / 64.3% | 13.14 | 1 | Primera compra en 3 años | Posición nueva; Primera compra en mercado abierto en 3 años (oportunista) |  |
+| NTB | Persona | Lynch Mark T (Dir) | 102,000 $ | 97.7% / 98.3% | 50.32 | 1 | Oportunista | Compra oportunista, fuera de su patrón habitual | Aumento de posición simbólico (+1%) · Ya salió el 2026-12-14 |
 
 ## Descartadas
 
 | Ticker | Importe | Float | Motivo |
 |---|---|---|---|
-| SKYD | 4,161,592 $ | 48.8% / 49.1% | Float bajo el 50% |
-| LENZ | 2,517,172 $ | - | No es directivo ni consejero (10%) |
-| ECX | 948,561 $ | 48.1% / 44.6% | Float bajo el 50% |
-| SAMG | 907,897 $ | - | No es directivo ni consejero (10%) |
-| GRNT | 643,800 $ | - | Operación del 18/05/2026, publicada tarde |
-| CSANY | 502,400 $ | Sin dato | Float sin verificar (ni Finviz ni TradingView) |
-| PRTA | 403,250 $ | - | No es directivo ni consejero (10%) |
-| LENZ | 395,577 $ | - | No es directivo ni consejero (10%) |
-| NWFL | 127,372 $ | - | Acciones en lugar de sueldo u honorarios (Form 4) |
-| ARAY | 100,575 $ | 95.7% | Capitalización de 11 M$ (mínimo 50 M$) |
-| ONEW | 90,144 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| CELC | 85,000 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| VANI | 83,552 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| MPB | 65,979 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| MLP | 56,560 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| MAA | 52,340 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| ONCY | 51,700 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| TCBX | 49,766 $ | - | Cargo sin especificar en OpenInsider (See Remarks) |
-| GRNT | 48,993 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| PRFX | 46,331 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| CWBC | 43,800 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| BZUN | 39,650 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| LFT | 39,585 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| KULR | 36,516 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| LND | 36,186 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| OPNW | 31,341 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| OPAL | 28,077 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| BBT | 27,550 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| AZTA | 27,000 $ | - | Operación del 09/05/2025, publicada tarde |
-| NBBK | 24,347 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| NTHI | 22,430 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| PKBK | 21,713 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| EVLV | 20,480 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| GROV | 20,000 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| NWBI | 19,898 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| DCGO | 19,420 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| LTRX | 19,250 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| USCB | 17,870 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| SRBK | 16,976 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| ZEO | 16,436 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| LOVE | 9,839 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| STKS | 9,500 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| MIND | 7,968 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| AIM | 7,250 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| VTIX | 7,028 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| DCM | 6,981 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| CREX | 4,928 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| AGMB | 3,322 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| UXIN | 2,000 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| CMDB | 1,466 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| PPG | 1,419 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| AKBA | 340 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| CTTH | 190 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
-| AZTR | 143 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| TEAM | 1,687,443 $ | - | Plan 10b5-1 (Form 4) |
+| CAPL | 387,716 $ | 46.6% / 46.6% | Float bajo el 50% |
+| WAL | 247,120 $ | - | No es directivo ni consejero (Vice Chair, CBO, Deposits) |
+| YSG | 167,763 $ | 95.7% / 95.7% | Liquidez baja: 223 mil $ negociados al día (mínimo 500.000 $) |
+| AOMC | 124,773 $ | 89.4% | Capitalización de 16 M$ (mínimo 50 M$) |
+| OPAL | 121,200 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| BLBD | 115,025 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| RNGR | 99,111 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| TISI | 95,712 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| MTDR | 95,620 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| ASB | 91,998 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| LFMD | 86,600 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| GLBS | 84,589 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| BV | 82,740 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CVGI | 74,100 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| DAKT | 71,570 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| IBOC | 59,620 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| NSPR | 59,599 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| EMYB | 59,564 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| MBBC | 55,198 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| HYNE | 52,104 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| LOVE | 51,663 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| MBWM | 49,955 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CE | 49,854 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| GROV | 49,775 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CLFD | 49,742 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| DAIO | 49,275 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| FLNT | 39,643 $ | - | No es directivo ni consejero (10%) |
+| MIND | 38,288 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| SMID | 36,272 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| RDZN | 34,830 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| TYGO | 34,190 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| WSBK | 26,705 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| FRME | 25,031 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| DLPN | 24,911 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| COPR | 22,456 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CWBC | 21,400 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| MGEE | 21,251 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| XHLD | 20,639 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| MAMA | 19,710 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CTM | 19,420 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CULP | 18,440 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| CBAN | 17,250 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| NPB | 16,713 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| KLTR | 16,175 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| FTH | 13,740 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| THM | 12,500 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| SCWO | 12,440 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| QUIK | 11,025 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| FLNT | 10,486 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| JCTC | 9,715 $ | - | No es directivo ni consejero (10%) |
+| LND | 8,745 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| DXR | 8,100 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| RHEP | 7,643 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| SKYE | 7,637 $ | - | No es directivo ni consejero (10%) |
+| MOB | 7,119 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| NKSH | 6,580 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| SKAS | 6,198 $ | - | No es directivo ni consejero (10%) |
+| APCX | 1,800 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
+| ELWT | 1,550 $ | - | Bajo el mínimo (100.000 $ por insider o 250.000 $ en cluster) |
