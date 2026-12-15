@@ -5,7 +5,7 @@
   "to": "2026-12-14",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-14T23:20:51+00:00",
+ "generated_utc": "2026-12-15T01:32:16+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -18,9 +18,7 @@
   "GBP": 0.83538,
   "USD": 1.0754
  },
- "alerts": [
-  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy."
- ],
+ "alerts": [],
  "notes": [
   "Reino Unido: 4 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/future--futr/director-pdmr-shareholding/9924839, https://www.investegate.co.uk/announcement/rns/raspberry-pi-holdings-wi---rpi/pdmr-shareholding/9924568, https://www.investegate.co.uk/announcement/eqs/halfords-group--hfd/halfords-group-plc-director-pdmr-shareholdin-/9924218, https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9923593"
  ],
@@ -45,8 +43,11 @@
    "purchases": 6
   },
   "ES": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "documents": 12,
+   "errors": 0,
+   "unparsed": 0,
+   "purchases": 8
   },
   "IT": {
    "ok": true,
@@ -72,7 +73,7 @@
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 5
+   "rows": 7
   },
   "ficha_tradingview": {
    "ok": true,
@@ -84,68 +85,158 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 165,
-    "ms_max": 165
+    "ms_avg": 151,
+    "ms_max": 151
    },
    "bdif.amf-france.org": {
-    "n": 20,
+    "n": 1,
+    "cache": 19,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 781,
+    "ms_max": 781
+   },
+   "internet.cnmv.es": {
+    "n": 2,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 516,
-    "ms_max": 750
-   },
-   "internet.cnmv.es": {
-    "n": 0,
-    "cache": 0,
-    "retries": 6,
-    "errors": 3,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 916,
+    "ms_max": 917
    },
    "portal.mvp.bafin.de": {
     "n": 43,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 151,
-    "ms_max": 656
+    "ms_avg": 132,
+    "ms_max": 816
    },
    "scanner.tradingview.com": {
-    "n": 5,
+    "n": 6,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 114,
-    "ms_max": 192
+    "ms_avg": 111,
+    "ms_max": 160
+   },
+   "www.cnmv.es": {
+    "n": 12,
+    "cache": 0,
+    "retries": 1,
+    "errors": 0,
+    "ms_avg": 774,
+    "ms_max": 922
    },
    "www.emarketstorage.it": {
-    "n": 3,
-    "cache": 0,
+    "n": 2,
+    "cache": 1,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 966,
-    "ms_max": 1154
+    "ms_avg": 1103,
+    "ms_max": 1107
    },
    "www.investegate.co.uk": {
-    "n": 36,
-    "cache": 0,
+    "n": 1,
+    "cache": 35,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 239,
-    "ms_max": 515
+    "ms_avg": 574,
+    "ms_max": 574
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 436,
-    "ms_max": 436
+    "ms_avg": 606,
+    "ms_max": 606
    }
   }
  },
  "opportunities": [
+  {
+   "ticker": "MRL",
+   "company": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "country": "ES",
+   "country_es": "España",
+   "isin": "ES0105025003",
+   "exchange": "BME",
+   "currency": "EUR",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Julia Bayón Pedraza",
+     "title": "Consejero (Consejera)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 99018,
+     "value_local": 99018,
+     "currency": "EUR",
+     "trade_date": "2026-12-11",
+     "tipo": "Persona",
+     "conditions": "",
+     "source": "CNMV",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 3,
+   "total_value": 99018,
+   "avg_buy_price": 11.21,
+   "has_ceo_cfo": false,
+   "float_tradingview": 69.0,
+   "float_text": "69.0%",
+   "shs_float": "427.20M",
+   "market_cap": 7003518129,
+   "market_cap_local": 7003518129,
+   "price": 11.14,
+   "avg_volume": null,
+   "dollar_volume": 21437228,
+   "earnings": "2027-02-26",
+   "perf_month": "-6.7%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": -0.6,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Cluster: 3 directivos comprando en 30 días"
+   ],
+   "ya_salio": "2026-11-26",
+   "extra": {
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "pe": 7.72,
+    "pb": 0.73,
+    "ev_ebitda": 25.14,
+    "div_yield": 3.01,
+    "net_margin": 144.65,
+    "roe": 10.04,
+    "debt_eq": 0.57,
+    "rev_growth": 15.51,
+    "eps_growth": 26.48,
+    "perf_w": -4.3,
+    "perf_1m": -6.7,
+    "perf_3m": -9.8,
+    "perf_ytd": -10.16,
+    "perf_y": -9.06,
+    "from_high": -30.03,
+    "from_low": 2.39,
+    "rsi": 40.07,
+    "beta": 0.79,
+    "target_upside": 46.71,
+    "target_price": 16.34,
+    "rec_mark": 1.18,
+    "rec_total": 20,
+    "employees": 295,
+    "tv_symbol": "BME:MRL",
+    "tv_currency": "EUR"
+   }
+  },
   {
    "ticker": "DUE",
    "company": "Dürr Aktiengesellschaft",
@@ -407,6 +498,89 @@
    }
   },
   {
+   "ticker": "EBRO",
+   "company": "EBRO FOODS, S.A.",
+   "country": "ES",
+   "country_es": "España",
+   "isin": "ES0112501012",
+   "exchange": "BME",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
+     "title": "Consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 88700,
+     "value_local": 88700,
+     "currency": "EUR",
+     "trade_date": "2026-12-11",
+     "tipo": "Entidad vinculada",
+     "conditions": "",
+     "source": "CNMV",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 2,
+   "total_value": 88700,
+   "avg_buy_price": 17.74,
+   "has_ceo_cfo": false,
+   "float_tradingview": 31.1,
+   "float_text": "31.1%",
+   "shs_float": "47.82M",
+   "market_cap": 2748035905,
+   "market_cap_local": 2748035905,
+   "price": 17.98,
+   "avg_volume": null,
+   "dollar_volume": 487021,
+   "earnings": "2027-03-01",
+   "perf_month": "-0.2%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 1.4,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Cluster: 2 directivos comprando en 30 días"
+   ],
+   "ya_salio": "2026-11-27",
+   "extra": {
+    "sector": "Process Industries",
+    "industry": "Agricultural Commodities/Milling",
+    "pe": 12.47,
+    "pb": 1.17,
+    "ev_ebitda": 7.37,
+    "div_yield": 3.13,
+    "net_margin": 7.5,
+    "roe": 9.81,
+    "debt_eq": 0.24,
+    "rev_growth": -4.44,
+    "eps_growth": 13.17,
+    "perf_w": -1.86,
+    "perf_1m": -0.22,
+    "perf_3m": -1.43,
+    "perf_ytd": -2.6,
+    "perf_y": -1.86,
+    "from_high": -8.45,
+    "from_low": 2.74,
+    "rsi": 48.47,
+    "beta": 0.19,
+    "target_upside": 10.5,
+    "target_price": 19.87,
+    "rec_mark": 1.64,
+    "rec_total": 11,
+    "employees": 6586,
+    "tv_symbol": "BME:EBRO",
+    "tv_currency": "EUR"
+   }
+  },
+  {
    "ticker": "SK",
    "company": "SEB S.A.",
    "country": "FR",
@@ -552,6 +726,24 @@
    "insider": "GEST INVEST société civile personne morale liée à Philippe ROSIO",
    "float": "",
    "country": "FR",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "ES0173358039",
+   "company": "RENTA 4 BANCO, S.A.",
+   "value": 5908,
+   "insider": "CARTERA DE DIRECTIVOS 2024, S.A.",
+   "float": "",
+   "country": "ES",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "ES0173516115",
+   "company": "REPSOL, S.A.",
+   "value": 5093,
+   "insider": "ANTONIO LORENZO SIERRA, FRANCISCO JOSÉ GEA PASCUAL DEL RIQUELME, JUAN ABASCAL HEREDERO, SUSANA MESEGUER CALAS, LUIS CABRA DUEÑAS",
+   "float": "",
+   "country": "ES",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
