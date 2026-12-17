@@ -314,6 +314,21 @@
    "date": "2026-12-15",
    "name": "Julia Bayón Pedraza",
    "value_eur": 99018
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Miguel Oñate Rino",
+   "value_eur": 106700
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Ismael Clemente Orrego",
+   "value_eur": 106500
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Jose Luis de Mora Gil-Gallardo",
+   "value_eur": 106500
   }
  ],
  "ES0112501012": [
@@ -361,6 +376,11 @@
    "date": "2026-12-16",
    "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
    "value_eur": 71377
+  },
+  {
+   "date": "2026-12-17",
+   "name": "MENDIBEA 2002, S.L.",
+   "value_eur": 794236
   }
  ],
  "ES0113900J37": [
@@ -404,6 +424,13 @@
    "date": "2026-12-11",
    "name": "Antonio Cammisecra",
    "value_eur": 58165
+  }
+ ],
+ "FR0000054470": [
+  {
+   "date": "2026-12-17",
+   "name": "GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT",
+   "value_eur": 3900967
   }
  ],
  "FR0000121709": [
@@ -552,6 +579,11 @@
    "date": "2026-12-16",
    "name": "Martin Copeland",
    "value_eur": 28260
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Michiel Soeting",
+   "value_eur": 122922
   }
  ],
  "GB00B0SWJX34": [

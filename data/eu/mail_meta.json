@@ -1,11 +1,29 @@
 {
- "mail_date": "2026-12-16",
+ "mail_date": "2026-12-17",
  "send": true,
- "subject": "Stonks Europa 16/12 – 3 oportunidades",
- "n_opportunities": 3,
- "n_cards": 3,
+ "subject": "Stonks Europa 17/12 – 4 oportunidades",
+ "n_opportunities": 4,
+ "n_cards": 4,
  "discarded_floor": 50000,
  "news_for": [
+  {
+   "ticker": "MRL",
+   "marker": "MRL",
+   "company": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "country": "España",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "UBI",
+   "marker": "UBI",
+   "company": "UBISOFT ENTERTAINMENT",
+   "country": "Francia",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
   {
    "ticker": "SER",
    "marker": "SER",
@@ -14,39 +32,24 @@
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "EBRO",
-   "marker": "EBRO",
-   "company": "EBRO FOODS, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "SK",
-   "marker": "SK",
-   "company": "SEB S.A.",
-   "country": "Francia",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "3 compras pasan los filtros. Destacan SER, EBRO, SK.",
- "alerts": [],
+ "default_resumen": "4 compras pasan los filtros. Destacan MRL, UBI, SER.",
+ "alerts": [
+  "Alemania: la fuente oficial ha fallado (400 Client Error). Sin datos de este país hoy.",
+  "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
+ ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9321,
-  "GBP": 0.83685,
-  "USD": 1.0733
+  "CHF": 0.9326,
+  "GBP": 0.83885,
+  "USD": 1.0704
  },
- "plain_text": "Stonks Europa 16/12: 3 oportunidades.\nSER ★★ · 136.440 € · David Laton (consejero no ejecutivo (Chair), y 2 más)\nEBRO ★ · 71.377 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nSK ★ · 802.500 € · Loic MOUTAULT (directivo (Directeur Général))",
- "html_bytes": 38767,
+ "plain_text": "Stonks Europa 17/12: 4 oportunidades.\nMRL ★★ · 319.700 € · Miguel Oñate Rino (consejero (Consejero ejecutivo), y 2 más)\nUBI ★★ · 3,90 M€ · GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT (directivo (DIRECTEUR GENERAL DELEGUE))\nSER ★ · 122.922 € · Michiel Soeting (consejero no ejecutivo (Independent Non-Executive Director))\nEBRO ★ · 794.236 € · S.L. Mendibea 2002 (consejero (JOSE IGNACIO COMENGE SÁNCHEZ-REAL))\nAvisos: Alemania: la fuente oficial ha fallado (400 Client Error). Sin datos de este país hoy. · Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
+ "html_bytes": 46500,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-16/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-16/mail.html",
- "generated_utc": "2026-12-15T23:47:55+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-17/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-17/mail.html",
+ "generated_utc": "2026-12-17T10:30:10+00:00",
  "datos_completos": true
 }

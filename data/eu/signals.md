@@ -1,35 +1,43 @@
-# Señales Stonks Europa – mail del 16/12/2026
+# Señales Stonks Europa – mail del 17/12/2026
 
-Periodo: registros publicados del 15/12 al 15/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
+Periodo: registros publicados del 16/12 al 16/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
 
 ## AVISOS
 
-- Reino Unido: 1 anuncio con formato poco habitual no se ha podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-shareholding/9927324
+- Alemania: la fuente oficial ha fallado (400 Client Error). Sin datos de este país hoy.
+- Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.
+- Reino Unido: 3 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/nova-ljubljanska-banka-d-d-ljubljana--nlb/notification-on-pdmr-transactions/9929881, https://www.investegate.co.uk/announcement/rns/great-southern-copper--gscu/director-pdmr-shareholdings-/9929654, https://www.investegate.co.uk/announcement/rns/mortgage-advice-bureau-holdings---mab1/director-pdmr-shareholding/9929397
 
 ## Oportunidades
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | SER | Serica Energy PLC | David Laton (Consejero no ejecutivo (Chair)), Katherine Coppinger (Consejero no ejecutivo (Senior Independent Non-Executive Director)), Martin Copeland (Directivo (Chief Financial Officer)) | 136,440 € | 90.2% | 2.148 GBP | 3 | Sin historial | Cluster: 3 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| ES | EBRO | EBRO FOODS, S.A. | CORPORACIÓN ECONÓMICA DELTA, S.A. (Consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE)) | 71,377 € | 31.1% | 17.96 EUR | 2 | Sin historial | Cluster: 2 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| FR | SK | SEB S.A. | Loic MOUTAULT (Directivo (Directeur Général)) | 802,500 € | 50.4% | 53.05 EUR | 1 | Sin historial | Compra grande: 802.500 € | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| ES | MRL | MERLIN PROPERTIES, SOCIMI, S.A. | Miguel Oñate Rino (Consejero (Consejero ejecutivo)), Ismael Clemente Orrego (Consejero (Consejero ejecutivo)), Jose Luis de Mora Gil-Gallardo (Consejero (Consejero)) | 319,700 € | 69.0% | 11.01 EUR | 5 | Sin historial | Compra grande: 319.700 €; Cluster: 5 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | SER | Serica Energy PLC | Michiel Soeting (Consejero no ejecutivo (Independent Non-Executive Director)) | 122,922 € | 90.2% | 2.254 GBP | 4 | Sin historial | Cluster: 4 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| ES | EBRO | EBRO FOODS, S.A. | MENDIBEA 2002, S.L. (Consejero (JOSE IGNACIO COMENGE SÁNCHEZ-REAL)) | 794,236 € | 31.1% | 17.94 EUR | 3 | Sin historial | Compra grande: 794.236 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| FR | UBI | UBISOFT ENTERTAINMENT | GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT (Directivo (DIRECTEUR GENERAL DELEGUE)) | 3,900,967 € | 70.3% | 3.948 EUR | 1 | Sin historial | Compra grande: 3.900.967 € | Penny stock: alta volatilidad y diferencial amplio; Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
 | País | Valor | Importe | Float | Motivo |
 |---|---|---|---|---|
-| CH | Galenica AG | 203,841 € | - | Plan de empleados, opciones u oferta pública (no es una compra de mercado) |
-| CH | nebag ag | 98,970 € | 42.1% | Liquidez baja: 28 mil € negociados al día (mínimo 400.000 €) |
-| GB | British American Tobacco p.l.c. | 93,235 € | 99.9% | Liquidez baja: 152 mil € negociados al día (mínimo 400.000 €) |
-| GB | The Lindsell Train Investment Trust plc | 79,943 € | Sin dato | Sin datos de mercado en TradingView (float sin verificar) |
-| GB | The Smarter Web Company PLC | 66,810 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | Pentixapharm Holding AG | 55,967 € | 70.4% | Liquidez baja: 60 mil € negociados al día (mínimo 400.000 €) |
-| GB | The Property Franchise Group plc | 23,896 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Eden BioSolutions plc | 23,883 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| ES | RENTA 4 BANCO, S.A. | 14,112 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| FR | HAULOTTE GROUP | 8,305 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | Nexum Group AG | 7,750 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Serval Resources Plc | 7,170 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | Douglas AG | 6,380 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | PWO AG | 4,600 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | Blue Cap AG | 2,690 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | Valartis Group AG | 178,259 € | 88.1% | Capitalización de 26 M€ (mínimo 45 M€) |
+| CH | SHL Telemedicine Ltd. | 149,110 € | 41.6% | Capitalización de 39 M€ (mínimo 45 M€) |
+| CH | EPH European Property Holdings Plc | 81,557 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | Galenica AG | 80,420 € | - | Plan de empleados, opciones u oferta pública (no es una compra de mercado) |
+| GB | Kazera Global plc | 64,746 € | 53.7% | Capitalización de 17 M€ (mínimo 45 M€) |
+| FR | ROCHE BOBOIS SA | 50,100 € | 100.0% | Liquidez baja: 30 mil € negociados al día (mínimo 400.000 €) |
+| CH | TEMENOS AG | 48,949 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Lancashire Holdings Limited | 47,656 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Crimson Tide plc | 35,423 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | PCI PAL PLC | 25,630 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | nebag ag | 24,855 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Aberdeen Group plc | 23,716 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | DFS Furniture PLC | 23,591 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Brave Bison Group plc | 21,458 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| FR | HAULOTTE GROUP | 18,511 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | JpMorgan China Growth & Income (JCGI) | 13,535 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Victrex plc | 12,238 € | - | Operación fuera de mercado |
+| GB | JPMorgan Japanese Inv Trust (JFJ) | 6,088 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| FR | U 10 CORP | 1,783 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| FR | PATRIMOINE ET COMMERCE | 428 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
