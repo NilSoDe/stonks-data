@@ -11,9 +11,9 @@ Periodo: registros publicados del 17/12 al 17/12. Alemania (BaFin), Suiza (SIX),
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | CHG | Chemring Group PLC | Tom Newman (Otro directivo (PDMR)) | 59,312 € | 94.9% | 5.92 GBP | 3 | Sin historial | Cluster: 3 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | CHG | Chemring Group PLC | Tom Newman (Otro directivo (PDMR)) | 59,312 € | 94.9% | 5.88 GBP | 3 | Sin historial | Cluster: 3 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 | DE | FME | Fresenius Medical Care AG | Häring, Dr. Jörg (Directivo (consejo ejecutivo)) | 201,097 € | 75.0% | 38.86 EUR | 1 | Primera compra en 3 años | Primera compra en mercado en 3 años (oportunista) |  |
-| ES | EBRO | EBRO FOODS, S.A. | CORPORACIÓN ECONÓMICA DELTA, S.A. (Consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE)) | 748,550 € | 31.1% | 17.94 EUR | 3 | Sin historial | Compra grande: 748.550 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| ES | EBRO | EBRO FOODS, S.A. | CORPORACIÓN ECONÓMICA DELTA, S.A. (Consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE)) | 748,550 € | 31.1% | 17.9 EUR | 3 | Sin historial | Compra grande: 748.550 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
