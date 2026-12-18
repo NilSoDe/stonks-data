@@ -1,54 +1,54 @@
 {
- "mail_date": "2026-12-17",
+ "mail_date": "2026-12-18",
  "send": true,
- "subject": "Stonks Europa 17/12 – 5 oportunidades",
- "n_opportunities": 5,
- "n_cards": 5,
+ "subject": "Stonks Europa 18/12 – 3 oportunidades",
+ "n_opportunities": 3,
+ "n_cards": 3,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "MRL",
-   "marker": "MRL",
-   "company": "MERLIN PROPERTIES, SOCIMI, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "UBI",
-   "marker": "UBI",
-   "company": "UBISOFT ENTERTAINMENT",
-   "country": "Francia",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "SER",
-   "marker": "SER",
-   "company": "Serica Energy PLC",
+   "ticker": "CHG",
+   "marker": "CHG",
+   "company": "Chemring Group PLC",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "FME",
+   "marker": "FME",
+   "company": "Fresenius Medical Care AG",
+   "country": "Alemania",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "EBRO",
+   "marker": "EBRO",
+   "company": "EBRO FOODS, S.A.",
+   "country": "España",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "5 compras pasan los filtros. Destacan MRL, UBI, SER.",
+ "default_resumen": "3 compras pasan los filtros. Destacan CHG, FME, EBRO.",
  "alerts": [
-  "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
+  "Italia: 7 de 7 documentos de la fuente oficial no se han podido leer."
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9326,
-  "GBP": 0.83885,
-  "USD": 1.0704
+  "CHF": 0.9302,
+  "GBP": 0.83848,
+  "USD": 1.0711
  },
- "plain_text": "Stonks Europa 17/12: 5 oportunidades.\nMRL ★★ · 319.700 € · Miguel Oñate Rino (consejero (Consejero ejecutivo), y 2 más)\nUBI ★★ · 3,90 M€ · GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT (directivo (DIRECTEUR GENERAL DELEGUE))\nSER ★ · 122.922 € · Michiel Soeting (consejero no ejecutivo (Independent Non-Executive Director))\nRWE ★ · 67.526 € · Mag. Dr. h.c. Monika Kircher (miembro del consejo de supervisión (Aufsichtsrat))\nEBRO ★ · 794.236 € · S.L. Mendibea 2002 (consejero (JOSE IGNACIO COMENGE SÁNCHEZ-REAL))\nAvisos: Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
- "html_bytes": 53262,
+ "plain_text": "Stonks Europa 18/12: 3 oportunidades.\nCHG ★ · 59.312 € · Tom Newman (otro directivo (PDMR))\nFME ★ · 201.097 € · Dr. Jörg Häring (miembro del consejo ejecutivo (Vorstand))\nEBRO ★ · 748.550 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nAvisos: Italia: 7 de 7 documentos de la fuente oficial no se han podido leer.",
+ "html_bytes": 38942,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-17/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-17/mail.html",
- "generated_utc": "2026-12-17T11:51:58+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-18/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-18/mail.html",
+ "generated_utc": "2026-12-18T10:01:28+00:00",
  "datos_completos": true
 }

@@ -147,6 +147,13 @@
    "value_eur": 14360
   }
  ],
+ "DE0005785802": [
+  {
+   "date": "2026-12-18",
+   "name": "Häring, Dr. Jörg",
+   "value_eur": 201097
+  }
+ ],
  "DE0006452907": [
   {
    "date": "2026-12-01",
@@ -388,6 +395,11 @@
    "date": "2026-12-17",
    "name": "MENDIBEA 2002, S.L.",
    "value_eur": 794236
+  },
+  {
+   "date": "2026-12-18",
+   "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
+   "value_eur": 748550
   }
  ],
  "ES0113900J37": [
@@ -670,6 +682,11 @@
    "date": "2026-12-11",
    "name": "Kate Rock",
    "value_eur": 64842
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Tom Newman",
+   "value_eur": 59312
   }
  ],
  "GB00B67G5X01": [
