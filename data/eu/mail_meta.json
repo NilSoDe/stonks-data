@@ -1,54 +1,52 @@
 {
- "mail_date": "2026-12-18",
+ "mail_date": "2026-12-21",
  "send": true,
- "subject": "Stonks Europa 18/12 – 3 oportunidades",
- "n_opportunities": 3,
- "n_cards": 3,
+ "subject": "Stonks Europa 21/12 – 7 oportunidades",
+ "n_opportunities": 7,
+ "n_cards": 7,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "CHG",
-   "marker": "CHG",
-   "company": "Chemring Group PLC",
+   "ticker": "MRL",
+   "marker": "MRL",
+   "company": "MERLIN PROPERTIES, SOCIMI, S.A.",
+   "country": "España",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "DRX",
+   "marker": "DRX",
+   "company": "Drax Group plc",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
   },
   {
-   "ticker": "FME",
-   "marker": "FME",
-   "company": "Fresenius Medical Care AG",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "EBRO",
-   "marker": "EBRO",
-   "company": "EBRO FOODS, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
+   "ticker": "MTL",
+   "marker": "MTL",
+   "company": "METALS EXPLORATION PLC",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "3 compras pasan los filtros. Destacan CHG, FME, EBRO.",
- "alerts": [
-  "Italia: 7 de 7 documentos de la fuente oficial no se han podido leer."
- ],
+ "default_resumen": "7 compras pasan los filtros. Destacan MRL, DRX, MTL.",
+ "alerts": [],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9302,
-  "GBP": 0.83848,
-  "USD": 1.0711
+  "CHF": 0.9293,
+  "GBP": 0.83648,
+  "USD": 1.0704
  },
- "plain_text": "Stonks Europa 18/12: 3 oportunidades.\nCHG ★ · 59.312 € · Tom Newman (otro directivo (PDMR))\nFME ★ · 201.097 € · Dr. Jörg Häring (miembro del consejo ejecutivo (Vorstand))\nEBRO ★ · 748.550 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nAvisos: Italia: 7 de 7 documentos de la fuente oficial no se han podido leer.",
- "html_bytes": 38935,
+ "plain_text": "Stonks Europa 21/12: 7 oportunidades.\nMRL ★ · 205.308 € · Francisca Ortega (consejero (Consejera), y 1 más)\nDRX ★ · 100.413 € · Joep van Beurden (consejero no ejecutivo (Non-executive Director))\nMTL ★ · 652.735 € · David Cather (consejero no ejecutivo (Non-Executive Director))\nLLOY ★ · 53.851 € · Chris Rhodes (consejero no ejecutivo (Non-Executive Director))\nUBI ★ · 3,73 M€ · GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT (directivo (DIRECTEUR GENERAL DELEGUE))\nFDR ★ · 7,15 M€ · S.L. Schwarzsee 2018 (consejero (CONSEJERO))\nRTO ★ · 93.322 € · The Duncan Palmer Revocable Trust (consejero no ejecutivo (PCA of Duncan Palmer, Non-Executive Director))",
+ "html_bytes": 65481,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-18/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-18/mail.html",
- "generated_utc": "2026-12-18T12:38:32+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-21/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-21/mail.html",
+ "generated_utc": "2026-12-21T11:11:15+00:00",
  "datos_completos": true
 }

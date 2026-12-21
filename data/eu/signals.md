@@ -1,39 +1,40 @@
-# Señales Stonks Europa – mail del 18/12/2026
+# Señales Stonks Europa – mail del 21/12/2026
 
-Periodo: registros publicados del 17/12 al 17/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
+Periodo: registros publicados del 18/12 al 20/12. Alemania (BaFin), Suiza (SIX), Francia (AMF), España (CNMV), Reino Unido (RNS).
 
 ## AVISOS
 
-- Italia: 7 de 7 documentos de la fuente oficial no se han podido leer.
-- Reino Unido: 5 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/prn/blackrock-smaller-companies-trust--brsc/director-pdmr-shareholding/9931986, https://www.investegate.co.uk/announcement/rns/medpal-ai-plc--mpal/director-dealing/9930210, https://www.investegate.co.uk/announcement/rns/tharisa-di---ths/director-pdmr-shareholding/9930194, https://www.investegate.co.uk/announcement/rns/china-pacific-insurance-group-co-ltd--cpic/pdmr-shareholding/9930128, https://www.investegate.co.uk/announcement/rns/china-pacific-insurance-group-co-ltd--cpic/director-shareholding/9930127
+- Reino Unido: 10 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/international-paper-company--ipc/director-pdmr-shareholding/9934847, https://www.investegate.co.uk/announcement/rns/international-paper-company--ipc/director-pdmr-shareholding/9934847, https://www.investegate.co.uk/announcement/rns/international-paper-company--ipc/director-pdmr-shareholding/9934847, https://www.investegate.co.uk/announcement/rns/international-paper-company--ipc/director-pdmr-shareholding/9934847, https://www.investegate.co.uk/announcement/rns/international-paper-company--ipc/director-pdmr-shareholding/9934847, https://www.investegate.co.uk/announcement/rns/international-paper-company--ipc/director-pdmr-shareholding/9934847
 
 ## Oportunidades
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GB | CHG | Chemring Group PLC | Tom Newman (Otro directivo (PDMR)) | 59,312 € | 94.9% | 5.88 GBP | 3 | Sin historial | Cluster: 3 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| DE | FME | Fresenius Medical Care AG | Häring, Dr. Jörg (Directivo (consejo ejecutivo)) | 201,097 € | 75.0% | 38.86 EUR | 1 | Primera compra en 3 años | Primera compra en mercado en 3 años (oportunista) |  |
-| ES | EBRO | EBRO FOODS, S.A. | CORPORACIÓN ECONÓMICA DELTA, S.A. (Consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE)) | 748,550 € | 31.1% | 17.9 EUR | 3 | Sin historial | Compra grande: 748.550 €; Cluster: 3 directivos comprando en 30 días | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| ES | MRL | MERLIN PROPERTIES, SOCIMI, S.A. | Francisca Ortega (Consejero (Consejera)), Fernando Ramírez Baeza (Directivo (Directivo)) | 205,308 € | 69.0% | 11.16 EUR | 6 | Sin historial | Cluster: 6 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | DRX | Drax Group plc | Joep van Beurden (Consejero no ejecutivo (Non-executive Director)) | 100,413 € | 95.9% | 8.315 GBP | 2 | Sin historial | Cluster: 2 directivos comprando en 30 días | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | MTL | METALS EXPLORATION PLC | David Cather (Consejero no ejecutivo (Non-Executive Director)) | 652,735 € | 45.6% | 0.1405 GBP | 1 | Sin historial | Compra grande: 652.735 € | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | LLOY | Lloyds Banking Group plc | Chris Rhodes (Consejero no ejecutivo (Non-Executive Director)) | 53,851 € | 94.8% | 0.9206 GBP | 1 | Sin historial |  | Penny stock: alta volatilidad y diferencial amplio; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| FR | UBI | UBISOFT ENTERTAINMENT | GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT (Directivo (DIRECTEUR GENERAL DELEGUE)) | 3,732,752 € | 70.3% | 4.27 EUR | 1 | Sin historial | Compra grande: 3.732.752 € | Penny stock: alta volatilidad y diferencial amplio; Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| ES | FDR | FLUIDRA, S.A. | SCHWARZSEE 2018,S.L. (Consejero (CONSEJERO)) | 7,145,191 € | 42.6% | 18.65 EUR | 1 | Sin historial | Compra grande: 7.145.191 € | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| GB | RTO | Rentokil Initial plc | The Duncan Palmer Revocable Trust (Consejero no ejecutivo (PCA of Duncan Palmer, Non-Executive Director)) | 93,322 € | 98.8% | 3.766 GBP | 1 | Sin historial |  | Penny stock: alta volatilidad y diferencial amplio; Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
 | País | Valor | Importe | Float | Motivo |
 |---|---|---|---|---|
-| DE | Ernst Russ AG | 71,834,019 € | 24.7% | Float bajo el 30% |
-| GB | DS Smith plc | 669,962 € | Sin dato | Float sin verificar (TradingView sin dato) |
-| FR | BONDUELLE | 84,401 € | - | Plan de empleados, opciones u oferta pública (no es una compra de mercado) |
-| FR | HAULOTTE GROUP | 80,528 € | 33.0% | Liquidez baja: 11 mil € negociados al día (mínimo 400.000 €) |
-| GB | REAL ESTATE CREDIT INVESTMENTS LIMITED | 62,330 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Real Estate Investors Plc | 52,187 € | 77.0% | Liquidez baja: 149 mil € negociados al día (mínimo 400.000 €) |
-| GB | Airtel Mobile Commerce N.V. | 32,117 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | The Schiehallion Fund Limited | 30,204 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | MedPal AI plc | 29,682 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Glanbia plc | 18,357 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| DE | AMADEUS FIRE AG | 17,029 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| FR | ROCHE BOBOIS SA | 14,237 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Naked Wines plc | 11,897 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | Audioboom Group plc | 9,517 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| ES | FLUIDRA, S.A. | 9,149 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| CH | nebag ag | 6,611 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| GB | eEnergy Group plc | 5,957 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
-| FR | PATRIMOINE ET COMMERCE | 167 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| ES | PROMOTORA DE INFORMACIONES, S.A. | 273,200 € | 60.8% | Liquidez baja: 60 mil € negociados al día (mínimo 400.000 €) |
+| CH | Cham Swiss Properties AG | 231,424 € | 43.9% | Liquidez baja: 382 mil € negociados al día (mínimo 400.000 €) |
+| GB | Staffline Group plc | 125,306 € | 40.7% | Liquidez baja: 42 mil € negociados al día (mínimo 400.000 €) |
+| GB | Brave Bison Group plc | 123,434 € | 17.9% | Float bajo el 30% |
+| GB | DS Smith plc | 90,252 € | Sin dato | Float sin verificar (TradingView sin dato) |
+| CH | EPH European Property Holdings Plc | 42,427 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Ten Technologies Group Plc | 28,735 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Pearson plc | 22,864 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | MURRAY INTERNATIONAL TRUST PLC | 19,688 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Severfield plc | 17,841 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Audioboom Group plc | 14,274 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| DE | NanoRepro AG | 13,500 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Victrex plc | 11,787 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | nebag ag | 3,640 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| FR | HAULOTTE GROUP | 2,237 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| GB | Fuller, Smith & Turner P.L.C. | 341 € | - | Operación fuera de mercado |
