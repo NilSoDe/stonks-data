@@ -145,6 +145,16 @@
    "date": "2026-12-15",
    "name": "Schmitt, Dr. Daniel",
    "value_eur": 14360
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Dambeck, Alexandra",
+   "value_eur": 193989
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Weyrauch, Dr. Jochen",
+   "value_eur": 67492
   }
  ],
  "DE0005785802": [
@@ -410,6 +420,11 @@
    "date": "2026-12-18",
    "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
    "value_eur": 748550
+  },
+  {
+   "date": "2026-12-22",
+   "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
+   "value_eur": 447820
   }
  ],
  "ES0113900J37": [
@@ -427,6 +442,16 @@
    "date": "2026-12-04",
    "name": "GERMAN DE LA FUENTE ESCAMILLA",
    "value_eur": 108900
+  },
+  {
+   "date": "2026-12-22",
+   "name": "BAFIMAR, S.L.",
+   "value_eur": 2029000
+  },
+  {
+   "date": "2026-12-22",
+   "name": "THIS NOTIFICATION RELATES TO BAFIMAR, S.L.",
+   "value_eur": 1776750
   }
  ],
  "ES0137650018": [
@@ -560,6 +585,13 @@
    "value_eur": 50720
   }
  ],
+ "GB0001826634": [
+  {
+   "date": "2026-12-22",
+   "name": "Wilson Ng",
+   "value_eur": 254242
+  }
+ ],
  "GB0002652740": [
   {
    "date": "2026-12-02",
@@ -677,6 +709,18 @@
    "date": "2026-11-26",
    "name": "Mrs Elizabeth Ross as a PCA of Andrew Ross",
    "value_eur": 23596
+  }
+ ],
+ "GB00B1JQDM80": [
+  {
+   "date": "2026-12-22",
+   "name": "Justin Platt",
+   "value_eur": 57376
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Stephen Hopson",
+   "value_eur": 27177
   }
  ],
  "GB00B1VNSX38": [
