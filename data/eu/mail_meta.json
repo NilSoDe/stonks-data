@@ -1,54 +1,45 @@
 {
- "mail_date": "2026-12-22",
+ "mail_date": "2026-12-23",
  "send": true,
- "subject": "Stonks Europa 22/12 – 5 oportunidades",
- "n_opportunities": 5,
- "n_cards": 5,
+ "subject": "Stonks Europa 23/12 – 2 oportunidades",
+ "n_opportunities": 2,
+ "n_cards": 2,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "DUE",
-   "marker": "DUE",
-   "company": "Dürr Aktiengesellschaft",
-   "country": "Alemania",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "SAN",
-   "marker": "SAN",
+   "ticker": "BNC",
+   "marker": "BNC",
    "company": "BANCO SANTANDER, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "MARS",
-   "marker": "MARS",
-   "company": "Marston’s PLC",
    "country": "Reino Unido",
    "currency": "GBP",
    "currency_symbol": "£",
    "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "MTLN",
+   "marker": "MTLN",
+   "company": "Metlen Energy & Metals PLC",
+   "country": "Reino Unido",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "5 compras pasan los filtros, 1 con tres estrellas. Destacan DUE, SAN, MARS.",
+ "default_resumen": "2 compras pasan los filtros. Destacan BNC, MTLN.",
  "alerts": [
-  "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
+  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy."
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9277,
-  "GBP": 0.83743,
-  "USD": 1.0707
+  "CHF": 0.9247,
+  "GBP": 0.83609,
+  "USD": 1.069
  },
- "plain_text": "Stonks Europa 22/12: 5 oportunidades.\nDUE ★★★ · 261.481 € · Alexandra Dambeck (miembro del consejo ejecutivo (Vorstand), y 1 más)\nSAN ★ · 3,81 M€ · S.L. Bafimar (cargo (PRESIDENTA DEL CONSEJO DE ADMINISTRACIÓN), y 1 más)\nMARS ★ · 84.553 € · Justin Platt (directivo (Director and PDMR (Chief Executive Officer)), y 1 más)\nDPLM ★ · 254.242 € · Wilson Ng (directivo (Chief Financial Officer))\nEBRO ★ · 447.820 € · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE))\nAvisos: Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
- "html_bytes": 53629,
+ "plain_text": "Stonks Europa 23/12: 2 oportunidades.\nBNC ★ · 1,02 M€ · S.L. This Notification Relates To Bafimar (consejero no ejecutivo (tHIS notification RELATES TO BAFIMAR, S.L., person closely associated with MS ANA PATRICIA BOTIN-SANZ DE SAUTUOLA Y O´SHEA , executive CHAIR OF THE ISSUER.))\nMTLN ★ · 122.450 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nAvisos: España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy.",
+ "html_bytes": 27304,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-22/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-22/mail.html",
- "generated_utc": "2026-12-22T13:55:38+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-23/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-23/mail.html",
+ "generated_utc": "2026-12-23T11:01:57+00:00",
  "datos_completos": true
 }
