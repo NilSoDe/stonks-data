@@ -5,7 +5,7 @@
   "to": "2026-12-22",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-23T11:01:57+00:00",
+ "generated_utc": "2026-12-23T11:28:59+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -18,9 +18,7 @@
   "GBP": 0.83609,
   "USD": 1.069
  },
- "alerts": [
-  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy."
- ],
+ "alerts": [],
  "notes": [
   "Reino Unido: 4 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/nexteq--nxq/director-pdmr-shareholding/9939818, https://www.investegate.co.uk/announcement/rns/b-m-european-value-retail-s-a-di---bme/director-purchase-of-shares/9939183, https://www.investegate.co.uk/announcement/rns/howden-joinery-group--hwdn/director-pdmr-shareholding/9938909, https://www.investegate.co.uk/announcement/rns/raspberry-pi-holdings-wi---rpi/pdmr-shareholding/9938873"
  ],
@@ -33,7 +31,7 @@
   },
   "CH": {
    "ok": true,
-   "notifications": 64,
+   "notifications": 68,
    "purchases": 11,
    "first_run": false
   },
@@ -45,8 +43,11 @@
    "purchases": 1
   },
   "ES": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "documents": 12,
+   "errors": 0,
+   "unparsed": 0,
+   "purchases": 24
   },
   "IT": {
    "ok": true,
@@ -69,10 +70,10 @@
    "skipped_non_purchases": 42,
    "purchases": 5
   },
-  "duplicadas": 0,
+  "duplicadas": 1,
   "tradingview": {
    "ok": true,
-   "rows": 3
+   "rows": 6
   },
   "ficha_tradingview": {
    "ok": true,
@@ -84,111 +85,119 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 139,
-    "ms_max": 139
+    "ms_avg": 141,
+    "ms_max": 141
    },
    "bdif.amf-france.org": {
-    "n": 56,
-    "cache": 0,
+    "n": 1,
+    "cache": 55,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 450,
-    "ms_max": 834
+    "ms_avg": 887,
+    "ms_max": 887
    },
    "internet.cnmv.es": {
-    "n": 0,
+    "n": 2,
     "cache": 0,
-    "retries": 6,
-    "errors": 3,
-    "ms_avg": null,
-    "ms_max": 0
+    "retries": 1,
+    "errors": 0,
+    "ms_avg": 1179,
+    "ms_max": 1325
    },
    "portal.mvp.bafin.de": {
     "n": 56,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 124,
-    "ms_max": 585
+    "ms_avg": 149,
+    "ms_max": 837
    },
    "scanner.tradingview.com": {
-    "n": 3,
-    "cache": 0,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 134,
-    "ms_max": 150
-   },
-   "www.emarketstorage.it": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 956,
-    "ms_max": 1145
+    "ms_avg": 106,
+    "ms_max": 130
    },
-   "www.investegate.co.uk": {
-    "n": 29,
+   "www.cnmv.es": {
+    "n": 12,
     "cache": 0,
+    "retries": 2,
+    "errors": 0,
+    "ms_avg": 947,
+    "ms_max": 1157
+   },
+   "www.emarketstorage.it": {
+    "n": 2,
+    "cache": 2,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 298,
-    "ms_max": 824
+    "ms_avg": 1253,
+    "ms_max": 1341
+   },
+   "www.investegate.co.uk": {
+    "n": 1,
+    "cache": 28,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 235,
+    "ms_max": 235
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 474,
-    "ms_max": 474
+    "ms_avg": 539,
+    "ms_max": 539
    }
   }
  },
  "opportunities": [
   {
-   "ticker": "BNC",
+   "ticker": "SAN",
    "company": "BANCO SANTANDER, S.A.",
-   "country": "GB",
-   "country_es": "Reino Unido",
+   "country": "ES",
+   "country_es": "España",
    "isin": "ES0113900J37",
-   "exchange": "LSE",
-   "currency": "GBP",
+   "exchange": "BME",
+   "currency": "EUR",
    "tipo": "Entidad vinculada",
    "insiders": [
     {
-     "name": "THIS NOTIFICATION RELATES TO BAFIMAR, S.L.",
-     "title": "Consejero no ejecutivo (tHIS notification RELATES TO BAFIMAR, S.L., person closely associated with MS ANA PATRICIA BOTIN-SANZ DE SAUTUOLA Y O´SHEA , executive CHAIR OF THE ISSUER.)",
-     "klass": "director",
+     "name": "BAFIMAR, S.L.",
+     "title": "Cargo (PRESIDENTA DEL CONSEJO DE ADMINISTRACIÓN)",
+     "klass": "other",
      "ceo_cfo": false,
      "value": 1025000,
      "value_local": 1025000,
      "currency": "EUR",
      "trade_date": "2026-12-18",
      "tipo": "Entidad vinculada",
-     "conditions": "PURCHASE",
-     "source": "RNS",
+     "conditions": "",
+     "source": "CNMV",
      "pattern": "Sin historial"
     }
    ],
    "n_insiders": 1,
    "cluster_30d": 5,
    "total_value": 1025000,
-   "avg_buy_price": null,
+   "avg_buy_price": 10.25,
    "has_ceo_cfo": false,
    "float_tradingview": 98.7,
    "float_text": "98.7%",
    "shs_float": "14213.69M",
-   "market_cap": 151728917308,
-   "market_cap_local": 126859030472,
-   "price": 8.95,
+   "market_cap": 151674376971,
+   "market_cap_local": 151674376971,
+   "price": 10.698,
    "avg_volume": null,
-   "dollar_volume": 1524679,
+   "dollar_volume": 241599528,
    "earnings": "2027-02-03",
-   "perf_month": "2.9%",
+   "perf_month": "3.6%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": null,
+   "chase_pct": 4.4,
    "pattern": "Sin historial",
    "penny": false,
    "flags": [
@@ -203,31 +212,129 @@
    "extra": {
     "sector": "Finance",
     "industry": "Major Banks",
-    "pe": 9.79,
-    "pb": 1.37,
+    "pe": 9.99,
+    "pb": 1.4,
     "ev_ebitda": null,
     "div_yield": 1.94,
     "net_margin": 24.08,
     "roe": 13.06,
     "debt_eq": 4.3,
-    "rev_growth": 12.15,
-    "eps_growth": 21.72,
-    "perf_w": 4.92,
-    "perf_1m": 2.87,
-    "perf_3m": -16.67,
-    "perf_ytd": 1.7,
-    "perf_y": 2.99,
-    "from_high": -20.23,
-    "from_low": 15.63,
-    "rsi": 53.63,
-    "beta": 1.31,
-    "target_upside": 28.59,
-    "target_price": 11.51,
+    "rev_growth": 14.61,
+    "eps_growth": 24.39,
+    "perf_w": 5.92,
+    "perf_1m": 3.58,
+    "perf_3m": -14.27,
+    "perf_ytd": 6.45,
+    "perf_y": 7.52,
+    "from_high": -18.46,
+    "from_low": 19.69,
+    "rsi": 52.67,
+    "beta": 1.65,
+    "target_upside": 28.89,
+    "target_price": 13.79,
     "rec_mark": 1.28,
     "rec_total": 27,
     "employees": 198403,
-    "tv_symbol": "LSE:BNC",
-    "tv_currency": "GBP"
+    "tv_symbol": "BME:SAN",
+    "tv_currency": "EUR"
+   }
+  },
+  {
+   "ticker": "EBRO",
+   "company": "EBRO FOODS, S.A.",
+   "country": "ES",
+   "country_es": "España",
+   "isin": "ES0112501012",
+   "exchange": "BME",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
+     "title": "Consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 894820,
+     "value_local": 894820,
+     "currency": "EUR",
+     "trade_date": "2026-12-21",
+     "tipo": "Entidad vinculada",
+     "conditions": "",
+     "source": "CNMV",
+     "pattern": "Sin historial"
+    },
+    {
+     "name": "GRUPO TRADIFIN, SL",
+     "title": "Consejero (Blanca Hernández Rodríguez)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 949792,
+     "value_local": 949792,
+     "currency": "EUR",
+     "trade_date": "2026-12-21",
+     "tipo": "Entidad vinculada",
+     "conditions": "",
+     "source": "CNMV",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 2,
+   "cluster_30d": 4,
+   "total_value": 1844612,
+   "avg_buy_price": 17.898,
+   "has_ceo_cfo": false,
+   "float_tradingview": 31.1,
+   "float_text": "31.1%",
+   "shs_float": "47.82M",
+   "market_cap": 2794195404,
+   "market_cap_local": 2794195404,
+   "price": 18.14,
+   "avg_volume": null,
+   "dollar_volume": 649397,
+   "earnings": "2027-03-01",
+   "perf_month": "1.9%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 1.4,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Compra grande: 1.844.612 €",
+    "Cluster: 4 directivos comprando en 30 días"
+   ],
+   "ya_salio": "2026-12-22",
+   "extra": {
+    "sector": "Process Industries",
+    "industry": "Agricultural Commodities/Milling",
+    "pe": 12.59,
+    "pb": 1.18,
+    "ev_ebitda": 7.48,
+    "div_yield": 3.08,
+    "net_margin": 7.5,
+    "roe": 9.81,
+    "debt_eq": 0.24,
+    "rev_growth": -4.44,
+    "eps_growth": 13.17,
+    "perf_w": 1.34,
+    "perf_1m": 1.91,
+    "perf_3m": -0.77,
+    "perf_ytd": -1.73,
+    "perf_y": -2.16,
+    "from_high": -7.64,
+    "from_low": 3.66,
+    "rsi": 55.82,
+    "beta": 0.19,
+    "target_upside": 9.53,
+    "target_price": 19.87,
+    "rec_mark": 1.64,
+    "rec_total": 11,
+    "employees": 6586,
+    "tv_symbol": "BME:EBRO",
+    "tv_currency": "EUR"
    }
   },
   {
@@ -265,14 +372,14 @@
    "shs_float": "98.45M",
    "market_cap": 5774547359,
    "market_cap_local": 5774547359,
-   "price": 41.38,
+   "price": 41.06,
    "avg_volume": null,
-   "dollar_volume": 4957375,
+   "dollar_volume": 4921458,
    "earnings": "2027-04-15",
-   "perf_month": "-3.4%",
+   "perf_month": "-4.2%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": 1.4,
+   "chase_pct": 0.6,
    "pattern": "Sin historial",
    "penny": false,
    "flags": [
@@ -286,8 +393,8 @@
    "extra": {
     "sector": "Industrial Services",
     "industry": "Engineering & Construction",
-    "pe": 15.96,
-    "pb": 1.87,
+    "pe": 15.84,
+    "pb": 1.85,
     "ev_ebitda": 15.46,
     "div_yield": 2.46,
     "net_margin": 4.99,
@@ -295,16 +402,16 @@
     "debt_eq": 1.71,
     "rev_growth": null,
     "eps_growth": null,
-    "perf_w": 4.65,
-    "perf_1m": -3.41,
-    "perf_3m": -14.18,
-    "perf_ytd": -7.84,
-    "perf_y": -0.29,
-    "from_high": -24.76,
-    "from_low": 35.67,
-    "rsi": 47.76,
+    "perf_w": 3.84,
+    "perf_1m": -4.15,
+    "perf_3m": -14.85,
+    "perf_ytd": -8.55,
+    "perf_y": -1.06,
+    "from_high": -25.35,
+    "from_low": 34.62,
+    "rsi": 45.54,
     "beta": 0.7,
-    "target_upside": 38.23,
+    "target_upside": 39.31,
     "target_price": 57.2,
     "rec_mark": 1.38,
     "rec_total": 8,
@@ -325,6 +432,24 @@
    "country": "CH"
   },
   {
+   "ticker": "FCC",
+   "company": "FOMENTO DE CONSTRUCCIONES Y CONTRATAS, S.A.",
+   "value": 237277,
+   "insider": "GERARDO KURI KAUFMANN",
+   "float": "14.6%",
+   "reason": "Float bajo el 30%",
+   "country": "ES"
+  },
+  {
+   "ticker": "AZK",
+   "company": "AZKOYEN, S.A.",
+   "value": 214218,
+   "insider": "INSTITUTO NAVARRO DE INVERSIONES S.L., INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+   "float": "14.2%",
+   "reason": "Float bajo el 30%",
+   "country": "ES"
+  },
+  {
    "ticker": "DOU",
    "company": "Douglas AG",
    "value": 68202,
@@ -332,6 +457,15 @@
    "float": "27.4%",
    "reason": "Float bajo el 30%",
    "country": "DE"
+  },
+  {
+   "ticker": "ES0125220311",
+   "company": "ACCIONA, S.A.",
+   "value": 49907,
+   "insider": "JOSE ANGEL TEJERO SANTOS",
+   "float": "",
+   "country": "ES",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
    "ticker": "GB00BN3ZZ526",

@@ -425,6 +425,16 @@
    "date": "2026-12-22",
    "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
    "value_eur": 447820
+  },
+  {
+   "date": "2026-12-23",
+   "name": "CORPORACIÓN ECONÓMICA DELTA, S.A.",
+   "value_eur": 894820
+  },
+  {
+   "date": "2026-12-23",
+   "name": "GRUPO TRADIFIN, SL",
+   "value_eur": 949792
   }
  ],
  "ES0113900J37": [
@@ -456,6 +466,11 @@
   {
    "date": "2026-12-23",
    "name": "THIS NOTIFICATION RELATES TO BAFIMAR, S.L.",
+   "value_eur": 1025000
+  },
+  {
+   "date": "2026-12-23",
+   "name": "BAFIMAR, S.L.",
    "value_eur": 1025000
   }
  ],
