@@ -1,52 +1,55 @@
 {
- "mail_date": "2026-12-23",
+ "mail_date": "2026-12-24",
  "send": true,
- "subject": "Stonks Europa 23/12 – 3 oportunidades",
+ "subject": "Stonks Europa 24/12 – 3 oportunidades",
  "n_opportunities": 3,
  "n_cards": 3,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "EBRO",
-   "marker": "EBRO",
-   "company": "EBRO FOODS, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "SAN",
-   "marker": "SAN",
-   "company": "BANCO SANTANDER, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "MTLN",
-   "marker": "MTLN",
-   "company": "Metlen Energy & Metals PLC",
+   "ticker": "SNWS",
+   "marker": "SNWS",
+   "company": "Smiths News plc",
    "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "ENO",
+   "marker": "ENO",
+   "company": "ELECNOR, S.A.",
+   "country": "España",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "FDR",
+   "marker": "FDR",
+   "company": "FLUIDRA, S.A.",
+   "country": "España",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "3 compras pasan los filtros. Destacan EBRO, SAN, MTLN.",
- "alerts": [],
+ "default_resumen": "3 compras pasan los filtros. Destacan SNWS, ENO, FDR.",
+ "alerts": [
+  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy.",
+  "Italia: 4 de 4 documentos de la fuente oficial no se han podido leer."
+ ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9247,
-  "GBP": 0.83609,
-  "USD": 1.069
+  "CHF": 0.9249,
+  "GBP": 0.8367,
+  "USD": 1.0678
  },
- "plain_text": "Stonks Europa 23/12: 3 oportunidades.\nEBRO ★★ · 1,84 M€ · S.A. Corporación Económica Delta (consejero (CONSEJEROS DOMINICALES D. DEMETRIO CARCELLER ARCE Y Dª MARIA CARCELLER ARCE), y 1 más)\nSAN ★ · 1,02 M€ · S.L. Bafimar (cargo (PRESIDENTA DEL CONSEJO DE ADMINISTRACIÓN))\nMTLN ★ · 122.450 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))",
- "html_bytes": 38024,
+ "plain_text": "Stonks Europa 24/12: 3 oportunidades.\nSNWS ★ · 120.355 € · Richard Clay (directivo (Chief Financial Officer))\nENO ★ · 91.470 € · Jaime Real De Asúa Arteche (consejero (PRESIDENTE NO EJECUTIVO DEL CONSEJO DE ADMINISTRACIÓN))\nFDR ★ · 3,38 M€ · S.L. Schwarzsee 2018 (consejero (CONSEJERO))\nAvisos: Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy. · Italia: 4 de 4 documentos de la fuente oficial no se han podido leer.",
+ "html_bytes": 37174,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-23/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-23/mail.html",
- "generated_utc": "2026-12-23T11:28:59+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-24/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-24/mail.html",
+ "generated_utc": "2026-12-24T10:55:11+00:00",
  "datos_completos": true
 }

@@ -474,11 +474,23 @@
    "value_eur": 1025000
   }
  ],
+ "ES0129743318": [
+  {
+   "date": "2026-12-24",
+   "name": "JAIME REAL DE ASÚA ARTECHE",
+   "value_eur": 91470
+  }
+ ],
  "ES0137650018": [
   {
    "date": "2026-12-21",
    "name": "SCHWARZSEE 2018,S.L.",
    "value_eur": 7145191
+  },
+  {
+   "date": "2026-12-24",
+   "name": "SCHWARZSEE 2018,S.L.",
+   "value_eur": 3377436
   }
  ],
  "ES0167050915": [
@@ -717,6 +729,13 @@
    "date": "2026-11-18",
    "name": "Martin Cooper",
    "value_eur": 70529
+  }
+ ],
+ "GB00B17WCR61": [
+  {
+   "date": "2026-12-24",
+   "name": "Richard Clay",
+   "value_eur": 120355
   }
  ],
  "GB00B1GCLT25": [
