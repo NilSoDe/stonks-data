@@ -14,7 +14,7 @@ Periodo: registros publicados del 23/12 al 23/12. Alemania (BaFin), Suiza (SIX),
 |---|---|---|---|---|---|---|---|---|---|---|
 | GB | SNWS | Smiths News plc | Richard Clay (Directivo (Chief Financial Officer)) | 120,355 € | 77.2% | 0.856 GBP | 1 | Sin historial |  | Penny stock: alta volatilidad y diferencial amplio; Ya sube un 22% en un mes; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 | ES | ENO | ELECNOR, S.A. | JAIME REAL DE ASÚA ARTECHE (Consejero (PRESIDENTE NO EJECUTIVO DEL CONSEJO DE ADMINISTRACIÓN)) | 91,470 € | 41.7% | 31.55 EUR | 1 | Sin historial |  | Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
-| ES | FDR | FLUIDRA, S.A. | SCHWARZSEE 2018,S.L. (Consejero (CONSEJERO)) | 3,377,436 € | 42.6% | 18.88 EUR | 1 | Sin historial | Compra grande: 3.377.436 € | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| ES | FDR | FLUIDRA, S.A. | SCHWARZSEE 2018,S.L. (Consejero (CONSEJERO)) | 3,377,436 € | 42.6% | 18.89 EUR | 1 | Sin historial | Compra grande: 3.377.436 € | Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 

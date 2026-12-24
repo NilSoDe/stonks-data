@@ -5,7 +5,7 @@
   "to": "2026-12-23",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-24T12:45:51+00:00",
+ "generated_utc": "2026-12-24T13:47:54+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -83,8 +83,8 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 115,
-    "ms_max": 115
+    "ms_avg": 136,
+    "ms_max": 136
    },
    "bdif.amf-france.org": {
     "n": 0,
@@ -97,26 +97,26 @@
    "internet.cnmv.es": {
     "n": 3,
     "cache": 0,
-    "retries": 1,
+    "retries": 0,
     "errors": 0,
-    "ms_avg": 1120,
-    "ms_max": 1221
+    "ms_avg": 1808,
+    "ms_max": 2185
    },
    "portal.mvp.bafin.de": {
     "n": 43,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 157,
-    "ms_max": 642
+    "ms_avg": 186,
+    "ms_max": 778
    },
    "scanner.tradingview.com": {
     "n": 5,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 90,
-    "ms_max": 126
+    "ms_avg": 78,
+    "ms_max": 96
    },
    "www.cnmv.es": {
     "n": 0,
@@ -131,24 +131,24 @@
     "cache": 4,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1286,
-    "ms_max": 1319
+    "ms_avg": 1190,
+    "ms_max": 1240
    },
    "www.investegate.co.uk": {
     "n": 1,
     "cache": 30,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 275,
-    "ms_max": 275
+    "ms_avg": 276,
+    "ms_max": 276
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 589,
-    "ms_max": 589
+    "ms_avg": 908,
+    "ms_max": 908
    }
   }
  },
@@ -272,7 +272,7 @@
    "market_cap_local": 2612374747,
    "price": 31.55,
    "avg_volume": null,
-   "dollar_volume": 4230249,
+   "dollar_volume": 4248137,
    "earnings": "2027-03-04",
    "perf_month": "1.4%",
    "short_float_pct": null,
@@ -350,14 +350,14 @@
    "shs_float": "80.04M",
    "market_cap": 3519929044,
    "market_cap_local": 3519929044,
-   "price": 18.88,
+   "price": 18.89,
    "avg_volume": null,
-   "dollar_volume": 9259541,
+   "dollar_volume": 9278650,
    "earnings": "2027-02-25",
    "perf_month": "2.1%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": 1.6,
+   "chase_pct": 1.7,
    "pattern": "Sin historial",
    "penny": false,
    "flags": [
@@ -371,7 +371,7 @@
    "extra": {
     "sector": "Consumer Durables",
     "industry": "Recreational Products",
-    "pe": 21.46,
+    "pe": 21.48,
     "pb": 2.22,
     "ev_ebitda": 9.57,
     "div_yield": 2.68,
@@ -380,16 +380,16 @@
     "debt_eq": 0.66,
     "rev_growth": 2.34,
     "eps_growth": -6.21,
-    "perf_w": 3.57,
-    "perf_1m": 2.05,
-    "perf_3m": 6.61,
-    "perf_ytd": -18.9,
-    "perf_y": -18.2,
-    "from_high": -27.99,
-    "from_low": 11.65,
-    "rsi": 56.96,
+    "perf_w": 3.62,
+    "perf_1m": 2.11,
+    "perf_3m": 6.66,
+    "perf_ytd": -18.86,
+    "perf_y": -18.15,
+    "from_high": -27.96,
+    "from_low": 11.71,
+    "rsi": 57.15,
     "beta": 0.86,
-    "target_upside": 34.44,
+    "target_upside": 34.37,
     "target_price": 25.38,
     "rec_mark": 1.37,
     "rec_total": 15,
