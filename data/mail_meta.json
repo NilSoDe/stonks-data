@@ -1,51 +1,20 @@
 {
- "mail_date": "2026-12-24",
- "send": true,
- "subject": "Stonks 24/12 – 6 oportunidades",
- "n_opportunities": 6,
- "n_cards": 6,
+ "mail_date": "2026-12-25",
+ "send": false,
+ "subject": "Stonks 25/12 – 0 oportunidades",
+ "n_opportunities": 0,
+ "n_cards": 0,
  "discarded_floor": 50000,
- "news_for": [
-  {
-   "ticker": "ESOA",
-   "marker": "ESOA",
-   "company": "Energy Services of America Corp",
-   "country": "EE. UU.",
-   "currency": "USD",
-   "currency_symbol": "$",
-   "amounts_currency": "USD"
-  },
-  {
-   "ticker": "GLNG",
-   "marker": "GLNG",
-   "company": "Golar Lng Ltd",
-   "country": "EE. UU.",
-   "currency": "USD",
-   "currency_symbol": "$",
-   "amounts_currency": "USD"
-  },
-  {
-   "ticker": "GLSI",
-   "marker": "GLSI",
-   "company": "Greenwich Lifesciences, Inc.",
-   "country": "EE. UU.",
-   "currency": "USD",
-   "currency_symbol": "$",
-   "amounts_currency": "USD"
-  }
- ],
- "default_resumen": "6 compras pasan los filtros, 3 con tres estrellas. Destacan ESOA, GLNG, GLSI.",
+ "news_for": [],
+ "default_resumen": "Hoy ninguna compra pasa los filtros.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 24/12: 6 oportunidades.\nESOA ★★★ · 966.001 $ · Douglas V Reynolds (presidente y accionista del 10%, y 1 más)\nGLNG ★★★ · 5,20 M$ · Karl Fredrik Staubo (CEO, y 1 más)\nGLSI ★★★ · 999.995 $ · Kenneth Hallock (CEO, CFO y accionista del 10%)\nJUSH ★★ · 123.000 $ · James Cacioppo (CEO y accionista del 10%)\nNXRT ★★ · 270.089 $ · James D Dondero (presidente y accionista del 10%)\nPRLD ★★ · 8,00 M$ · Orbimed Advisors LLC (consejero y accionista del 10% (declarada también por David P Bonita))",
- "html_bytes": 59956,
+ "plain_text": "Stonks 25/12: 0 oportunidades.\n",
+ "html_bytes": 4781,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-24/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-24/mail.html",
- "generated_utc": "2026-12-24T07:20:35+00:00",
- "datos_completos": true,
- "infografia": "data/infografia.html",
- "infografia_bytes": 87726,
- "infografia_nombre": "stonks_infografia_24-12.html"
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-25/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-25/mail.html",
+ "generated_utc": "2026-12-25T07:20:03+00:00",
+ "datos_completos": true
 }
