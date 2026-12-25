@@ -1,55 +1,26 @@
 {
- "mail_date": "2026-12-24",
+ "mail_date": "2026-12-25",
  "send": true,
- "subject": "Stonks Europa 24/12 – 3 oportunidades",
- "n_opportunities": 3,
- "n_cards": 3,
+ "subject": "Stonks Europa 25/12 – 0 oportunidades",
+ "n_opportunities": 0,
+ "n_cards": 0,
  "discarded_floor": 50000,
- "news_for": [
-  {
-   "ticker": "SNWS",
-   "marker": "SNWS",
-   "company": "Smiths News plc",
-   "country": "Reino Unido",
-   "currency": "GBP",
-   "currency_symbol": "£",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "ENO",
-   "marker": "ENO",
-   "company": "ELECNOR, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "FDR",
-   "marker": "FDR",
-   "company": "FLUIDRA, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  }
- ],
- "default_resumen": "3 compras pasan los filtros. Destacan SNWS, ENO, FDR.",
+ "news_for": [],
+ "default_resumen": "Hoy ninguna compra pasa los filtros.",
  "alerts": [
-  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy.",
-  "Italia: 4 de 4 documentos de la fuente oficial no se han podido leer."
+  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy."
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
   "CHF": 0.9249,
-  "GBP": 0.8367,
-  "USD": 1.0678
+  "GBP": 0.83718,
+  "USD": 1.0695
  },
- "plain_text": "Stonks Europa 24/12: 3 oportunidades.\nSNWS ★ · 120.355 € · Richard Clay (directivo (Chief Financial Officer))\nENO ★ · 91.470 € · Jaime Real De Asúa Arteche (consejero (PRESIDENTE NO EJECUTIVO DEL CONSEJO DE ADMINISTRACIÓN))\nFDR ★ · 3,38 M€ · S.L. Schwarzsee 2018 (consejero (CONSEJERO))\nAvisos: Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy. · Italia: 4 de 4 documentos de la fuente oficial no se han podido leer.",
- "html_bytes": 37174,
+ "plain_text": "Stonks Europa 25/12: 0 oportunidades.\n\nAvisos: Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy.",
+ "html_bytes": 7542,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-24/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-24/mail.html",
- "generated_utc": "2026-12-24T13:47:54+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-25/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-25/mail.html",
+ "generated_utc": "2026-12-25T11:04:33+00:00",
  "datos_completos": true
 }

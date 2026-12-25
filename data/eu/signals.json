@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-24",
+ "mail_date": "2026-12-25",
  "window": {
-  "from": "2026-12-23",
-  "to": "2026-12-23",
+  "from": "2026-12-24",
+  "to": "2026-12-24",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-24T13:47:54+00:00",
+ "generated_utc": "2026-12-25T11:04:33+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -15,27 +15,26 @@
  },
  "fx_eur": {
   "CHF": 0.9249,
-  "GBP": 0.8367,
-  "USD": 1.0678
+  "GBP": 0.83718,
+  "USD": 1.0695
  },
  "alerts": [
-  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy.",
-  "Italia: 4 de 4 documentos de la fuente oficial no se han podido leer."
+  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy."
  ],
  "notes": [
-  "Reino Unido: 2 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/norman-broadbent--nbb/director-pdmr-dealings-/9942243, https://www.investegate.co.uk/announcement/rns/integrated-diagnostics-holdings--idhc/director-pdmr-shareholding/9941309"
+  "Reino Unido: 2 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9943148, https://www.investegate.co.uk/announcement/rns/nexteq--nxq/director-pdmr-shareholding/9942272"
  ],
  "status": {
   "DE": {
    "ok": true,
-   "persons": 39,
+   "persons": 28,
    "failed": 0,
-   "purchases": 2
+   "purchases": 0
   },
   "CH": {
    "ok": true,
-   "notifications": 76,
-   "purchases": 4,
+   "notifications": 78,
+   "purchases": 3,
    "first_run": false
   },
   "FR": {
@@ -44,34 +43,34 @@
   },
   "ES": {
    "ok": true,
-   "documents": 28,
+   "documents": 4,
    "errors": 0,
    "unparsed": 0,
-   "purchases": 21
+   "purchases": 1
   },
   "IT": {
-   "ok": false,
-   "documents": 4,
-   "errors": 4,
+   "ok": true,
+   "documents": 2,
+   "errors": 2,
    "unparsed": 0,
    "purchases": 0
   },
   "GB": {
    "ok": true,
-   "announcements": 30,
+   "announcements": 23,
    "errors": 0,
    "unparsed": 2,
    "unparsed_links": [
-    "https://www.investegate.co.uk/announcement/rns/norman-broadbent--nbb/director-pdmr-dealings-/9942243",
-    "https://www.investegate.co.uk/announcement/rns/integrated-diagnostics-holdings--idhc/director-pdmr-shareholding/9941309"
+    "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9943148",
+    "https://www.investegate.co.uk/announcement/rns/nexteq--nxq/director-pdmr-shareholding/9942272"
    ],
-   "skipped_non_purchases": 48,
-   "purchases": 6
+   "skipped_non_purchases": 44,
+   "purchases": 4
   },
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 6
+   "rows": 2
   },
   "ficha_tradingview": {
    "ok": true,
@@ -83,8 +82,8 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 136,
-    "ms_max": 136
+    "ms_avg": 222,
+    "ms_max": 222
    },
    "bdif.amf-france.org": {
     "n": 0,
@@ -95,424 +94,106 @@
     "ms_max": 0
    },
    "internet.cnmv.es": {
-    "n": 3,
+    "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1808,
-    "ms_max": 2185
+    "ms_avg": 794,
+    "ms_max": 794
    },
    "portal.mvp.bafin.de": {
-    "n": 43,
+    "n": 32,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 186,
-    "ms_max": 778
+    "ms_avg": 136,
+    "ms_max": 659
    },
    "scanner.tradingview.com": {
-    "n": 5,
+    "n": 2,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 78,
-    "ms_max": 96
+    "ms_avg": 90,
+    "ms_max": 106
    },
    "www.cnmv.es": {
-    "n": 0,
-    "cache": 28,
-    "retries": 0,
+    "n": 4,
+    "cache": 0,
+    "retries": 1,
     "errors": 0,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 1125,
+    "ms_max": 1960
    },
    "www.emarketstorage.it": {
-    "n": 2,
-    "cache": 4,
+    "n": 4,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1190,
-    "ms_max": 1240
+    "ms_avg": 1042,
+    "ms_max": 1374
    },
    "www.investegate.co.uk": {
-    "n": 1,
-    "cache": 30,
+    "n": 24,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 276,
-    "ms_max": 276
+    "ms_avg": 341,
+    "ms_max": 828
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 908,
-    "ms_max": 908
+    "ms_avg": 477,
+    "ms_max": 477
    }
   }
  },
- "opportunities": [
-  {
-   "ticker": "SNWS",
-   "company": "Smiths News plc",
-   "country": "GB",
-   "country_es": "Reino Unido",
-   "isin": "GB00B17WCR61",
-   "exchange": "LSE",
-   "currency": "GBP",
-   "tipo": "Persona",
-   "insiders": [
-    {
-     "name": "Richard Clay",
-     "title": "Directivo (Chief Financial Officer)",
-     "klass": "officer",
-     "ceo_cfo": true,
-     "value": 120355,
-     "value_local": 100701,
-     "currency": "GBP",
-     "trade_date": "2026-12-22",
-     "tipo": "Persona",
-     "conditions": "Purchase of 125,000 ordinary shares",
-     "source": "RNS",
-     "pattern": "Sin historial"
-    }
-   ],
-   "n_insiders": 1,
-   "cluster_30d": 1,
-   "total_value": 120355,
-   "avg_buy_price": 0.806,
-   "has_ceo_cfo": true,
-   "float_tradingview": 77.2,
-   "float_text": "77.2%",
-   "shs_float": "185.09M",
-   "market_cap": 242772902,
-   "market_cap_local": 203128087,
-   "price": 0.856,
-   "avg_volume": null,
-   "dollar_volume": 737542,
-   "earnings": "2027-05-05",
-   "perf_month": "21.6%",
-   "short_float_pct": null,
-   "max_delta_own": null,
-   "chase_pct": 6.3,
-   "pattern": "Sin historial",
-   "penny": true,
-   "flags": [
-    "Penny stock: alta volatilidad y diferencial amplio",
-    "Ya sube un 22% en un mes",
-    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
-   ],
-   "positives": [],
-   "ya_salio": "",
-   "extra": {
-    "sector": "Distribution Services",
-    "industry": "Wholesale Distributors",
-    "pe": 8.82,
-    "pb": 19.03,
-    "ev_ebitda": 4.79,
-    "div_yield": 6.54,
-    "net_margin": 2.35,
-    "roe": 241.58,
-    "debt_eq": 2.89,
-    "rev_growth": -2.61,
-    "eps_growth": -14.15,
-    "perf_w": 23.7,
-    "perf_1m": 21.59,
-    "perf_3m": 23.7,
-    "perf_ytd": 12.63,
-    "perf_y": 15.68,
-    "from_high": -1.61,
-    "from_low": 43.62,
-    "rsi": 77.39,
-    "beta": 0.14,
-    "target_upside": 31.62,
-    "target_price": 1.13,
-    "rec_mark": 1,
-    "rec_total": 2,
-    "employees": 1584,
-    "tv_symbol": "LSE:SNWS",
-    "tv_currency": "GBP"
-   }
-  },
-  {
-   "ticker": "ENO",
-   "company": "ELECNOR, S.A.",
-   "country": "ES",
-   "country_es": "España",
-   "isin": "ES0129743318",
-   "exchange": "BME",
-   "currency": "EUR",
-   "tipo": "Persona",
-   "insiders": [
-    {
-     "name": "JAIME REAL DE ASÚA ARTECHE",
-     "title": "Consejero (PRESIDENTE NO EJECUTIVO DEL CONSEJO DE ADMINISTRACIÓN)",
-     "klass": "director",
-     "ceo_cfo": false,
-     "value": 91470,
-     "value_local": 91470,
-     "currency": "EUR",
-     "trade_date": "2026-12-23",
-     "tipo": "Persona",
-     "conditions": "",
-     "source": "CNMV",
-     "pattern": "Sin historial"
-    }
-   ],
-   "n_insiders": 1,
-   "cluster_30d": 1,
-   "total_value": 91470,
-   "avg_buy_price": 30.49,
-   "has_ceo_cfo": false,
-   "float_tradingview": 41.7,
-   "float_text": "41.7%",
-   "shs_float": "35.35M",
-   "market_cap": 2612374747,
-   "market_cap_local": 2612374747,
-   "price": 31.55,
-   "avg_volume": null,
-   "dollar_volume": 4248137,
-   "earnings": "2027-03-04",
-   "perf_month": "1.4%",
-   "short_float_pct": null,
-   "max_delta_own": null,
-   "chase_pct": 3.5,
-   "pattern": "Sin historial",
-   "penny": false,
-   "flags": [
-    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
-   ],
-   "positives": [],
-   "ya_salio": "",
-   "extra": {
-    "sector": "Industrial Services",
-    "industry": "Engineering & Construction",
-    "pe": 20.77,
-    "pb": 2.61,
-    "ev_ebitda": 7.68,
-    "div_yield": 1.37,
-    "net_margin": 2.94,
-    "roe": 13.37,
-    "debt_eq": 0.39,
-    "rev_growth": 6.96,
-    "eps_growth": null,
-    "perf_w": -4.97,
-    "perf_1m": 1.45,
-    "perf_3m": -1.1,
-    "perf_ytd": 29.84,
-    "perf_y": 28.51,
-    "from_high": -25.33,
-    "from_low": 32.29,
-    "rsi": 48.8,
-    "beta": 0.56,
-    "target_upside": 12.76,
-    "target_price": 35.58,
-    "rec_mark": 1.7,
-    "rec_total": 5,
-    "employees": 28275,
-    "tv_symbol": "BME:ENO",
-    "tv_currency": "EUR"
-   }
-  },
-  {
-   "ticker": "FDR",
-   "company": "FLUIDRA, S.A.",
-   "country": "ES",
-   "country_es": "España",
-   "isin": "ES0137650018",
-   "exchange": "BME",
-   "currency": "EUR",
-   "tipo": "Entidad vinculada",
-   "insiders": [
-    {
-     "name": "SCHWARZSEE 2018,S.L.",
-     "title": "Consejero (CONSEJERO)",
-     "klass": "director",
-     "ceo_cfo": false,
-     "value": 3377436,
-     "value_local": 3377436,
-     "currency": "EUR",
-     "trade_date": "2026-12-23",
-     "tipo": "Entidad vinculada",
-     "conditions": "",
-     "source": "CNMV",
-     "pattern": "Sin historial"
-    }
-   ],
-   "n_insiders": 1,
-   "cluster_30d": 1,
-   "total_value": 3377436,
-   "avg_buy_price": 18.58,
-   "has_ceo_cfo": false,
-   "float_tradingview": 42.6,
-   "float_text": "42.6%",
-   "shs_float": "80.04M",
-   "market_cap": 3519929044,
-   "market_cap_local": 3519929044,
-   "price": 18.89,
-   "avg_volume": null,
-   "dollar_volume": 9278650,
-   "earnings": "2027-02-25",
-   "perf_month": "2.1%",
-   "short_float_pct": null,
-   "max_delta_own": null,
-   "chase_pct": 1.7,
-   "pattern": "Sin historial",
-   "penny": false,
-   "flags": [
-    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
-    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
-   ],
-   "positives": [
-    "Compra grande: 3.377.436 €"
-   ],
-   "ya_salio": "2026-12-21",
-   "extra": {
-    "sector": "Consumer Durables",
-    "industry": "Recreational Products",
-    "pe": 21.48,
-    "pb": 2.22,
-    "ev_ebitda": 9.57,
-    "div_yield": 2.68,
-    "net_margin": 7.46,
-    "roe": 10.48,
-    "debt_eq": 0.66,
-    "rev_growth": 2.34,
-    "eps_growth": -6.21,
-    "perf_w": 3.62,
-    "perf_1m": 2.11,
-    "perf_3m": 6.66,
-    "perf_ytd": -18.86,
-    "perf_y": -18.15,
-    "from_high": -27.96,
-    "from_low": 11.71,
-    "rsi": 57.15,
-    "beta": 0.86,
-    "target_upside": 34.37,
-    "target_price": 25.38,
-    "rec_mark": 1.37,
-    "rec_total": 15,
-    "employees": 6767,
-    "tv_symbol": "BME:FDR",
-    "tv_currency": "EUR"
-   }
-  }
- ],
+ "opportunities": [],
  "discarded": [
   {
-   "ticker": "LTI",
-   "company": "The Lindsell Train Investment Trust plc",
-   "value": 82219,
-   "insider": "Alice Lindsell (PCA to Michael Lindsell)",
-   "float": "79.4%",
-   "reason": "Fondo cotizado o instrumento que no es una acción ordinaria",
+   "ticker": "CHAR",
+   "company": "Chariot Limited",
+   "value": 98447,
+   "insider": "Adonis Pouroulis, Andrew Hockey",
+   "float": "82.8%",
+   "reason": "Liquidez baja: 101 mil € negociados al día (mínimo 400.000 €)",
    "country": "GB"
   },
   {
-   "ticker": "BVZN",
-   "company": "BVZ Holding AG",
-   "value": 65088,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
-   "float": "65.6%",
-   "reason": "Liquidez baja: 120 mil € negociados al día (mínimo 400.000 €)",
-   "country": "CH"
-  },
-  {
-   "ticker": "IZER",
-   "company": "IZERTIS, S.A.",
-   "value": 56865,
-   "insider": "TERMINUS ASSETS S.L.U.",
-   "float": "13.8%",
-   "reason": "Float bajo el 30%",
-   "country": "ES"
-  },
-  {
-   "ticker": "ES0125220311",
-   "company": "ACCIONA, S.A.",
-   "value": 49599,
-   "insider": "JOSÉ ÁNGEL TEJERO SANTOS",
-   "float": "",
-   "country": "ES",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB0008025412",
-   "company": "SIG plc",
-   "value": 47336,
-   "insider": "Martin Towers, Andrew Allner",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "IL0010855885",
-   "company": "SHL Telemedicine Ltd.",
-   "value": 42359,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "ticker": "CY0109992111",
+   "company": "EPH European Property Holdings Plc",
+   "value": 69855,
+   "insider": "Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica)",
    "float": "",
    "country": "CH",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "GB00BFPM8908",
-   "company": "Venture Life Group plc",
-   "value": 30985,
-   "insider": "Gervase Fernandes",
+   "ticker": "AGI",
+   "company": "Potentially AI PLC",
+   "value": 59724,
+   "insider": "Cocreatd Limited",
+   "float": "90.7%",
+   "reason": "Capitalización de 15 M€ (mínimo 45 M€)",
+   "country": "GB"
+  },
+  {
+   "ticker": "JE00B55Q3P39",
+   "company": "Genel Energy plc",
+   "value": 31057,
+   "insider": "Luke Clements",
    "float": "",
    "country": "GB",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "DE000BEAU1Y4",
-   "company": "Douglas AG",
-   "value": 25912,
-   "insider": "Lobelia Lux S.à r.l.",
-   "float": "",
-   "country": "DE",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "DE0007551509",
-   "company": "Uzin Utz SE",
-   "value": 16450,
-   "insider": "Utz, Dr. Werner",
-   "float": "",
-   "country": "DE",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "CH0005319162",
-   "company": "Elma Electronic AG",
-   "value": 14380,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
-   "float": "",
-   "country": "CH",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "GB00B1G5HX72",
-   "company": "LSL Property Services plc",
-   "value": 7602,
-   "insider": "Darrell Evans",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "CH0005059438",
-   "company": "nebag ag",
-   "value": 3218,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
-   "float": "",
-   "country": "CH",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "ES0113679I37",
-   "company": "BANKINTER, S.A.",
-   "value": 2399,
-   "insider": "ALFONSO SAEZ ALONSO MUÑUMER, JACOBO DÍAZ GARCÍA, FRANCISCO MARTÍNEZ GARCÍA",
+   "ticker": "ES0164180012",
+   "company": "MIQUEL Y COSTAS & MIQUEL, S.A.",
+   "value": 9900,
+   "insider": "JOSE MIQUEL VACARISAS",
    "float": "",
    "country": "ES",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
