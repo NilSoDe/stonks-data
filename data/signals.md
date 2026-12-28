@@ -1,6 +1,6 @@
-# Señales Stonks – mail del 25/12/2026
+# Señales Stonks – mail del 28/12/2026
 
-Periodo: Form 4 publicados del 24/12 al 24/12 (hora de Nueva York).
+Periodo: Form 4 publicados del 25/12 al 27/12 (hora de Nueva York).
 
 ## Notas
 

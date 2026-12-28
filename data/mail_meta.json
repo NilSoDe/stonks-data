@@ -1,7 +1,7 @@
 {
- "mail_date": "2026-12-25",
+ "mail_date": "2026-12-28",
  "send": false,
- "subject": "Stonks 25/12 – 0 oportunidades",
+ "subject": "Stonks 28/12 – 0 oportunidades",
  "n_opportunities": 0,
  "n_cards": 0,
  "discarded_floor": 50000,
@@ -10,11 +10,11 @@
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 25/12: 0 oportunidades.\n",
- "html_bytes": 4781,
+ "plain_text": "Stonks 28/12: 0 oportunidades.\n",
+ "html_bytes": 4789,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-25/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-25/mail.html",
- "generated_utc": "2026-12-25T07:20:03+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-28/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-28/mail.html",
+ "generated_utc": "2026-12-28T07:20:10+00:00",
  "datos_completos": true
 }

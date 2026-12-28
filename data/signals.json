@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-25",
+ "mail_date": "2026-12-28",
  "window": {
-  "from": "2026-12-24",
-  "to": "2026-12-24",
+  "from": "2026-12-25",
+  "to": "2026-12-27",
   "note": "Fechas de publicación del Form 4 en hora de Nueva York, ambos días incluidos"
  },
- "generated_utc": "2026-12-25T07:20:03+00:00",
+ "generated_utc": "2026-12-28T07:20:10+00:00",
  "source": "sec_edgar",
  "holiday": true,
  "alerts": [],
@@ -46,16 +46,16 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 94,
-    "ms_max": 94
+    "ms_avg": 67,
+    "ms_max": 67
    },
    "www.sec.gov": {
     "n": 3,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 361,
-    "ms_max": 579
+    "ms_avg": 3816,
+    "ms_max": 11258
    }
   }
  },
