@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-25",
+ "mail_date": "2026-12-28",
  "window": {
-  "from": "2026-12-24",
-  "to": "2026-12-24",
+  "from": "2026-12-25",
+  "to": "2026-12-27",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-25T13:40:34+00:00",
+ "generated_utc": "2026-12-28T12:23:51+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -19,58 +19,59 @@
   "USD": 1.0695
  },
  "alerts": [
-  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy."
+  "Francia: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
+  "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
  "notes": [
-  "Reino Unido: 2 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9943148, https://www.investegate.co.uk/announcement/rns/nexteq--nxq/director-pdmr-shareholding/9942272"
+  "AMF (Francia) lleva 3 días seguidos fallando o sin datos: puede haber cambiado de formato."
  ],
  "status": {
   "DE": {
    "ok": true,
-   "persons": 28,
+   "persons": 24,
    "failed": 0,
    "purchases": 0
   },
   "CH": {
    "ok": true,
-   "notifications": 78,
-   "purchases": 3,
+   "notifications": 70,
+   "purchases": 0,
    "first_run": false
   },
   "FR": {
-   "ok": false,
-   "error": "503 en bdif.amf-france.org"
+   "ok": true,
+   "documents": 0,
+   "errors": 0,
+   "unparsed": 0,
+   "purchases": 0
   },
   "ES": {
    "ok": true,
-   "documents": 4,
+   "documents": 2,
    "errors": 0,
    "unparsed": 0,
-   "purchases": 1
+   "purchases": 2
   },
   "IT": {
    "ok": true,
-   "documents": 2,
-   "errors": 2,
+   "documents": 0,
+   "errors": 0,
    "unparsed": 0,
    "purchases": 0
   },
   "GB": {
    "ok": true,
-   "announcements": 23,
+   "announcements": 0,
    "errors": 0,
-   "unparsed": 2,
-   "unparsed_links": [
-    "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9943148",
-    "https://www.investegate.co.uk/announcement/rns/nexteq--nxq/director-pdmr-shareholding/9942272"
-   ],
-   "skipped_non_purchases": 44,
-   "purchases": 4
+   "unparsed": 0,
+   "unparsed_links": [],
+   "skipped_non_purchases": 0,
+   "purchases": 0
   },
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 2
+   "rows": 0
   },
   "ficha_tradingview": {
    "ok": true,
@@ -82,118 +83,74 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 85,
-    "ms_max": 85
+    "ms_avg": 108,
+    "ms_max": 108
    },
    "bdif.amf-france.org": {
-    "n": 0,
+    "n": 1,
     "cache": 0,
-    "retries": 4,
-    "errors": 2,
-    "ms_avg": null,
-    "ms_max": 0
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 813,
+    "ms_max": 813
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1003,
-    "ms_max": 1003
+    "ms_avg": 1015,
+    "ms_max": 1015
    },
    "portal.mvp.bafin.de": {
-    "n": 32,
+    "n": 28,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 129,
-    "ms_max": 461
-   },
-   "scanner.tradingview.com": {
-    "n": 2,
-    "cache": 0,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 75,
-    "ms_max": 75
+    "ms_avg": 138,
+    "ms_max": 591
    },
    "www.cnmv.es": {
-    "n": 0,
-    "cache": 4,
-    "retries": 0,
+    "n": 2,
+    "cache": 0,
+    "retries": 1,
     "errors": 0,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 862,
+    "ms_max": 870
    },
    "www.emarketstorage.it": {
-    "n": 2,
-    "cache": 2,
+    "n": 1,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1104,
-    "ms_max": 1160
+    "ms_avg": 1117,
+    "ms_max": 1117
    },
    "www.investegate.co.uk": {
-    "n": 1,
-    "cache": 23,
+    "n": 3,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 141,
-    "ms_max": 141
+    "ms_avg": 194,
+    "ms_max": 218
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 630,
-    "ms_max": 630
+    "ms_avg": 547,
+    "ms_max": 547
    }
   }
  },
  "opportunities": [],
  "discarded": [
   {
-   "ticker": "CHAR",
-   "company": "Chariot Limited",
-   "value": 98447,
-   "insider": "Adonis Pouroulis, Andrew Hockey",
-   "float": "82.8%",
-   "reason": "Liquidez baja: 101 mil € negociados al día (mínimo 400.000 €)",
-   "country": "GB"
-  },
-  {
-   "ticker": "CY0109992111",
-   "company": "EPH European Property Holdings Plc",
-   "value": 69855,
-   "insider": "Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica), Directivo sin nombre (SIX no lo publica)",
-   "float": "",
-   "country": "CH",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "AGI",
-   "company": "Potentially AI PLC",
-   "value": 59724,
-   "insider": "Cocreatd Limited",
-   "float": "90.7%",
-   "reason": "Capitalización de 15 M€ (mínimo 45 M€)",
-   "country": "GB"
-  },
-  {
-   "ticker": "JE00B55Q3P39",
-   "company": "Genel Energy plc",
-   "value": 31057,
-   "insider": "Luke Clements",
-   "float": "",
-   "country": "GB",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "ES0164180012",
-   "company": "MIQUEL Y COSTAS & MIQUEL, S.A.",
-   "value": 9900,
-   "insider": "JOSE MIQUEL VACARISAS",
+   "ticker": "ES0112458312",
+   "company": "AZKOYEN, S.A.",
+   "value": 26357,
+   "insider": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
    "float": "",
    "country": "ES",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
