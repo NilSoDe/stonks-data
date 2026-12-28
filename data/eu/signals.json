@@ -5,7 +5,7 @@
   "to": "2026-12-27",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-28T12:23:51+00:00",
+ "generated_utc": "2026-12-28T13:00:07+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -83,64 +83,64 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 108,
-    "ms_max": 108
+    "ms_avg": 176,
+    "ms_max": 176
    },
    "bdif.amf-france.org": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 813,
-    "ms_max": 813
+    "ms_avg": 827,
+    "ms_max": 827
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1015,
-    "ms_max": 1015
+    "ms_avg": 818,
+    "ms_max": 818
    },
    "portal.mvp.bafin.de": {
     "n": 28,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 138,
-    "ms_max": 591
+    "ms_avg": 133,
+    "ms_max": 588
    },
    "www.cnmv.es": {
-    "n": 2,
-    "cache": 0,
-    "retries": 1,
+    "n": 0,
+    "cache": 2,
+    "retries": 0,
     "errors": 0,
-    "ms_avg": 862,
-    "ms_max": 870
+    "ms_avg": null,
+    "ms_max": 0
    },
    "www.emarketstorage.it": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1117,
-    "ms_max": 1117
+    "ms_avg": 1123,
+    "ms_max": 1123
    },
    "www.investegate.co.uk": {
     "n": 3,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 194,
-    "ms_max": 218
+    "ms_avg": 2102,
+    "ms_max": 3000
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 547,
-    "ms_max": 547
+    "ms_avg": 446,
+    "ms_max": 446
    }
   }
  },
