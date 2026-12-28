@@ -13,15 +13,15 @@
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9249,
-  "GBP": 0.83718,
-  "USD": 1.0695
+  "CHF": 0.9237,
+  "GBP": 0.83538,
+  "USD": 1.0677
  },
  "plain_text": "Stonks Europa 28/12: 0 oportunidades.\n\nAvisos: Francia: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página). · Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
  "html_bytes": 6038,
  "max_bytes": 101000,
  "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-28/",
  "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-28/mail.html",
- "generated_utc": "2026-12-28T14:43:45+00:00",
+ "generated_utc": "2026-12-28T16:29:51+00:00",
  "datos_completos": true
 }
