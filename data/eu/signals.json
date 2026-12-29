@@ -5,7 +5,7 @@
   "to": "2026-12-28",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-29T12:37:31+00:00",
+ "generated_utc": "2026-12-29T13:08:21+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -19,7 +19,6 @@
   "USD": 1.0677
  },
  "alerts": [
-  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy.",
   "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
  "notes": [],
@@ -32,7 +31,7 @@
   },
   "CH": {
    "ok": true,
-   "notifications": 49,
+   "notifications": 51,
    "purchases": 2,
    "first_run": false
   },
@@ -44,8 +43,11 @@
    "purchases": 5
   },
   "ES": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "documents": 5,
+   "errors": 0,
+   "unparsed": 0,
+   "purchases": 0
   },
   "IT": {
    "ok": true,
@@ -78,64 +80,72 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 99,
-    "ms_max": 99
+    "ms_avg": 62,
+    "ms_max": 62
    },
    "bdif.amf-france.org": {
     "n": 1,
     "cache": 46,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 814,
-    "ms_max": 814
+    "ms_avg": 1176,
+    "ms_max": 1176
    },
    "internet.cnmv.es": {
-    "n": 0,
+    "n": 1,
     "cache": 0,
-    "retries": 6,
-    "errors": 3,
-    "ms_avg": null,
-    "ms_max": 0
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 1809,
+    "ms_max": 1809
    },
    "portal.mvp.bafin.de": {
     "n": 31,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 131,
-    "ms_max": 577
+    "ms_avg": 198,
+    "ms_max": 948
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 104,
-    "ms_max": 141
+    "ms_avg": 82,
+    "ms_max": 98
+   },
+   "www.cnmv.es": {
+    "n": 0,
+    "cache": 5,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": null,
+    "ms_max": 0
    },
    "www.emarketstorage.it": {
     "n": 2,
     "cache": 1,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1207,
-    "ms_max": 1315
+    "ms_avg": 1232,
+    "ms_max": 1321
    },
    "www.investegate.co.uk": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 233,
-    "ms_max": 233
+    "ms_avg": 221,
+    "ms_max": 221
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 481,
-    "ms_max": 481
+    "ms_avg": 1063,
+    "ms_max": 1063
    }
   }
  },
@@ -175,11 +185,11 @@
    "shs_float": "21.92M",
    "market_cap": 364572017,
    "market_cap_local": 364572017,
-   "price": 14.88,
+   "price": 14.92,
    "avg_volume": null,
-   "dollar_volume": 1205981,
+   "dollar_volume": 1211570,
    "earnings": "2027-01-25",
-   "perf_month": "14.8%",
+   "perf_month": "15.1%",
    "short_float_pct": null,
    "max_delta_own": null,
    "chase_pct": null,
@@ -193,7 +203,7 @@
    "extra": {
     "sector": "Producer Manufacturing",
     "industry": "Auto Parts: OEM",
-    "pe": 15.6,
+    "pe": 15.64,
     "pb": 0.55,
     "ev_ebitda": 4.35,
     "div_yield": 2.37,
@@ -202,16 +212,16 @@
     "debt_eq": 1.12,
     "rev_growth": -7.6,
     "eps_growth": 2.05,
-    "perf_w": 3.05,
-    "perf_1m": 14.81,
-    "perf_3m": -10.14,
-    "perf_ytd": -26.88,
-    "perf_y": -25.53,
-    "from_high": -29.98,
-    "from_low": 22.77,
-    "rsi": 58.63,
+    "perf_w": 3.32,
+    "perf_1m": 15.12,
+    "perf_3m": -9.9,
+    "perf_ytd": -26.68,
+    "perf_y": -25.33,
+    "from_high": -29.79,
+    "from_low": 23.1,
+    "rsi": 58.99,
     "beta": 1.22,
-    "target_upside": 30.38,
+    "target_upside": 30.03,
     "target_price": 19.4,
     "rec_mark": 1.4,
     "rec_total": 5,
@@ -255,14 +265,14 @@
    "shs_float": "97.03M",
    "market_cap": 628261201,
    "market_cap_local": 628261201,
-   "price": 4.551,
+   "price": 4.527,
    "avg_volume": null,
-   "dollar_volume": 5673017,
+   "dollar_volume": 5646435,
    "earnings": "2027-05-19",
-   "perf_month": "44.5%",
+   "perf_month": "43.7%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": 4.4,
+   "chase_pct": 3.9,
    "pattern": "Sin historial",
    "penny": true,
    "flags": [
@@ -288,16 +298,16 @@
     "debt_eq": 1.45,
     "rev_growth": -25.12,
     "eps_growth": -1980.56,
-    "perf_w": 11.0,
-    "perf_1m": 44.48,
-    "perf_3m": -15.63,
-    "perf_ytd": -29.62,
-    "perf_y": -27.83,
-    "from_high": -36.1,
-    "from_low": 57.53,
-    "rsi": 66.38,
+    "perf_w": 10.41,
+    "perf_1m": 43.71,
+    "perf_3m": -16.07,
+    "perf_ytd": -29.99,
+    "perf_y": -28.21,
+    "from_high": -36.44,
+    "from_low": 56.7,
+    "rsi": 65.95,
     "beta": 1.26,
-    "target_upside": -2.32,
+    "target_upside": -1.8,
     "target_price": 4.45,
     "rec_mark": 2,
     "rec_total": 12,

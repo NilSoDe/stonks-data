@@ -27,7 +27,6 @@
  ],
  "default_resumen": "2 compras pasan los filtros. Destacan STM, UBI.",
  "alerts": [
-  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy.",
   "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
  "amounts_currency": "EUR",
@@ -36,11 +35,11 @@
   "GBP": 0.83538,
   "USD": 1.0677
  },
- "plain_text": "Stonks Europa 29/12: 2 oportunidades.\nSTM ★ · 94.479 € · David Sabet (miembro del consejo ejecutivo (Vorstand))\nUBI ★ · 3,60 M€ · GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (directivo (Directeur Général Délégué))\nAvisos: España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy. · Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
- "html_bytes": 26760,
+ "plain_text": "Stonks Europa 29/12: 2 oportunidades.\nSTM ★ · 94.479 € · David Sabet (miembro del consejo ejecutivo (Vorstand))\nUBI ★ · 3,60 M€ · GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (directivo (Directeur Général Délégué))\nAvisos: Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
+ "html_bytes": 26634,
  "max_bytes": 101000,
  "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-29/",
  "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-29/mail.html",
- "generated_utc": "2026-12-29T12:37:31+00:00",
+ "generated_utc": "2026-12-29T13:08:21+00:00",
  "datos_completos": true
 }

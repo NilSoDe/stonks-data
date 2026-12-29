@@ -4,15 +4,14 @@ Periodo: registros publicados del 28/12 al 28/12. Alemania (BaFin), Suiza (SIX),
 
 ## AVISOS
 
-- España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy.
 - Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).
 
 ## Oportunidades
 
 | País | Ticker | Empresa | Insiders | Importe | Float | Precio | Cluster | Patrón | A favor | Avisos |
 |---|---|---|---|---|---|---|---|---|---|---|
-| DE | STM | Stabilus SE | Sabet, David (Directivo (consejo ejecutivo)) | 94,479 € | 91.9% | 14.88 EUR | 1 | Primera compra en 3 años | Primera compra en mercado en 3 años (oportunista) |  |
-| FR | UBI | UBISOFT ENTERTAINMENT | GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (Directivo (Directeur Général Délégué)) | 3,603,246 € | 69.8% | 4.551 EUR | 2 | Sin historial | Compra grande: 3.603.246 €; Cluster: 2 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Ya sube un 44% en un mes; Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
+| DE | STM | Stabilus SE | Sabet, David (Directivo (consejo ejecutivo)) | 94,479 € | 91.9% | 14.92 EUR | 1 | Primera compra en 3 años | Primera compra en mercado en 3 años (oportunista) |  |
+| FR | UBI | UBISOFT ENTERTAINMENT | GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (Directivo (Directeur Général Délégué)) | 3,603,246 € | 69.8% | 4.527 EUR | 2 | Sin historial | Compra grande: 3.603.246 €; Cluster: 2 directivos comprando en 30 días | Penny stock: alta volatilidad y diferencial amplio; Ya sube un 44% en un mes; Compra a través de una entidad o persona vinculada, no del directivo directamente; Sin historial del directivo en esta fuente (no se puede medir si es rutinario) |
 
 ## Descartadas
 
