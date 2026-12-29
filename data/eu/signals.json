@@ -5,7 +5,7 @@
   "to": "2026-12-28",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-29T13:50:49+00:00",
+ "generated_utc": "2026-12-29T14:57:24+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -25,7 +25,7 @@
  "status": {
   "DE": {
    "ok": true,
-   "persons": 27,
+   "persons": 28,
    "failed": 0,
    "purchases": 3
   },
@@ -80,40 +80,40 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 183,
-    "ms_max": 183
+    "ms_avg": 224,
+    "ms_max": 224
    },
    "bdif.amf-france.org": {
     "n": 1,
     "cache": 46,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1049,
-    "ms_max": 1049
+    "ms_avg": 911,
+    "ms_max": 911
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1060,
-    "ms_max": 1060
+    "ms_avg": 2459,
+    "ms_max": 2459
    },
    "portal.mvp.bafin.de": {
-    "n": 31,
+    "n": 32,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 168,
-    "ms_max": 1011
+    "ms_avg": 174,
+    "ms_max": 688
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 106,
-    "ms_max": 115
+    "ms_avg": 140,
+    "ms_max": 190
    },
    "www.cnmv.es": {
     "n": 0,
@@ -128,24 +128,24 @@
     "cache": 1,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1304,
-    "ms_max": 1309
+    "ms_avg": 1264,
+    "ms_max": 1287
    },
    "www.investegate.co.uk": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 321,
-    "ms_max": 321
+    "ms_avg": 233,
+    "ms_max": 233
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 578,
-    "ms_max": 578
+    "ms_avg": 571,
+    "ms_max": 571
    }
   }
  },
@@ -185,11 +185,11 @@
    "shs_float": "21.92M",
    "market_cap": 364572017,
    "market_cap_local": 364572017,
-   "price": 14.92,
+   "price": 14.94,
    "avg_volume": null,
-   "dollar_volume": 1211390,
+   "dollar_volume": 1215011,
    "earnings": "2027-01-25",
-   "perf_month": "15.1%",
+   "perf_month": "15.3%",
    "short_float_pct": null,
    "max_delta_own": null,
    "chase_pct": null,
@@ -203,7 +203,7 @@
    "extra": {
     "sector": "Producer Manufacturing",
     "industry": "Auto Parts: OEM",
-    "pe": 15.64,
+    "pe": 15.66,
     "pb": 0.55,
     "ev_ebitda": 4.35,
     "div_yield": 2.37,
@@ -212,16 +212,16 @@
     "debt_eq": 1.12,
     "rev_growth": -7.6,
     "eps_growth": 2.05,
-    "perf_w": 3.32,
-    "perf_1m": 15.12,
-    "perf_3m": -9.9,
-    "perf_ytd": -26.68,
-    "perf_y": -25.33,
-    "from_high": -29.79,
-    "from_low": 23.1,
-    "rsi": 58.99,
+    "perf_w": 3.46,
+    "perf_1m": 15.28,
+    "perf_3m": -9.78,
+    "perf_ytd": -26.58,
+    "perf_y": -25.23,
+    "from_high": -29.69,
+    "from_low": 23.27,
+    "rsi": 59.17,
     "beta": 1.22,
-    "target_upside": 30.03,
+    "target_upside": 29.85,
     "target_price": 19.4,
     "rec_mark": 1.4,
     "rec_total": 5,
@@ -265,19 +265,19 @@
    "shs_float": "97.03M",
    "market_cap": 628261201,
    "market_cap_local": 628261201,
-   "price": 4.592,
+   "price": 4.691,
    "avg_volume": null,
-   "dollar_volume": 5735437,
+   "dollar_volume": 5894959,
    "earnings": "2027-05-19",
-   "perf_month": "45.8%",
+   "perf_month": "48.9%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": 5.4,
+   "chase_pct": 7.7,
    "pattern": "Sin historial",
    "penny": true,
    "flags": [
     "Penny stock: alta volatilidad y diferencial amplio",
-    "Ya sube un 46% en un mes",
+    "Ya sube un 49% en un mes",
     "Compra a través de una entidad o persona vinculada, no del directivo directamente",
     "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
    ],
@@ -290,7 +290,7 @@
     "sector": "Technology Services",
     "industry": "Packaged Software",
     "pe": null,
-    "pb": 0.51,
+    "pb": 0.52,
     "ev_ebitda": 4.93,
     "div_yield": 0,
     "net_margin": -111.11,
@@ -298,16 +298,16 @@
     "debt_eq": 1.45,
     "rev_growth": -25.12,
     "eps_growth": -1980.56,
-    "perf_w": 12.0,
-    "perf_1m": 45.78,
-    "perf_3m": -14.87,
-    "perf_ytd": -28.98,
-    "perf_y": -27.18,
-    "from_high": -35.52,
-    "from_low": 58.95,
-    "rsi": 67.1,
+    "perf_w": 14.41,
+    "perf_1m": 48.92,
+    "perf_3m": -13.03,
+    "perf_ytd": -27.45,
+    "perf_y": -25.61,
+    "from_high": -34.13,
+    "from_low": 62.37,
+    "rsi": 68.71,
     "beta": 1.26,
-    "target_upside": -3.19,
+    "target_upside": -5.23,
     "target_price": 4.45,
     "rec_mark": 2,
     "rec_total": 12,
