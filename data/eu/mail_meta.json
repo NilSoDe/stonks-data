@@ -1,14 +1,32 @@
 {
- "mail_date": "2026-12-28",
+ "mail_date": "2026-12-29",
  "send": true,
- "subject": "Stonks Europa 28/12 – 0 oportunidades",
- "n_opportunities": 0,
- "n_cards": 0,
+ "subject": "Stonks Europa 29/12 – 2 oportunidades",
+ "n_opportunities": 2,
+ "n_cards": 2,
  "discarded_floor": 50000,
- "news_for": [],
- "default_resumen": "Hoy ninguna compra pasa los filtros.",
+ "news_for": [
+  {
+   "ticker": "STM",
+   "marker": "STM",
+   "company": "Stabilus SE",
+   "country": "Alemania",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "UBI",
+   "marker": "UBI",
+   "company": "UBISOFT ENTERTAINMENT",
+   "country": "Francia",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  }
+ ],
+ "default_resumen": "2 compras pasan los filtros. Destacan STM, UBI.",
  "alerts": [
-  "Francia: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
   "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
  "amounts_currency": "EUR",
@@ -17,11 +35,11 @@
   "GBP": 0.83538,
   "USD": 1.0677
  },
- "plain_text": "Stonks Europa 28/12: 0 oportunidades.\n\nAvisos: Francia: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página). · Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
- "html_bytes": 6038,
+ "plain_text": "Stonks Europa 29/12: 2 oportunidades.\nSTM ★ · 94.479 € · David Sabet (miembro del consejo ejecutivo (Vorstand))\nUBI ★ · 3,60 M€ · GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (directivo (Directeur Général Délégué))\nAvisos: Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
+ "html_bytes": 26634,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-28/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-28/mail.html",
- "generated_utc": "2026-12-28T16:29:51+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-29/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-29/mail.html",
+ "generated_utc": "2026-12-29T11:37:21+00:00",
  "datos_completos": true
 }

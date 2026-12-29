@@ -286,6 +286,13 @@
    "value_eur": 50854
   }
  ],
+ "DE000STAB1L8": [
+  {
+   "date": "2026-12-29",
+   "name": "Sabet, David",
+   "value_eur": 94479
+  }
+ ],
  "DE000ZAL1111": [
   {
    "date": "2026-11-18",
@@ -529,6 +536,11 @@
    "date": "2026-12-21",
    "name": "GUILLEMOT BROTHERS LTD LIMITED personne morale liée à Christian GUILLEMOT",
    "value_eur": 3732752
+  },
+  {
+   "date": "2026-12-29",
+   "name": "GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT",
+   "value_eur": 3603246
   }
  ],
  "FR0000121709": [

@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-28",
+ "mail_date": "2026-12-29",
  "window": {
-  "from": "2026-12-25",
-  "to": "2026-12-27",
+  "from": "2026-12-28",
+  "to": "2026-12-28",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-28T16:29:51+00:00",
+ "generated_utc": "2026-12-29T11:37:21+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -19,43 +19,40 @@
   "USD": 1.0677
  },
  "alerts": [
-  "Francia: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página).",
   "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
- "notes": [
-  "AMF (Francia) lleva 3 días seguidos fallando o sin datos: puede haber cambiado de formato."
- ],
+ "notes": [],
  "status": {
   "DE": {
    "ok": true,
-   "persons": 24,
+   "persons": 27,
    "failed": 0,
-   "purchases": 0
+   "purchases": 3
   },
   "CH": {
    "ok": true,
-   "notifications": 70,
-   "purchases": 0,
+   "notifications": 49,
+   "purchases": 2,
    "first_run": false
   },
   "FR": {
    "ok": true,
-   "documents": 0,
+   "documents": 46,
+   "errors": 0,
+   "unparsed": 0,
+   "purchases": 5
+  },
+  "ES": {
+   "ok": true,
+   "documents": 5,
    "errors": 0,
    "unparsed": 0,
    "purchases": 0
   },
-  "ES": {
-   "ok": true,
-   "documents": 2,
-   "errors": 0,
-   "unparsed": 0,
-   "purchases": 2
-  },
   "IT": {
    "ok": true,
-   "documents": 0,
-   "errors": 0,
+   "documents": 1,
+   "errors": 1,
    "unparsed": 0,
    "purchases": 0
   },
@@ -71,7 +68,7 @@
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 0
+   "rows": 3
   },
   "ficha_tradingview": {
    "ok": true,
@@ -83,76 +80,296 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 155,
-    "ms_max": 155
+    "ms_avg": 158,
+    "ms_max": 158
    },
    "bdif.amf-france.org": {
-    "n": 1,
+    "n": 47,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 766,
-    "ms_max": 766
+    "ms_avg": 447,
+    "ms_max": 762
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 993,
-    "ms_max": 993
+    "ms_avg": 979,
+    "ms_max": 979
    },
    "portal.mvp.bafin.de": {
-    "n": 28,
+    "n": 31,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 135,
-    "ms_max": 576
+    "ms_avg": 139,
+    "ms_max": 564
+   },
+   "scanner.tradingview.com": {
+    "n": 4,
+    "cache": 0,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 91,
+    "ms_max": 108
    },
    "www.cnmv.es": {
-    "n": 0,
-    "cache": 2,
-    "retries": 0,
+    "n": 5,
+    "cache": 0,
+    "retries": 1,
     "errors": 0,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 814,
+    "ms_max": 992
    },
    "www.emarketstorage.it": {
-    "n": 1,
-    "cache": 0,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 1129,
-    "ms_max": 1129
-   },
-   "www.investegate.co.uk": {
     "n": 3,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 265,
-    "ms_max": 369
+    "ms_avg": 1067,
+    "ms_max": 1136
+   },
+   "www.investegate.co.uk": {
+    "n": 1,
+    "cache": 0,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 621,
+    "ms_max": 621
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 431,
-    "ms_max": 431
+    "ms_avg": 552,
+    "ms_max": 552
    }
   }
  },
- "opportunities": [],
+ "opportunities": [
+  {
+   "ticker": "STM",
+   "company": "Stabilus SE",
+   "country": "DE",
+   "country_es": "Alemania",
+   "isin": "DE000STAB1L8",
+   "exchange": "XETR",
+   "currency": "EUR",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Sabet, David",
+     "title": "Directivo (consejo ejecutivo)",
+     "klass": "officer",
+     "ceo_cfo": false,
+     "value": 94479,
+     "value_local": 100875,
+     "currency": "USD",
+     "trade_date": "2026-12-23",
+     "tipo": "Persona",
+     "conditions": "",
+     "source": "BaFin",
+     "pattern": "Primera compra en 3 años"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 1,
+   "total_value": 94479,
+   "avg_buy_price": null,
+   "has_ceo_cfo": false,
+   "float_tradingview": 91.9,
+   "float_text": "91.9%",
+   "shs_float": "21.92M",
+   "market_cap": 364572017,
+   "market_cap_local": 364572017,
+   "price": 14.86,
+   "avg_volume": null,
+   "dollar_volume": 1205289,
+   "earnings": "2027-01-25",
+   "perf_month": "14.7%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": null,
+   "pattern": "Primera compra en 3 años",
+   "penny": false,
+   "flags": [],
+   "positives": [
+    "Primera compra en mercado en 3 años (oportunista)"
+   ],
+   "ya_salio": "",
+   "extra": {
+    "sector": "Producer Manufacturing",
+    "industry": "Auto Parts: OEM",
+    "pe": 15.58,
+    "pb": 0.55,
+    "ev_ebitda": 4.35,
+    "div_yield": 2.37,
+    "net_margin": 2.1,
+    "roe": 4.02,
+    "debt_eq": 1.12,
+    "rev_growth": -7.6,
+    "eps_growth": 2.05,
+    "perf_w": 2.91,
+    "perf_1m": 14.66,
+    "perf_3m": -10.27,
+    "perf_ytd": -26.98,
+    "perf_y": -25.63,
+    "from_high": -30.07,
+    "from_low": 22.61,
+    "rsi": 58.44,
+    "beta": 1.22,
+    "target_upside": 30.55,
+    "target_price": 19.4,
+    "rec_mark": 1.4,
+    "rec_total": 5,
+    "employees": 7269,
+    "tv_symbol": "XETR:STM",
+    "tv_currency": "EUR"
+   }
+  },
+  {
+   "ticker": "UBI",
+   "company": "UBISOFT ENTERTAINMENT",
+   "country": "FR",
+   "country_es": "Francia",
+   "isin": "FR0000054470",
+   "exchange": "EURONEXT",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT",
+     "title": "Directivo (Directeur Général Délégué)",
+     "klass": "officer",
+     "ceo_cfo": true,
+     "value": 3603246,
+     "value_local": 3603246,
+     "currency": "EUR",
+     "trade_date": "2026-12-24",
+     "tipo": "Entidad vinculada",
+     "conditions": "\"Les données à caractère personnel collectées par le biais de ce formulaire font l’objet d’un traitement informatique réservé à l’usage exclusif de l’AMF pour l’accomplissement de ses missions. En application du règlement (UE) n° 2016/679 du 27 avril 2016 et de la loi n° 78-17 du 6 janvier 1978, le ",
+     "source": "AMF",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 2,
+   "total_value": 3603246,
+   "avg_buy_price": 4.357,
+   "has_ceo_cfo": true,
+   "float_tradingview": 69.8,
+   "float_text": "69.8%",
+   "shs_float": "97.03M",
+   "market_cap": 628261201,
+   "market_cap_local": 628261201,
+   "price": 4.551,
+   "avg_volume": null,
+   "dollar_volume": 5671804,
+   "earnings": "2027-05-19",
+   "perf_month": "44.5%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 4.4,
+   "pattern": "Sin historial",
+   "penny": true,
+   "flags": [
+    "Penny stock: alta volatilidad y diferencial amplio",
+    "Ya sube un 44% en un mes",
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Compra grande: 3.603.246 €",
+    "Cluster: 2 directivos comprando en 30 días"
+   ],
+   "ya_salio": "2026-12-21",
+   "extra": {
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "pe": null,
+    "pb": 0.51,
+    "ev_ebitda": 4.93,
+    "div_yield": 0,
+    "net_margin": -111.11,
+    "roe": -111.71,
+    "debt_eq": 1.45,
+    "rev_growth": -25.12,
+    "eps_growth": -1980.56,
+    "perf_w": 11.0,
+    "perf_1m": 44.48,
+    "perf_3m": -15.63,
+    "perf_ytd": -29.62,
+    "perf_y": -27.83,
+    "from_high": -36.1,
+    "from_low": 57.53,
+    "rsi": 66.38,
+    "beta": 1.26,
+    "target_upside": -2.32,
+    "target_price": 4.45,
+    "rec_mark": 2,
+    "rec_total": 12,
+    "employees": 16590,
+    "tv_symbol": "EURONEXT:UBI",
+    "tv_currency": "EUR"
+   }
+  }
+ ],
  "discarded": [
   {
-   "ticker": "ES0112458312",
-   "company": "AZKOYEN, S.A.",
-   "value": 26357,
-   "insider": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+   "ticker": "PEHN",
+   "company": "Private Equity Holding AG",
+   "value": 63252,
+   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "float": "40.0%",
+   "reason": "Liquidez baja: 28 mil € negociados al día (mínimo 400.000 €)",
+   "country": "CH"
+  },
+  {
+   "ticker": "DE000BEAU1Y4",
+   "company": "Douglas AG",
+   "value": 34536,
+   "insider": "Lobelia Lux S.à r.l.",
    "float": "",
-   "country": "ES",
+   "country": "DE",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "CH0005319162",
+   "company": "Elma Electronic AG",
+   "value": 28797,
+   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "float": "",
+   "country": "CH",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "DE000A40ZTT8",
+   "company": "TIN INN Holding AG",
+   "value": 11850,
+   "insider": "BM Grundbesitz GmbH & Co. KG",
+   "float": "",
+   "country": "DE",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "FR0000066755",
+   "company": "HAULOTTE GROUP",
+   "value": 4996,
+   "insider": "SOLEM SAS personne morale liée à ALEXANDRE SAUBOT",
+   "float": "",
+   "country": "FR",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "FR0011027135",
+   "company": "PATRIMOINE ET COMMERCE",
+   "value": 119,
+   "insider": "GROUPE DUVAL SAS personne morale liée à Eric DUVAL",
+   "float": "",
+   "country": "FR",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   }
  ]
