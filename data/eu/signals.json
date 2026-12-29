@@ -5,7 +5,7 @@
   "to": "2026-12-28",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-29T13:08:21+00:00",
+ "generated_utc": "2026-12-29T13:50:49+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -80,40 +80,40 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 62,
-    "ms_max": 62
+    "ms_avg": 183,
+    "ms_max": 183
    },
    "bdif.amf-france.org": {
     "n": 1,
     "cache": 46,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1176,
-    "ms_max": 1176
+    "ms_avg": 1049,
+    "ms_max": 1049
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1809,
-    "ms_max": 1809
+    "ms_avg": 1060,
+    "ms_max": 1060
    },
    "portal.mvp.bafin.de": {
     "n": 31,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 198,
-    "ms_max": 948
+    "ms_avg": 168,
+    "ms_max": 1011
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 82,
-    "ms_max": 98
+    "ms_avg": 106,
+    "ms_max": 115
    },
    "www.cnmv.es": {
     "n": 0,
@@ -128,24 +128,24 @@
     "cache": 1,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1232,
-    "ms_max": 1321
+    "ms_avg": 1304,
+    "ms_max": 1309
    },
    "www.investegate.co.uk": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 221,
-    "ms_max": 221
+    "ms_avg": 321,
+    "ms_max": 321
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1063,
-    "ms_max": 1063
+    "ms_avg": 578,
+    "ms_max": 578
    }
   }
  },
@@ -187,7 +187,7 @@
    "market_cap_local": 364572017,
    "price": 14.92,
    "avg_volume": null,
-   "dollar_volume": 1211570,
+   "dollar_volume": 1211390,
    "earnings": "2027-01-25",
    "perf_month": "15.1%",
    "short_float_pct": null,
@@ -265,19 +265,19 @@
    "shs_float": "97.03M",
    "market_cap": 628261201,
    "market_cap_local": 628261201,
-   "price": 4.527,
+   "price": 4.592,
    "avg_volume": null,
-   "dollar_volume": 5646435,
+   "dollar_volume": 5735437,
    "earnings": "2027-05-19",
-   "perf_month": "43.7%",
+   "perf_month": "45.8%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": 3.9,
+   "chase_pct": 5.4,
    "pattern": "Sin historial",
    "penny": true,
    "flags": [
     "Penny stock: alta volatilidad y diferencial amplio",
-    "Ya sube un 44% en un mes",
+    "Ya sube un 46% en un mes",
     "Compra a través de una entidad o persona vinculada, no del directivo directamente",
     "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
    ],
@@ -298,16 +298,16 @@
     "debt_eq": 1.45,
     "rev_growth": -25.12,
     "eps_growth": -1980.56,
-    "perf_w": 10.41,
-    "perf_1m": 43.71,
-    "perf_3m": -16.07,
-    "perf_ytd": -29.99,
-    "perf_y": -28.21,
-    "from_high": -36.44,
-    "from_low": 56.7,
-    "rsi": 65.95,
+    "perf_w": 12.0,
+    "perf_1m": 45.78,
+    "perf_3m": -14.87,
+    "perf_ytd": -28.98,
+    "perf_y": -27.18,
+    "from_high": -35.52,
+    "from_low": 58.95,
+    "rsi": 67.1,
     "beta": 1.26,
-    "target_upside": -1.8,
+    "target_upside": -3.19,
     "target_price": 4.45,
     "rec_mark": 2,
     "rec_total": 12,
@@ -324,7 +324,7 @@
    "value": 63252,
    "insider": "Directivo sin nombre (SIX no lo publica)",
    "float": "40.0%",
-   "reason": "Liquidez baja: 28 mil € negociados al día (mínimo 400.000 €)",
+   "reason": "Liquidez baja: 29 mil € negociados al día (mínimo 400.000 €)",
    "country": "CH"
   },
   {
