@@ -1,20 +1,51 @@
 {
- "mail_date": "2026-12-28",
- "send": false,
- "subject": "Stonks 28/12 – 0 oportunidades",
- "n_opportunities": 0,
- "n_cards": 0,
+ "mail_date": "2026-12-29",
+ "send": true,
+ "subject": "Stonks 29/12 – 5 oportunidades",
+ "n_opportunities": 5,
+ "n_cards": 5,
  "discarded_floor": 50000,
- "news_for": [],
- "default_resumen": "Hoy ninguna compra pasa los filtros.",
+ "news_for": [
+  {
+   "ticker": "XRN",
+   "marker": "XRN",
+   "company": "Chiron Real Estate Inc.",
+   "country": "EE. UU.",
+   "currency": "USD",
+   "currency_symbol": "$",
+   "amounts_currency": "USD"
+  },
+  {
+   "ticker": "MITT",
+   "marker": "MITT",
+   "company": "Tpg Mortgage Investment Trust, Inc.",
+   "country": "EE. UU.",
+   "currency": "USD",
+   "currency_symbol": "$",
+   "amounts_currency": "USD"
+  },
+  {
+   "ticker": "GEMI",
+   "marker": "GEMI",
+   "company": "Gemini Space Station, Inc.",
+   "country": "EE. UU.",
+   "currency": "USD",
+   "currency_symbol": "$",
+   "amounts_currency": "USD"
+  }
+ ],
+ "default_resumen": "5 compras pasan los filtros. Destacan XRN, MITT, GEMI.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 28/12: 0 oportunidades.\n",
- "html_bytes": 4789,
+ "plain_text": "Stonks 29/12: 5 oportunidades.\nXRN ★★ · 113.962 $ · Philip L Hawkins (consejero)\nMITT ★★ · 792.756 $ · Nicholas P Smith (Chief Investment Officer)\nGEMI ★★ · 1,48 M$ · Winklevoss Capital Fund, LLC (consejero y accionista del 10%)\nLX ★ · 176.133 $ · Wenjie Xiao (CEO)\nUTI ★ · 25,24 M$ · Coliseum Capital Management, LLC (consejero)",
+ "html_bytes": 55293,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-28/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-28/mail.html",
- "generated_utc": "2026-12-28T07:20:10+00:00",
- "datos_completos": true
+ "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-29/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-29/mail.html",
+ "generated_utc": "2026-12-29T07:20:09+00:00",
+ "datos_completos": true,
+ "infografia": "data/infografia.html",
+ "infografia_bytes": 79922,
+ "infografia_nombre": "stonks_infografia_29-12.html"
 }
