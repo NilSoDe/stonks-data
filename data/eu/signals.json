@@ -5,7 +5,7 @@
   "to": "2026-12-28",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-29T11:37:21+00:00",
+ "generated_utc": "2026-12-29T12:37:31+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -19,6 +19,7 @@
   "USD": 1.0677
  },
  "alerts": [
+  "España: la fuente oficial ha fallado (('Connection aborted.', RemoteDisconnect). Sin datos de este país hoy.",
   "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
  ],
  "notes": [],
@@ -43,11 +44,8 @@
    "purchases": 5
   },
   "ES": {
-   "ok": true,
-   "documents": 5,
-   "errors": 0,
-   "unparsed": 0,
-   "purchases": 0
+   "ok": false,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "IT": {
    "ok": true,
@@ -80,72 +78,64 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 158,
-    "ms_max": 158
+    "ms_avg": 99,
+    "ms_max": 99
    },
    "bdif.amf-france.org": {
-    "n": 47,
-    "cache": 0,
+    "n": 1,
+    "cache": 46,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 447,
-    "ms_max": 762
+    "ms_avg": 814,
+    "ms_max": 814
    },
    "internet.cnmv.es": {
-    "n": 1,
+    "n": 0,
     "cache": 0,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 979,
-    "ms_max": 979
+    "retries": 6,
+    "errors": 3,
+    "ms_avg": null,
+    "ms_max": 0
    },
    "portal.mvp.bafin.de": {
     "n": 31,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 139,
-    "ms_max": 564
+    "ms_avg": 131,
+    "ms_max": 577
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 91,
-    "ms_max": 108
-   },
-   "www.cnmv.es": {
-    "n": 5,
-    "cache": 0,
-    "retries": 1,
-    "errors": 0,
-    "ms_avg": 814,
-    "ms_max": 992
+    "ms_avg": 104,
+    "ms_max": 141
    },
    "www.emarketstorage.it": {
-    "n": 3,
-    "cache": 0,
+    "n": 2,
+    "cache": 1,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1067,
-    "ms_max": 1136
+    "ms_avg": 1207,
+    "ms_max": 1315
    },
    "www.investegate.co.uk": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 621,
-    "ms_max": 621
+    "ms_avg": 233,
+    "ms_max": 233
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 552,
-    "ms_max": 552
+    "ms_avg": 481,
+    "ms_max": 481
    }
   }
  },
@@ -185,11 +175,11 @@
    "shs_float": "21.92M",
    "market_cap": 364572017,
    "market_cap_local": 364572017,
-   "price": 14.86,
+   "price": 14.88,
    "avg_volume": null,
-   "dollar_volume": 1205289,
+   "dollar_volume": 1205981,
    "earnings": "2027-01-25",
-   "perf_month": "14.7%",
+   "perf_month": "14.8%",
    "short_float_pct": null,
    "max_delta_own": null,
    "chase_pct": null,
@@ -203,7 +193,7 @@
    "extra": {
     "sector": "Producer Manufacturing",
     "industry": "Auto Parts: OEM",
-    "pe": 15.58,
+    "pe": 15.6,
     "pb": 0.55,
     "ev_ebitda": 4.35,
     "div_yield": 2.37,
@@ -212,16 +202,16 @@
     "debt_eq": 1.12,
     "rev_growth": -7.6,
     "eps_growth": 2.05,
-    "perf_w": 2.91,
-    "perf_1m": 14.66,
-    "perf_3m": -10.27,
-    "perf_ytd": -26.98,
-    "perf_y": -25.63,
-    "from_high": -30.07,
-    "from_low": 22.61,
-    "rsi": 58.44,
+    "perf_w": 3.05,
+    "perf_1m": 14.81,
+    "perf_3m": -10.14,
+    "perf_ytd": -26.88,
+    "perf_y": -25.53,
+    "from_high": -29.98,
+    "from_low": 22.77,
+    "rsi": 58.63,
     "beta": 1.22,
-    "target_upside": 30.55,
+    "target_upside": 30.38,
     "target_price": 19.4,
     "rec_mark": 1.4,
     "rec_total": 5,
@@ -267,7 +257,7 @@
    "market_cap_local": 628261201,
    "price": 4.551,
    "avg_volume": null,
-   "dollar_volume": 5671804,
+   "dollar_volume": 5673017,
    "earnings": "2027-05-19",
    "perf_month": "44.5%",
    "short_float_pct": null,
