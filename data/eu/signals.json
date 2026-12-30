@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-29",
+ "mail_date": "2026-12-30",
  "window": {
-  "from": "2026-12-28",
-  "to": "2026-12-28",
+  "from": "2026-12-29",
+  "to": "2026-12-29",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-29T14:57:24+00:00",
+ "generated_utc": "2026-12-30T11:14:38+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -14,61 +14,67 @@
   "min_daily_eur": 400000
  },
  "fx_eur": {
-  "CHF": 0.9237,
-  "GBP": 0.83538,
-  "USD": 1.0677
+  "CHF": 0.9242,
+  "GBP": 0.83415,
+  "USD": 1.0662
  },
  "alerts": [
-  "Reino Unido: la fuente responde pero no trae ningún registro del periodo (festivo local o cambio en la página)."
+  "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
  ],
- "notes": [],
+ "notes": [
+  "Reino Unido: 3 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/watches-of-switzerland-group--wosg/director-pdmr-shareholding/9946678, https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9946057, https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9946057"
+ ],
  "status": {
   "DE": {
    "ok": true,
-   "persons": 28,
+   "persons": 29,
    "failed": 0,
-   "purchases": 3
+   "purchases": 0
   },
   "CH": {
    "ok": true,
-   "notifications": 51,
-   "purchases": 2,
+   "notifications": 45,
+   "purchases": 0,
    "first_run": false
   },
   "FR": {
    "ok": true,
-   "documents": 46,
+   "documents": 30,
    "errors": 0,
-   "unparsed": 0,
+   "unparsed": 1,
    "purchases": 5
   },
   "ES": {
    "ok": true,
-   "documents": 5,
+   "documents": 8,
    "errors": 0,
    "unparsed": 0,
-   "purchases": 0
+   "purchases": 4
   },
   "IT": {
-   "ok": true,
-   "documents": 1,
-   "errors": 1,
+   "ok": false,
+   "documents": 3,
+   "errors": 3,
    "unparsed": 0,
    "purchases": 0
   },
   "GB": {
    "ok": true,
-   "announcements": 0,
+   "announcements": 21,
    "errors": 0,
-   "unparsed": 0,
-   "unparsed_links": [],
-   "skipped_non_purchases": 0,
-   "purchases": 0
+   "unparsed": 3,
+   "unparsed_links": [
+    "https://www.investegate.co.uk/announcement/rns/watches-of-switzerland-group--wosg/director-pdmr-shareholding/9946678",
+    "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9946057",
+    "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification/9946057"
+   ],
+   "skipped_non_purchases": 25,
+   "purchases": 6
   },
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 3
+   "rows": 5
   },
   "ficha_tradingview": {
    "ok": true,
@@ -80,156 +86,76 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 224,
-    "ms_max": 224
+    "ms_avg": 194,
+    "ms_max": 194
    },
    "bdif.amf-france.org": {
-    "n": 1,
-    "cache": 46,
+    "n": 31,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 911,
-    "ms_max": 911
+    "ms_avg": 484,
+    "ms_max": 885
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 2459,
-    "ms_max": 2459
+    "ms_avg": 816,
+    "ms_max": 816
    },
    "portal.mvp.bafin.de": {
-    "n": 32,
+    "n": 33,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 174,
-    "ms_max": 688
+    "ms_avg": 127,
+    "ms_max": 570
    },
    "scanner.tradingview.com": {
-    "n": 4,
+    "n": 6,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 140,
-    "ms_max": 190
+    "ms_avg": 134,
+    "ms_max": 161
    },
    "www.cnmv.es": {
-    "n": 0,
-    "cache": 5,
-    "retries": 0,
+    "n": 8,
+    "cache": 0,
+    "retries": 1,
     "errors": 0,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 821,
+    "ms_max": 953
    },
    "www.emarketstorage.it": {
-    "n": 2,
-    "cache": 1,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 1264,
-    "ms_max": 1287
-   },
-   "www.investegate.co.uk": {
-    "n": 1,
+    "n": 5,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 233,
-    "ms_max": 233
+    "ms_avg": 957,
+    "ms_max": 1175
+   },
+   "www.investegate.co.uk": {
+    "n": 22,
+    "cache": 0,
+    "retries": 0,
+    "errors": 0,
+    "ms_avg": 268,
+    "ms_max": 348
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 571,
-    "ms_max": 571
+    "ms_avg": 563,
+    "ms_max": 563
    }
   }
  },
  "opportunities": [
-  {
-   "ticker": "STM",
-   "company": "Stabilus SE",
-   "country": "DE",
-   "country_es": "Alemania",
-   "isin": "DE000STAB1L8",
-   "exchange": "XETR",
-   "currency": "EUR",
-   "tipo": "Persona",
-   "insiders": [
-    {
-     "name": "Sabet, David",
-     "title": "Directivo (consejo ejecutivo)",
-     "klass": "officer",
-     "ceo_cfo": false,
-     "value": 94479,
-     "value_local": 100875,
-     "currency": "USD",
-     "trade_date": "2026-12-23",
-     "tipo": "Persona",
-     "conditions": "",
-     "source": "BaFin",
-     "pattern": "Primera compra en 3 años"
-    }
-   ],
-   "n_insiders": 1,
-   "cluster_30d": 1,
-   "total_value": 94479,
-   "avg_buy_price": null,
-   "has_ceo_cfo": false,
-   "float_tradingview": 91.9,
-   "float_text": "91.9%",
-   "shs_float": "21.92M",
-   "market_cap": 364572017,
-   "market_cap_local": 364572017,
-   "price": 14.94,
-   "avg_volume": null,
-   "dollar_volume": 1215011,
-   "earnings": "2027-01-25",
-   "perf_month": "15.3%",
-   "short_float_pct": null,
-   "max_delta_own": null,
-   "chase_pct": null,
-   "pattern": "Primera compra en 3 años",
-   "penny": false,
-   "flags": [],
-   "positives": [
-    "Primera compra en mercado en 3 años (oportunista)"
-   ],
-   "ya_salio": "",
-   "extra": {
-    "sector": "Producer Manufacturing",
-    "industry": "Auto Parts: OEM",
-    "pe": 15.66,
-    "pb": 0.55,
-    "ev_ebitda": 4.35,
-    "div_yield": 2.37,
-    "net_margin": 2.1,
-    "roe": 4.02,
-    "debt_eq": 1.12,
-    "rev_growth": -7.6,
-    "eps_growth": 2.05,
-    "perf_w": 3.46,
-    "perf_1m": 15.28,
-    "perf_3m": -9.78,
-    "perf_ytd": -26.58,
-    "perf_y": -25.23,
-    "from_high": -29.69,
-    "from_low": 23.27,
-    "rsi": 59.17,
-    "beta": 1.22,
-    "target_upside": 29.85,
-    "target_price": 19.4,
-    "rec_mark": 1.4,
-    "rec_total": 5,
-    "employees": 7269,
-    "tv_symbol": "XETR:STM",
-    "tv_currency": "EUR"
-   }
-  },
   {
    "ticker": "UBI",
    "company": "UBISOFT ENTERTAINMENT",
@@ -245,10 +171,10 @@
      "title": "Directivo (Directeur Général Délégué)",
      "klass": "officer",
      "ceo_cfo": true,
-     "value": 3603246,
-     "value_local": 3603246,
+     "value": 722482,
+     "value_local": 722482,
      "currency": "EUR",
-     "trade_date": "2026-12-24",
+     "trade_date": "2026-12-28",
      "tipo": "Entidad vinculada",
      "conditions": "\"Les données à caractère personnel collectées par le biais de ce formulaire font l’objet d’un traitement informatique réservé à l’usage exclusif de l’AMF pour l’accomplissement de ses missions. En application du règlement (UE) n° 2016/679 du 27 avril 2016 et de la loi n° 78-17 du 6 janvier 1978, le ",
      "source": "AMF",
@@ -257,57 +183,57 @@
    ],
    "n_insiders": 1,
    "cluster_30d": 2,
-   "total_value": 3603246,
-   "avg_buy_price": 4.357,
+   "total_value": 722482,
+   "avg_buy_price": 4.529,
    "has_ceo_cfo": true,
    "float_tradingview": 69.8,
    "float_text": "69.8%",
    "shs_float": "97.03M",
-   "market_cap": 628261201,
-   "market_cap_local": 628261201,
-   "price": 4.691,
+   "market_cap": 651627975,
+   "market_cap_local": 651627975,
+   "price": 4.832,
    "avg_volume": null,
-   "dollar_volume": 5894959,
+   "dollar_volume": 6231408,
    "earnings": "2027-05-19",
-   "perf_month": "48.9%",
+   "perf_month": "57.1%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": 7.7,
+   "chase_pct": 6.7,
    "pattern": "Sin historial",
    "penny": true,
    "flags": [
     "Penny stock: alta volatilidad y diferencial amplio",
-    "Ya sube un 49% en un mes",
+    "Ya sube un 57% en un mes",
     "Compra a través de una entidad o persona vinculada, no del directivo directamente",
     "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
    ],
    "positives": [
-    "Compra grande: 3.603.246 €",
+    "Compra grande: 722.482 €",
     "Cluster: 2 directivos comprando en 30 días"
    ],
-   "ya_salio": "2026-12-21",
+   "ya_salio": "2026-12-29",
    "extra": {
     "sector": "Technology Services",
     "industry": "Packaged Software",
     "pe": null,
-    "pb": 0.52,
-    "ev_ebitda": 4.93,
+    "pb": 0.54,
+    "ev_ebitda": 5.01,
     "div_yield": 0,
     "net_margin": -111.11,
     "roe": -111.71,
     "debt_eq": 1.45,
     "rev_growth": -25.12,
     "eps_growth": -1980.56,
-    "perf_w": 14.41,
-    "perf_1m": 48.92,
-    "perf_3m": -13.03,
-    "perf_ytd": -27.45,
-    "perf_y": -25.61,
-    "from_high": -34.13,
-    "from_low": 62.37,
-    "rsi": 68.71,
+    "perf_w": 16.01,
+    "perf_1m": 57.09,
+    "perf_3m": -7.96,
+    "perf_ytd": -25.27,
+    "perf_y": -24.5,
+    "from_high": -32.15,
+    "from_low": 67.26,
+    "rsi": 70.9,
     "beta": 1.26,
-    "target_upside": -5.23,
+    "target_upside": -8.0,
     "target_price": 4.45,
     "rec_mark": 2,
     "rec_total": 12,
@@ -315,59 +241,252 @@
     "tv_symbol": "EURONEXT:UBI",
     "tv_currency": "EUR"
    }
+  },
+  {
+   "ticker": "MTLN",
+   "company": "Metlen Energy & Metals PLC",
+   "country": "GB",
+   "country_es": "Reino Unido",
+   "isin": "GB00BTQGS779",
+   "exchange": "LSE",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "KILTEO LTD",
+     "title": "Consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC))",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 203500,
+     "value_local": 203500,
+     "currency": "EUR",
+     "trade_date": "2026-12-24",
+     "tipo": "Entidad vinculada",
+     "conditions": "Purchase  Currency EUR",
+     "source": "RNS",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 2,
+   "total_value": 203500,
+   "avg_buy_price": 40.7,
+   "has_ceo_cfo": false,
+   "float_tradingview": 70.2,
+   "float_text": "70.2%",
+   "shs_float": "99.64M",
+   "market_cap": 5847195169,
+   "market_cap_local": 5847195169,
+   "price": 41.08,
+   "avg_volume": null,
+   "dollar_volume": 4816756,
+   "earnings": "2027-04-15",
+   "perf_month": "-2.1%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 0.9,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Cluster: 2 directivos comprando en 30 días"
+   ],
+   "ya_salio": "2026-12-23",
+   "extra": {
+    "sector": "Industrial Services",
+    "industry": "Engineering & Construction",
+    "pe": 15.85,
+    "pb": 1.85,
+    "ev_ebitda": 15.58,
+    "div_yield": 2.43,
+    "net_margin": 4.99,
+    "roe": 11.85,
+    "debt_eq": 1.71,
+    "rev_growth": null,
+    "eps_growth": null,
+    "perf_w": 0.93,
+    "perf_1m": -2.14,
+    "perf_3m": -16.09,
+    "perf_ytd": -8.51,
+    "perf_y": -7.06,
+    "from_high": -25.31,
+    "from_low": 34.69,
+    "rsi": 46.95,
+    "beta": 0.71,
+    "target_upside": 34.58,
+    "target_price": 55.29,
+    "rec_mark": 1.43,
+    "rec_total": 7,
+    "employees": 8537,
+    "tv_symbol": "LSE:MTLN",
+    "tv_currency": "EUR"
+   }
+  },
+  {
+   "ticker": "AZK",
+   "company": "AZKOYEN, S.A.",
+   "country": "ES",
+   "country_es": "España",
+   "isin": "ES0112458312",
+   "exchange": "BME",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+     "title": "Consejero (CONSEJERO DOMINICAL DE AZKOYEN S.A.)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 284060,
+     "value_local": 284060,
+     "currency": "EUR",
+     "trade_date": "2026-12-29",
+     "tipo": "Entidad vinculada",
+     "conditions": "",
+     "source": "CNMV",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 1,
+   "total_value": 284060,
+   "avg_buy_price": 10.2,
+   "has_ceo_cfo": false,
+   "float_tradingview": 100.0,
+   "float_text": "100.0%",
+   "shs_float": "24.39M",
+   "market_cap": 251108829,
+   "market_cap_local": 251108829,
+   "price": 10.2,
+   "avg_volume": null,
+   "dollar_volume": 1487915,
+   "earnings": "",
+   "perf_month": "-1.0%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 0.0,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [
+    "Compra grande: 284.060 €"
+   ],
+   "ya_salio": "",
+   "extra": {
+    "sector": "Producer Manufacturing",
+    "industry": "Miscellaneous Manufacturing",
+    "pe": 16.08,
+    "pb": 2.13,
+    "ev_ebitda": 6.84,
+    "div_yield": 2.8,
+    "net_margin": 7.11,
+    "roe": 12.78,
+    "debt_eq": 0.32,
+    "rev_growth": 8.12,
+    "eps_growth": -19.61,
+    "perf_w": -0.49,
+    "perf_1m": -0.97,
+    "perf_3m": -0.97,
+    "perf_ytd": 18.06,
+    "perf_y": 20.57,
+    "from_high": -31.77,
+    "from_low": 22.6,
+    "rsi": 54.26,
+    "beta": 0.27,
+    "target_upside": null,
+    "target_price": null,
+    "rec_mark": null,
+    "rec_total": null,
+    "employees": 1025,
+    "tv_symbol": "BME:AZK",
+    "tv_currency": "EUR"
+   }
   }
  ],
  "discarded": [
   {
-   "ticker": "PEHN",
-   "company": "Private Equity Holding AG",
-   "value": 63252,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
-   "float": "40.0%",
-   "reason": "Liquidez baja: 29 mil € negociados al día (mínimo 400.000 €)",
-   "country": "CH"
+   "ticker": "FR0000062671",
+   "company": "EXAIL TECHNOLOGIES",
+   "value": 29184664,
+   "insider": "Gorgé SA société anonyme à conseil d'administration personne morale liée à Raphaël et Jean-Pierre Gorgé",
+   "float": "",
+   "reason": "Operación fuera de mercado",
+   "country": "FR"
   },
   {
-   "ticker": "DE000BEAU1Y4",
-   "company": "Douglas AG",
-   "value": 34536,
-   "insider": "Lobelia Lux S.à r.l.",
+   "ticker": "ES0126251000",
+   "company": "DESARROLLOS ESPECIALES DE SISTEMAS DE ANCLAJES, S.A.",
+   "value": 460673,
+   "insider": "José María Vidal Vía",
+   "float": "Sin dato",
+   "reason": "Sin datos de mercado en TradingView (float sin verificar)",
+   "country": "ES"
+  },
+  {
+   "ticker": "ITP",
+   "company": "INTERPARFUMS",
+   "value": 117776,
+   "insider": "Interparfums, INC. Inc, Interparfums Inc., société actionnaire principal d’Interparfums SA et étroitement liée à Monsieur Jean Madar et Monsieur Philippe Benacin",
+   "float": "27.5%",
+   "reason": "Float bajo el 30%",
+   "country": "FR"
+  },
+  {
+   "ticker": "AAZ",
+   "company": "Anglo Asian Mining plc",
+   "value": 54846,
+   "insider": "Farhang Hedjazi",
+   "float": "92.6%",
+   "reason": "Liquidez baja: 346 mil € negociados al día (mínimo 400.000 €)",
+   "country": "GB"
+  },
+  {
+   "ticker": "GB00BVFCZV34",
+   "company": "RWS Holdings plc",
+   "value": 48461,
+   "insider": "Patrick De Smedt",
    "float": "",
-   "country": "DE",
+   "country": "GB",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "CH0005319162",
-   "company": "Elma Electronic AG",
-   "value": 28797,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "ticker": "GB00BMC2XX17",
+   "company": "LendInvest plc",
+   "value": 48427,
+   "insider": "Stephan Wilcke",
    "float": "",
-   "country": "CH",
+   "country": "GB",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
-   "ticker": "DE000A40ZTT8",
-   "company": "TIN INN Holding AG",
-   "value": 11850,
-   "insider": "BM Grundbesitz GmbH & Co. KG",
+   "ticker": "GB0008022849",
+   "company": "Schroder Japan Trust plc",
+   "value": 35643,
+   "insider": "Mr James Moseley",
    "float": "",
-   "country": "DE",
+   "country": "GB",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "GB0005603997",
+   "company": "Legal & General Group Plc",
+   "value": 11876,
+   "insider": "Kirsty Cooper",
+   "float": "",
+   "country": "GB",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
    "ticker": "FR0000066755",
    "company": "HAULOTTE GROUP",
-   "value": 4996,
+   "value": 2640,
    "insider": "SOLEM SAS personne morale liée à ALEXANDRE SAUBOT",
-   "float": "",
-   "country": "FR",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "FR0011027135",
-   "company": "PATRIMOINE ET COMMERCE",
-   "value": 119,
-   "insider": "GROUPE DUVAL SAS personne morale liée à Eric DUVAL",
    "float": "",
    "country": "FR",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"

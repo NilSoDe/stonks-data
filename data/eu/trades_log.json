@@ -372,6 +372,13 @@
    "value_eur": 195300
   }
  ],
+ "ES0112458312": [
+  {
+   "date": "2026-12-30",
+   "name": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+   "value_eur": 284060
+  }
+ ],
  "ES0112501012": [
   {
    "date": "2026-11-18",
@@ -541,6 +548,11 @@
    "date": "2026-12-29",
    "name": "GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT",
    "value_eur": 3603246
+  },
+  {
+   "date": "2026-12-30",
+   "name": "GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT",
+   "value_eur": 722482
   }
  ],
  "FR0000121709": [
@@ -938,6 +950,11 @@
    "date": "2026-12-23",
    "name": "KILTEO LTD",
    "value_eur": 122450
+  },
+  {
+   "date": "2026-12-30",
+   "name": "KILTEO LTD",
+   "value_eur": 203500
   }
  ],
  "GB00BYW0PQ60": [
