@@ -1,9 +1,9 @@
 {
- "mail_date": "2026-12-30",
+ "mail_date": "2026-12-31",
  "send": true,
- "subject": "Stonks Europa 30/12 – 3 oportunidades",
- "n_opportunities": 3,
- "n_cards": 3,
+ "subject": "Stonks Europa 31/12 – 1 oportunidad",
+ "n_opportunities": 1,
+ "n_cards": 1,
  "discarded_floor": 50000,
  "news_for": [
   {
@@ -14,41 +14,23 @@
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "MTLN",
-   "marker": "MTLN",
-   "company": "Metlen Energy & Metals PLC",
-   "country": "Reino Unido",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
-  },
-  {
-   "ticker": "AZK",
-   "marker": "AZK",
-   "company": "AZKOYEN, S.A.",
-   "country": "España",
-   "currency": "EUR",
-   "currency_symbol": "€",
-   "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "3 compras pasan los filtros. Destacan UBI, MTLN, AZK.",
+ "default_resumen": "1 compra pasa los filtros. Destacan UBI.",
  "alerts": [
   "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.9242,
-  "GBP": 0.83415,
-  "USD": 1.0662
+  "CHF": 0.921,
+  "GBP": 0.83448,
+  "USD": 1.0597
  },
- "plain_text": "Stonks Europa 30/12: 3 oportunidades.\nUBI ★ · 722.482 € · GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (directivo (Directeur Général Délégué))\nMTLN ★ · 203.500 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nAZK ★ · 284.060 € · Instituto Navarro De Inversiones S.L.U. (consejero (CONSEJERO DOMINICAL DE AZKOYEN S.A.))\nAvisos: Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
- "html_bytes": 38366,
+ "plain_text": "Stonks Europa 31/12: 1 oportunidad.\nUBI ★ · 3,40 M€ · GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (directivo (Directeur Général Délégué))\nAvisos: Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
+ "html_bytes": 18013,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-30/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-30/mail.html",
- "generated_utc": "2026-12-30T14:14:33+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-31/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-31/mail.html",
+ "generated_utc": "2026-12-31T11:31:57+00:00",
  "datos_completos": true
 }
