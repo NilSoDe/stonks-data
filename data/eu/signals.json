@@ -5,7 +5,7 @@
   "to": "2026-12-30",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-31T11:31:57+00:00",
+ "generated_utc": "2026-12-31T12:15:44+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -86,72 +86,72 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 241,
-    "ms_max": 241
+    "ms_avg": 212,
+    "ms_max": 212
    },
    "bdif.amf-france.org": {
-    "n": 23,
-    "cache": 0,
+    "n": 1,
+    "cache": 22,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 520,
-    "ms_max": 1177
+    "ms_avg": 943,
+    "ms_max": 943
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1208,
-    "ms_max": 1208
+    "ms_avg": 1109,
+    "ms_max": 1109
    },
    "portal.mvp.bafin.de": {
     "n": 9,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 234,
-    "ms_max": 756
+    "ms_avg": 221,
+    "ms_max": 744
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 82,
-    "ms_max": 99
+    "ms_avg": 122,
+    "ms_max": 138
    },
    "www.cnmv.es": {
-    "n": 2,
-    "cache": 0,
+    "n": 0,
+    "cache": 2,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1410,
-    "ms_max": 1421
+    "ms_avg": null,
+    "ms_max": 0
    },
    "www.emarketstorage.it": {
-    "n": 5,
-    "cache": 0,
+    "n": 2,
+    "cache": 3,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1158,
-    "ms_max": 1387
+    "ms_avg": 1240,
+    "ms_max": 1313
    },
    "www.investegate.co.uk": {
-    "n": 17,
-    "cache": 0,
+    "n": 1,
+    "cache": 16,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 394,
-    "ms_max": 812
+    "ms_avg": 273,
+    "ms_max": 273
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 563,
-    "ms_max": 563
+    "ms_avg": 555,
+    "ms_max": 555
    }
   }
  },
@@ -191,14 +191,14 @@
    "shs_float": "97.03M",
    "market_cap": 640918168,
    "market_cap_local": 640918168,
-   "price": 4.526,
+   "price": 4.538,
    "avg_volume": null,
-   "dollar_volume": 5921872,
+   "dollar_volume": 5938391,
    "earnings": "2027-05-19",
-   "perf_month": "43.5%",
+   "perf_month": "43.9%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": -4.0,
+   "chase_pct": -3.7,
    "pattern": "Sin historial",
    "penny": true,
    "flags": [
@@ -224,16 +224,16 @@
     "debt_eq": 1.45,
     "rev_growth": -25.12,
     "eps_growth": -1980.56,
-    "perf_w": 3.1,
-    "perf_1m": 43.55,
-    "perf_3m": -12.29,
-    "perf_ytd": -30.0,
-    "perf_y": -31.63,
-    "from_high": -36.45,
-    "from_low": 56.66,
-    "rsi": 63.05,
+    "perf_w": 3.37,
+    "perf_1m": 43.93,
+    "perf_3m": -12.05,
+    "perf_ytd": -29.82,
+    "perf_y": -31.45,
+    "from_high": -36.28,
+    "from_low": 57.08,
+    "rsi": 63.45,
     "beta": 1.26,
-    "target_upside": -1.78,
+    "target_upside": -2.04,
     "target_price": 4.45,
     "rec_mark": 2,
     "rec_total": 12,
@@ -250,7 +250,7 @@
    "value": 1242894,
    "insider": "ACG Advisory Limited, Patrick Henze",
    "float": "45.2%",
-   "reason": "Liquidez baja: 258 mil € negociados al día (mínimo 400.000 €)",
+   "reason": "Liquidez baja: 283 mil € negociados al día (mínimo 400.000 €)",
    "country": "GB"
   },
   {
