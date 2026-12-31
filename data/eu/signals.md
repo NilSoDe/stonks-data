@@ -17,8 +17,9 @@ Periodo: registros publicados del 30/12 al 30/12. Alemania (BaFin), Suiza (SIX),
 
 | País | Valor | Importe | Float | Motivo |
 |---|---|---|---|---|
-| GB | ACG Metals Limited | 1,242,894 € | 45.2% | Liquidez baja: 302 mil € negociados al día (mínimo 400.000 €) |
+| GB | ACG Metals Limited | 1,242,894 € | 45.2% | Liquidez baja: 304 mil € negociados al día (mínimo 400.000 €) |
 | GB | IXICO plc | 183,232 € | - | Operación fuera de mercado |
 | ES | IZERTIS, S.A. | 14,000 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | DE | DLB - Anlageservice Aktiengesellschaft | 7,960 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
+| CH | Elma Electronic AG | 7,220 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |
 | FR | HAULOTTE GROUP | 3,564 € | - | Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster) |

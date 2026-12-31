@@ -5,7 +5,7 @@
   "to": "2026-12-30",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-31T13:23:16+00:00",
+ "generated_utc": "2026-12-31T14:26:52+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -33,8 +33,8 @@
   },
   "CH": {
    "ok": true,
-   "notifications": 49,
-   "purchases": 0,
+   "notifications": 50,
+   "purchases": 1,
    "first_run": false
   },
   "FR": {
@@ -86,40 +86,40 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 70,
-    "ms_max": 70
+    "ms_avg": 201,
+    "ms_max": 201
    },
    "bdif.amf-france.org": {
     "n": 1,
     "cache": 22,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1156,
-    "ms_max": 1156
+    "ms_avg": 898,
+    "ms_max": 898
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 4498,
-    "ms_max": 4498
+    "ms_avg": 973,
+    "ms_max": 973
    },
    "portal.mvp.bafin.de": {
     "n": 9,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 264,
-    "ms_max": 833
+    "ms_avg": 254,
+    "ms_max": 1052
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 89,
-    "ms_max": 96
+    "ms_avg": 113,
+    "ms_max": 129
    },
    "www.cnmv.es": {
     "n": 0,
@@ -134,24 +134,24 @@
     "cache": 3,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1451,
-    "ms_max": 1453
+    "ms_avg": 1254,
+    "ms_max": 1264
    },
    "www.investegate.co.uk": {
     "n": 1,
     "cache": 16,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 242,
-    "ms_max": 242
+    "ms_avg": 279,
+    "ms_max": 279
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 704,
-    "ms_max": 704
+    "ms_avg": 549,
+    "ms_max": 549
    }
   }
  },
@@ -250,7 +250,7 @@
    "value": 1242894,
    "insider": "ACG Advisory Limited, Patrick Henze",
    "float": "45.2%",
-   "reason": "Liquidez baja: 302 mil € negociados al día (mínimo 400.000 €)",
+   "reason": "Liquidez baja: 304 mil € negociados al día (mínimo 400.000 €)",
    "country": "GB"
   },
   {
@@ -278,6 +278,15 @@
    "insider": "Pichler, Walter",
    "float": "",
    "country": "DE",
+   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
+  },
+  {
+   "ticker": "CH0005319162",
+   "company": "Elma Electronic AG",
+   "value": 7220,
+   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "float": "",
+   "country": "CH",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   },
   {
