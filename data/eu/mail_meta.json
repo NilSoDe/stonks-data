@@ -1,36 +1,55 @@
 {
- "mail_date": "2026-12-31",
+ "mail_date": "2027-01-01",
  "send": true,
- "subject": "Stonks Europa 31/12 – 1 oportunidad",
- "n_opportunities": 1,
- "n_cards": 1,
+ "subject": "Stonks Europa 01/01 – 3 oportunidades",
+ "n_opportunities": 3,
+ "n_cards": 3,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "UBI",
-   "marker": "UBI",
-   "company": "UBISOFT ENTERTAINMENT",
-   "country": "Francia",
+   "ticker": "RWS",
+   "marker": "RWS",
+   "company": "RWS Holdings plc",
+   "country": "Reino Unido",
+   "currency": "GBP",
+   "currency_symbol": "£",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "MTLN",
+   "marker": "MTLN",
+   "company": "Metlen Energy & Metals PLC",
+   "country": "Reino Unido",
+   "currency": "EUR",
+   "currency_symbol": "€",
+   "amounts_currency": "EUR"
+  },
+  {
+   "ticker": "AZK",
+   "marker": "AZK",
+   "company": "AZKOYEN, S.A.",
+   "country": "España",
    "currency": "EUR",
    "currency_symbol": "€",
    "amounts_currency": "EUR"
   }
  ],
- "default_resumen": "1 compra pasa los filtros. Destacan UBI.",
+ "default_resumen": "3 compras pasan los filtros. Destacan RWS, MTLN, AZK.",
  "alerts": [
+  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy.",
   "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
  ],
  "amounts_currency": "EUR",
  "fx_eur": {
-  "CHF": 0.921,
-  "GBP": 0.83448,
-  "USD": 1.0597
+  "CHF": 0.9209,
+  "GBP": 0.833,
+  "USD": 1.0585
  },
- "plain_text": "Stonks Europa 31/12: 1 oportunidad.\nUBI ★ · 3,40 M€ · GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT (directivo (Directeur Général Délégué))\nAvisos: Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
- "html_bytes": 18013,
+ "plain_text": "Stonks Europa 01/01: 3 oportunidades.\nRWS ★ · 77.453 € · Patrick De Smedt (consejero no ejecutivo (Chair))\nMTLN ★ · 407.400 € · Kilteo Ltd (consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC)))\nAZK ★ · 165.138 € · Instituto Navarro De Inversiones S.L.U. (consejero (CONSEJERO DOMINICAL DE AZKOYEN S.A.))\nAvisos: Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy. · Italia: 3 de 3 documentos de la fuente oficial no se han podido leer.",
+ "html_bytes": 35368,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/eu/2026-12-31/",
- "web_url": "https://nilsode.github.io/stonks-data/eu/2026-12-31/mail.html",
- "generated_utc": "2026-12-31T14:26:52+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/eu/2027-01-01/",
+ "web_url": "https://nilsode.github.io/stonks-data/eu/2027-01-01/mail.html",
+ "generated_utc": "2027-01-01T11:49:22+00:00",
  "datos_completos": true
 }

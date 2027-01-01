@@ -377,6 +377,11 @@
    "date": "2026-12-30",
    "name": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
    "value_eur": 284060
+  },
+  {
+   "date": "2027-01-01",
+   "name": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+   "value_eur": 165138
   }
  ],
  "ES0112501012": [
@@ -960,6 +965,18 @@
    "date": "2026-12-30",
    "name": "KILTEO LTD",
    "value_eur": 203500
+  },
+  {
+   "date": "2027-01-01",
+   "name": "KILTEO LTD",
+   "value_eur": 407400
+  }
+ ],
+ "GB00BVFCZV34": [
+  {
+   "date": "2027-01-01",
+   "name": "Patrick De Smedt",
+   "value_eur": 77453
   }
  ],
  "GB00BYW0PQ60": [

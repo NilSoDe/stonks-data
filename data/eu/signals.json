@@ -1,11 +1,11 @@
 {
- "mail_date": "2026-12-31",
+ "mail_date": "2027-01-01",
  "window": {
-  "from": "2026-12-30",
-  "to": "2026-12-30",
+  "from": "2026-12-31",
+  "to": "2026-12-31",
   "note": "Fecha de publicación del registro (BaFin y AMF); SIX no da fecha de publicación y se usa la fecha de la operación o los avisos nuevos"
  },
- "generated_utc": "2026-12-31T14:26:52+00:00",
+ "generated_utc": "2027-01-01T11:49:22+00:00",
  "thresholds": {
   "min_insider_eur": 50000,
   "min_cluster_eur": 100000,
@@ -14,42 +14,40 @@
   "min_daily_eur": 400000
  },
  "fx_eur": {
-  "CHF": 0.921,
-  "GBP": 0.83448,
-  "USD": 1.0597
+  "CHF": 0.9209,
+  "GBP": 0.833,
+  "USD": 1.0585
  },
  "alerts": [
+  "Francia: la fuente oficial ha fallado (503 en bdif.amf-france.org). Sin datos de este país hoy.",
   "Italia: 3 de 3 documentos de la fuente oficial no se han podido leer."
  ],
  "notes": [
-  "Reino Unido: 3 anuncios con formato poco habitual no se han podido leer (pueden contener compras; revisar a mano): https://www.investegate.co.uk/announcement/rns/natwest-group--nwg/director-pdmr-shareholding/9949052, https://www.investegate.co.uk/announcement/gnw/ab-ignitis-grupe---ign/notification-on-manager-s-transaction/9948874, https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9948328"
+  "eMarket Storage (Italia) lleva 3 días seguidos fallando o sin datos: puede haber cambiado de formato."
  ],
  "status": {
   "DE": {
    "ok": true,
-   "persons": 6,
+   "persons": 2,
    "failed": 0,
-   "purchases": 1
+   "purchases": 0
   },
   "CH": {
    "ok": true,
-   "notifications": 50,
+   "notifications": 51,
    "purchases": 1,
    "first_run": false
   },
   "FR": {
-   "ok": true,
-   "documents": 22,
-   "errors": 0,
-   "unparsed": 0,
-   "purchases": 3
+   "ok": false,
+   "error": "503 en bdif.amf-france.org"
   },
   "ES": {
    "ok": true,
-   "documents": 2,
+   "documents": 4,
    "errors": 0,
    "unparsed": 0,
-   "purchases": 1
+   "purchases": 3
   },
   "IT": {
    "ok": false,
@@ -60,21 +58,17 @@
   },
   "GB": {
    "ok": true,
-   "announcements": 16,
-   "errors": 1,
-   "unparsed": 3,
-   "unparsed_links": [
-    "https://www.investegate.co.uk/announcement/rns/natwest-group--nwg/director-pdmr-shareholding/9949052",
-    "https://www.investegate.co.uk/announcement/gnw/ab-ignitis-grupe---ign/notification-on-manager-s-transaction/9948874",
-    "https://www.investegate.co.uk/announcement/rns/ming-yang-smart-energy-group-limited--myse/pdmr-notification-/9948328"
-   ],
-   "skipped_non_purchases": 11,
-   "purchases": 3
+   "announcements": 7,
+   "errors": 0,
+   "unparsed": 0,
+   "unparsed_links": [],
+   "skipped_non_purchases": 5,
+   "purchases": 2
   },
   "duplicadas": 0,
   "tradingview": {
    "ok": true,
-   "rows": 2
+   "rows": 4
   },
   "ficha_tradingview": {
    "ok": true,
@@ -86,216 +80,340 @@
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 201,
-    "ms_max": 201
+    "ms_avg": 67,
+    "ms_max": 67
    },
    "bdif.amf-france.org": {
-    "n": 1,
-    "cache": 22,
-    "retries": 0,
-    "errors": 0,
-    "ms_avg": 898,
-    "ms_max": 898
+    "n": 0,
+    "cache": 0,
+    "retries": 4,
+    "errors": 2,
+    "ms_avg": null,
+    "ms_max": 0
    },
    "internet.cnmv.es": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 973,
-    "ms_max": 973
+    "ms_avg": 1383,
+    "ms_max": 1383
    },
    "portal.mvp.bafin.de": {
-    "n": 9,
+    "n": 5,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 254,
-    "ms_max": 1052
+    "ms_avg": 324,
+    "ms_max": 917
    },
    "scanner.tradingview.com": {
     "n": 4,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 113,
-    "ms_max": 129
+    "ms_avg": 88,
+    "ms_max": 101
    },
    "www.cnmv.es": {
-    "n": 0,
-    "cache": 2,
-    "retries": 0,
+    "n": 4,
+    "cache": 0,
+    "retries": 1,
     "errors": 0,
-    "ms_avg": null,
-    "ms_max": 0
+    "ms_avg": 1298,
+    "ms_max": 1473
    },
    "www.emarketstorage.it": {
-    "n": 2,
-    "cache": 3,
+    "n": 5,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 1254,
-    "ms_max": 1264
+    "ms_avg": 1302,
+    "ms_max": 1468
    },
    "www.investegate.co.uk": {
-    "n": 1,
-    "cache": 16,
+    "n": 8,
+    "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 279,
-    "ms_max": 279
+    "ms_avg": 482,
+    "ms_max": 853
    },
    "www.ser-ag.com": {
     "n": 1,
     "cache": 0,
     "retries": 0,
     "errors": 0,
-    "ms_avg": 549,
-    "ms_max": 549
+    "ms_avg": 692,
+    "ms_max": 692
    }
   }
  },
  "opportunities": [
   {
-   "ticker": "UBI",
-   "company": "UBISOFT ENTERTAINMENT",
-   "country": "FR",
-   "country_es": "Francia",
-   "isin": "FR0000054470",
-   "exchange": "EURONEXT",
+   "ticker": "RWS",
+   "company": "RWS Holdings plc",
+   "country": "GB",
+   "country_es": "Reino Unido",
+   "isin": "GB00BVFCZV34",
+   "exchange": "LSE",
+   "currency": "GBP",
+   "tipo": "Persona",
+   "insiders": [
+    {
+     "name": "Patrick De Smedt",
+     "title": "Consejero no ejecutivo (Chair)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 77453,
+     "value_local": 64518,
+     "currency": "GBP",
+     "trade_date": "2026-12-30",
+     "tipo": "Persona",
+     "conditions": "Purchase of shares",
+     "source": "RNS",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 1,
+   "total_value": 77453,
+   "avg_buy_price": 1.321,
+   "has_ceo_cfo": false,
+   "float_tradingview": 61.9,
+   "float_text": "61.9%",
+   "shs_float": "229.71M",
+   "market_cap": 591276959,
+   "market_cap_local": 492533707,
+   "price": 1.327,
+   "avg_volume": null,
+   "dollar_volume": 1570531,
+   "earnings": "2027-06-10",
+   "perf_month": "0.4%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 0.4,
+   "pattern": "Sin historial",
+   "penny": true,
+   "flags": [
+    "Penny stock: alta volatilidad y diferencial amplio",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [],
+   "ya_salio": "",
+   "extra": {
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "pe": null,
+    "pb": null,
+    "ev_ebitda": 5.42,
+    "div_yield": 4.79,
+    "net_margin": -4.29,
+    "roe": -4.07,
+    "debt_eq": 0.12,
+    "rev_growth": 1.59,
+    "eps_growth": 69.94,
+    "perf_w": 1.69,
+    "perf_1m": 0.38,
+    "perf_3m": -6.68,
+    "perf_ytd": 53.59,
+    "perf_y": 49.44,
+    "from_high": -16.75,
+    "from_low": 95.15,
+    "rsi": 49.82,
+    "beta": 0.39,
+    "target_upside": 33.76,
+    "target_price": 1.77,
+    "rec_mark": 1,
+    "rec_total": 4,
+    "employees": 7257,
+    "tv_symbol": "LSE:RWS",
+    "tv_currency": "GBP"
+   }
+  },
+  {
+   "ticker": "MTLN",
+   "company": "Metlen Energy & Metals PLC",
+   "country": "GB",
+   "country_es": "Reino Unido",
+   "isin": "GB00BTQGS779",
+   "exchange": "LSE",
    "currency": "EUR",
    "tipo": "Entidad vinculada",
    "insiders": [
     {
-     "name": "GUILLEMOT BROTHERS LTD LTD personne morale liée à Christian GUILLEMOT",
-     "title": "Directivo (Directeur Général Délégué)",
-     "klass": "officer",
-     "ceo_cfo": true,
-     "value": 3399606,
-     "value_local": 3399606,
+     "name": "KILTEO LTD",
+     "title": "Consejero no ejecutivo (PCA to Evangelos Mytilineos (Executive Chairman of Metlen Energy & Metals PLC))",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 407400,
+     "value_local": 407400,
      "currency": "EUR",
-     "trade_date": "2026-12-29",
+     "trade_date": "2026-12-30",
      "tipo": "Entidad vinculada",
-     "conditions": "\"Les données à caractère personnel collectées par le biais de ce formulaire font l’objet d’un traitement informatique réservé à l’usage exclusif de l’AMF pour l’accomplissement de ses missions. En application du règlement (UE) n° 2016/679 du 27 avril 2016 et de la loi n° 78-17 du 6 janvier 1978, le ",
-     "source": "AMF",
+     "conditions": "Purchase  Currency EUR",
+     "source": "RNS",
      "pattern": "Sin historial"
     }
    ],
    "n_insiders": 1,
    "cluster_30d": 2,
-   "total_value": 3399606,
-   "avg_buy_price": 4.714,
-   "has_ceo_cfo": true,
-   "float_tradingview": 69.8,
-   "float_text": "69.8%",
-   "shs_float": "97.03M",
-   "market_cap": 640918168,
-   "market_cap_local": 640918168,
-   "price": 4.535,
+   "total_value": 407400,
+   "avg_buy_price": 40.74,
+   "has_ceo_cfo": false,
+   "float_tradingview": 70.2,
+   "float_text": "70.2%",
+   "shs_float": "99.64M",
+   "market_cap": 5833009509,
+   "market_cap_local": 5833009509,
+   "price": 41.12,
    "avg_volume": null,
-   "dollar_volume": 5955741,
-   "earnings": "2027-05-19",
-   "perf_month": "43.8%",
+   "dollar_volume": 4752151,
+   "earnings": "2027-04-15",
+   "perf_month": "-2.7%",
    "short_float_pct": null,
    "max_delta_own": null,
-   "chase_pct": -3.8,
+   "chase_pct": 0.9,
    "pattern": "Sin historial",
-   "penny": true,
+   "penny": false,
    "flags": [
-    "Penny stock: alta volatilidad y diferencial amplio",
-    "Ya sube un 44% en un mes",
     "Compra a través de una entidad o persona vinculada, no del directivo directamente",
     "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
    ],
    "positives": [
-    "Compra grande: 3.399.606 €",
+    "Compra grande: 407.400 €",
     "Cluster: 2 directivos comprando en 30 días"
    ],
    "ya_salio": "2026-12-30",
    "extra": {
-    "sector": "Technology Services",
-    "industry": "Packaged Software",
-    "pe": null,
-    "pb": 0.51,
-    "ev_ebitda": 4.97,
-    "div_yield": 0,
-    "net_margin": -111.11,
-    "roe": -111.71,
-    "debt_eq": 1.45,
-    "rev_growth": -25.12,
-    "eps_growth": -1980.56,
-    "perf_w": 3.3,
-    "perf_1m": 43.83,
-    "perf_3m": -12.11,
-    "perf_ytd": -29.86,
-    "perf_y": -31.5,
-    "from_high": -36.32,
-    "from_low": 56.97,
-    "rsi": 63.35,
-    "beta": 1.26,
-    "target_upside": -1.97,
-    "target_price": 4.45,
-    "rec_mark": 2,
-    "rec_total": 12,
-    "employees": 16590,
-    "tv_symbol": "EURONEXT:UBI",
+    "sector": "Industrial Services",
+    "industry": "Engineering & Construction",
+    "pe": 15.86,
+    "pb": 1.86,
+    "ev_ebitda": 15.56,
+    "div_yield": 2.43,
+    "net_margin": 4.99,
+    "roe": 11.85,
+    "debt_eq": 1.71,
+    "rev_growth": null,
+    "eps_growth": null,
+    "perf_w": 2.8,
+    "perf_1m": -2.7,
+    "perf_3m": -15.77,
+    "perf_ytd": -8.42,
+    "perf_y": -7.07,
+    "from_high": -25.24,
+    "from_low": 34.82,
+    "rsi": 47.66,
+    "beta": 0.73,
+    "target_upside": 34.45,
+    "target_price": 55.29,
+    "rec_mark": 1.43,
+    "rec_total": 7,
+    "employees": 8537,
+    "tv_symbol": "LSE:MTLN",
+    "tv_currency": "EUR"
+   }
+  },
+  {
+   "ticker": "AZK",
+   "company": "AZKOYEN, S.A.",
+   "country": "ES",
+   "country_es": "España",
+   "isin": "ES0112458312",
+   "exchange": "BME",
+   "currency": "EUR",
+   "tipo": "Entidad vinculada",
+   "insiders": [
+    {
+     "name": "INSTITUTO NAVARRO DE INVERSIONES S.L.U.",
+     "title": "Consejero (CONSEJERO DOMINICAL DE AZKOYEN S.A.)",
+     "klass": "director",
+     "ceo_cfo": false,
+     "value": 165138,
+     "value_local": 165138,
+     "currency": "EUR",
+     "trade_date": "2026-12-31",
+     "tipo": "Entidad vinculada",
+     "conditions": "",
+     "source": "CNMV",
+     "pattern": "Sin historial"
+    }
+   ],
+   "n_insiders": 1,
+   "cluster_30d": 1,
+   "total_value": 165138,
+   "avg_buy_price": 10.2,
+   "has_ceo_cfo": false,
+   "float_tradingview": 100.0,
+   "float_text": "100.0%",
+   "shs_float": "24.39M",
+   "market_cap": 248670870,
+   "market_cap_local": 248670870,
+   "price": 10.2,
+   "avg_volume": null,
+   "dollar_volume": 1489840,
+   "earnings": "",
+   "perf_month": "-0.5%",
+   "short_float_pct": null,
+   "max_delta_own": null,
+   "chase_pct": 0.0,
+   "pattern": "Sin historial",
+   "penny": false,
+   "flags": [
+    "Compra a través de una entidad o persona vinculada, no del directivo directamente",
+    "Sin historial del directivo en esta fuente (no se puede medir si es rutinario)"
+   ],
+   "positives": [],
+   "ya_salio": "2026-12-30",
+   "extra": {
+    "sector": "Producer Manufacturing",
+    "industry": "Miscellaneous Manufacturing",
+    "pe": 16.08,
+    "pb": 2.13,
+    "ev_ebitda": 6.77,
+    "div_yield": 2.83,
+    "net_margin": 7.11,
+    "roe": 12.78,
+    "debt_eq": 0.32,
+    "rev_growth": 8.12,
+    "eps_growth": -19.61,
+    "perf_w": -0.97,
+    "perf_1m": -0.49,
+    "perf_3m": -1.92,
+    "perf_ytd": 18.06,
+    "perf_y": 20.28,
+    "from_high": -31.77,
+    "from_low": 22.6,
+    "rsi": 54.26,
+    "beta": 0.27,
+    "target_upside": null,
+    "target_price": null,
+    "rec_mark": null,
+    "rec_total": null,
+    "employees": 1025,
+    "tv_symbol": "BME:AZK",
     "tv_currency": "EUR"
    }
   }
  ],
  "discarded": [
   {
-   "ticker": "ACG",
-   "company": "ACG Metals Limited",
-   "value": 1242894,
-   "insider": "ACG Advisory Limited, Patrick Henze",
-   "float": "45.2%",
-   "reason": "Liquidez baja: 304 mil € negociados al día (mínimo 400.000 €)",
-   "country": "GB"
+   "ticker": "SHLTN",
+   "company": "SHL Telemedicine Ltd.",
+   "value": 132655,
+   "insider": "Directivo sin nombre (SIX no lo publica)",
+   "float": "41.6%",
+   "reason": "Capitalización de 41 M€ (mínimo 45 M€)",
+   "country": "CH"
   },
   {
-   "ticker": "GB00BCLY7L40",
-   "company": "IXICO plc",
-   "value": 183232,
-   "insider": "Grant Nash",
-   "float": "",
-   "reason": "Operación fuera de mercado",
-   "country": "GB"
-  },
-  {
-   "ticker": "ES0105449005",
-   "company": "IZERTIS, S.A.",
-   "value": 14000,
-   "insider": "TERMINUS ASSETS, S.L.U.",
+   "ticker": "ES0105630315",
+   "company": "CIE AUTOMOTIVE, S.A.",
+   "value": 46125,
+   "insider": "SUSANA MOLINUEVO APELLANIZ",
    "float": "",
    "country": "ES",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "DE0005540306",
-   "company": "DLB - Anlageservice Aktiengesellschaft",
-   "value": 7960,
-   "insider": "Pichler, Walter",
-   "float": "",
-   "country": "DE",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "CH0005319162",
-   "company": "Elma Electronic AG",
-   "value": 7220,
-   "insider": "Directivo sin nombre (SIX no lo publica)",
-   "float": "",
-   "country": "CH",
-   "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
-  },
-  {
-   "ticker": "FR0000066755",
-   "company": "HAULOTTE GROUP",
-   "value": 3564,
-   "insider": "SOLEM SAS personne morale liée à ALEXANDRE SAUBOT",
-   "float": "",
-   "country": "FR",
    "reason": "Bajo el mínimo (50.000 € por directivo o 100.000 € en cluster)"
   }
  ]
