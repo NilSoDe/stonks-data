@@ -1,51 +1,33 @@
 {
- "mail_date": "2026-12-31",
+ "mail_date": "2027-01-01",
  "send": true,
- "subject": "Stonks 31/12 – 7 oportunidades",
- "n_opportunities": 7,
- "n_cards": 7,
+ "subject": "Stonks 01/01 – 1 oportunidad",
+ "n_opportunities": 1,
+ "n_cards": 1,
  "discarded_floor": 50000,
  "news_for": [
   {
-   "ticker": "BORR",
-   "marker": "BORR",
-   "company": "Borr Drilling Ltd",
-   "country": "EE. UU.",
-   "currency": "USD",
-   "currency_symbol": "$",
-   "amounts_currency": "USD"
-  },
-  {
-   "ticker": "VRNO",
-   "marker": "VRNO",
-   "company": "Verano Holdings Corp.",
-   "country": "EE. UU.",
-   "currency": "USD",
-   "currency_symbol": "$",
-   "amounts_currency": "USD"
-  },
-  {
-   "ticker": "VTS",
-   "marker": "VTS",
-   "company": "Vitesse Energy, Inc.",
+   "ticker": "NESR",
+   "marker": "NESR",
+   "company": "National Energy Services Reunited Corp.",
    "country": "EE. UU.",
    "currency": "USD",
    "currency_symbol": "$",
    "amounts_currency": "USD"
   }
  ],
- "default_resumen": "7 compras pasan los filtros, 1 con tres estrellas. Destacan BORR, VRNO, VTS.",
+ "default_resumen": "1 compra pasa los filtros. Destacan NESR.",
  "alerts": [],
  "amounts_currency": "USD",
  "fx_eur": {},
- "plain_text": "Stonks 31/12: 7 oportunidades.\nBORR ★★★ · 18,20 M$ · Tor Olav Troim (consejero)\nVRNO ★★ · 1,28 M$ · George Peter Archos (CEO y presidente)\nVTS ★★ · 131.700 $ · James P Henderson (CFO)\nEFC ★★ · 115.973 $ · Laurence Penn (CEO y presidente)\nSTRL ★★ · 296.607 $ · B Andrew Rose (consejero)\nKYMR ★★ · 20,00 M$ · Baker Bros. Advisors LP (consejero y accionista del 10%)\nLX ★ · 149.744 $ · Wenjie Xiao (CEO)",
- "html_bytes": 65390,
+ "plain_text": "Stonks 01/01: 1 oportunidad.\nNESR ★★ · 10,13 M$ · Yousif Mohammed Ali Nasser Al-Nowais (consejero)",
+ "html_bytes": 18362,
  "max_bytes": 101000,
- "report_url": "https://nilsode.github.io/stonks-data/us/2026-12-31/",
- "web_url": "https://nilsode.github.io/stonks-data/us/2026-12-31/mail.html",
- "generated_utc": "2026-12-31T07:20:46+00:00",
+ "report_url": "https://nilsode.github.io/stonks-data/us/2027-01-01/",
+ "web_url": "https://nilsode.github.io/stonks-data/us/2027-01-01/mail.html",
+ "generated_utc": "2027-01-01T07:20:07+00:00",
  "datos_completos": true,
  "infografia": "data/infografia.html",
- "infografia_bytes": 91299,
- "infografia_nombre": "stonks_infografia_31-12.html"
+ "infografia_bytes": 50349,
+ "infografia_nombre": "stonks_infografia_01-01.html"
 }
